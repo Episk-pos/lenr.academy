@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "IJzer-56 — maximale bindingsenergie",
-        "description": "Fe-56 staat vlak achter Ni-62 op de top van de bindingsenergiecurve en heeft de laagste massa per nucleon van alle nucliden, waardoor het het eindpunt is van de stellaire nucleosynthese."
+        "description": "Fe-56 staat dicht bij de top van de bindingsenergiecurve, net onder Ni-62, en heeft de laagste massa per nucleon van alle nucliden, waardoor het het eindpunt is van de stellaire nucleosynthese."
       },
       "palladiumNae": {
         "name": "NAE-analyse van palladium",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Bindingsenergie per nucleon (BEN)",
-        "definition": "De bindingsenergie gedeeld door het massagetal (BE/A). Nikkel-62 heeft de hoogste BEN (~8,79 MeV) en is daarmee de sterkst gebonden kern; ijzer-56, vlak daarachter, heeft de laagste massa per nucleon. Reacties die in de richting van deze ijzer-nikkelpiek verlopen, maken energie vrij."
+        "definition": "De bindingsenergie gedeeld door het massagetal (BE/A). Nikkel-62 heeft de hoogste BEN (~8,79 MeV) en is daarmee de sterkst gebonden kern; ijzer-56, slechts iets lager, heeft de laagste massa per nucleon. Reacties die in de richting van deze ijzer-nikkelpiek verlopen, maken energie vrij."
       },
       "halfLife": {
         "term": "Halveringstijd",

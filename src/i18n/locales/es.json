@@ -1232,7 +1232,7 @@
       },
       "iron56": {
         "name": "Hierro-56: máxima energía de enlace",
-        "description": "El Fe-56 se sitúa justo detrás del Ni-62 en la cima de la curva de energía de enlace y tiene la menor masa por nucleón de todos los nucleidos, lo que lo convierte en el punto final de la nucleosíntesis estelar."
+        "description": "El Fe-56 se sitúa cerca de la cima de la curva de energía de enlace, apenas por debajo del Ni-62, y tiene la menor masa por nucleón de todos los nucleidos, lo que lo convierte en el punto final de la nucleosíntesis estelar."
       },
       "palladiumNae": {
         "name": "Análisis NAE del paladio",
@@ -1295,7 +1295,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Energía de enlace por nucleón (BEN)",
-        "definition": "Energía de enlace dividida por el número másico (BE/A). El níquel-62 tiene la BEN más alta (~8,79 MeV), lo que lo convierte en el núcleo más fuertemente ligado; el hierro-56, justo detrás, tiene la menor masa por nucleón. Las reacciones que se aproximan a este pico del hierro y el níquel liberan energía."
+        "definition": "Energía de enlace dividida por el número másico (BE/A). El níquel-62 tiene la BEN más alta (~8,79 MeV), lo que lo convierte en el núcleo más fuertemente ligado; el hierro-56, con una BEN apenas menor, tiene la menor masa por nucleón. Las reacciones que se aproximan a este pico del hierro y el níquel liberan energía."
       },
       "halfLife": {
         "term": "Semivida",

@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Chuma-56 — Kilele cha Nishati ya Kifungo",
-        "description": "Fe-56 kiko mara baada ya Ni-62 kwenye kilele cha mkunjo wa nishati ya kifungo na kina masi ndogo zaidi kwa kila nyukleoni kuliko nyuklidi yoyote, na hivyo ni kikomo cha usanisi wa viini katika nyota."
+        "description": "Fe-56 kiko karibu na kilele cha mkunjo wa nishati ya kifungo, chini kidogo tu ya Ni-62, na kina masi ndogo zaidi kwa kila nyukleoni kuliko nyuklidi yoyote, na hivyo ni kikomo cha usanisi wa viini katika nyota."
       },
       "palladiumNae": {
         "name": "Uchambuzi wa NAE wa Paladiamu",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Nishati ya Kifungo kwa Nyukleoni (BEN)",
-        "definition": "Nishati ya kifungo ikigawanywa kwa namba ya masi (BE/A). Nikeli-62 ina BEN ya juu kabisa (~8.79 MeV), hivyo ni kiini kilichofungamana kwa nguvu zaidi; chuma-56, kinachofuata mara baada yake, kina masi ndogo zaidi kwa kila nyukleoni. Miitikio inayoelekea kilele hiki cha chuma–nikeli hutoa nishati."
+        "definition": "Nishati ya kifungo ikigawanywa kwa namba ya masi (BE/A). Nikeli-62 ina BEN ya juu kabisa (~8.79 MeV), hivyo ni kiini kilichofungamana kwa nguvu zaidi; chuma-56, kilicho chini yake kidogo tu, kina masi ndogo zaidi kwa kila nyukleoni. Miitikio inayoelekea kilele hiki cha chuma–nikeli hutoa nishati."
       },
       "halfLife": {
         "term": "Nusu-maisha",

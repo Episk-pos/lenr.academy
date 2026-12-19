@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Järn-56 — maximal bindningsenergi",
-        "description": "Fe-56 ligger strax efter Ni-62 på toppen av bindningsenergikurvan och har den lägsta massan per nukleon av alla nuklider, vilket gör det till slutpunkten för stjärnornas nukleosyntes."
+        "description": "Fe-56 ligger nära toppen av bindningsenergikurvan, bara något under Ni-62, och har den lägsta massan per nukleon av alla nuklider, vilket gör det till slutpunkten för stjärnornas nukleosyntes."
       },
       "palladiumNae": {
         "name": "NAE-analys av palladium",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Bindningsenergi per nukleon (BEN)",
-        "definition": "Bindningsenergin dividerad med masstalet (BE/A). Nickel-62 har den högsta BEN (~8,79 MeV) och är därmed den hårdast bundna kärnan; järn-56, strax därefter, har den lägsta massan per nukleon. Reaktioner som rör sig mot denna järn–nickel-topp frigör energi."
+        "definition": "Bindningsenergin dividerad med masstalet (BE/A). Nickel-62 har den högsta BEN (~8,79 MeV) och är därmed den hårdast bundna kärnan; järn-56, bara något lägre, har den lägsta massan per nukleon. Reaktioner som rör sig mot denna järn–nickel-topp frigör energi."
       },
       "halfLife": {
         "term": "Halveringstid",

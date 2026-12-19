@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Jern-56 — maksimal bindingsenergi",
-        "description": "Fe-56 ligger lige efter Ni-62 på toppen af bindingsenergikurven og har den laveste masse pr. nukleon af alle nuklider, hvilket gør den til endepunktet for stjernernes nukleosyntese."
+        "description": "Fe-56 ligger nær toppen af bindingsenergikurven, kun lidt under Ni-62, og har den laveste masse pr. nukleon af alle nuklider, hvilket gør den til endepunktet for stjernernes nukleosyntese."
       },
       "palladiumNae": {
         "name": "NAE-analyse af palladium",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Bindingsenergi pr. nukleon (BEN)",
-        "definition": "Bindingsenergien divideret med massetallet (BE/A). Nikkel-62 har den højeste BEN (~8,79 MeV) og er dermed den mest fast bundne kerne; jern-56, der ligger lige efter, har den laveste masse pr. nukleon. Reaktioner, der bevæger sig mod denne jern-nikkel-top, frigiver energi."
+        "definition": "Bindingsenergien divideret med massetallet (BE/A). Nikkel-62 har den højeste BEN (~8,79 MeV) og er dermed den mest fast bundne kerne; jern-56, der ligger kun lidt lavere, har den laveste masse pr. nukleon. Reaktioner, der bevæger sig mod denne jern-nikkel-top, frigiver energi."
       },
       "halfLife": {
         "term": "Halveringstid",

@@ -1238,7 +1238,7 @@
       },
       "iron56": {
         "name": "Železo-56 – maximum vazebné energie",
-        "description": "Fe-56 leží těsně za Ni-62 na vrcholu křivky vazebné energie a má nejnižší hmotnost na nukleon ze všech nuklidů, a je proto koncovým bodem hvězdné nukleosyntézy."
+        "description": "Fe-56 leží poblíž vrcholu křivky vazebné energie, jen nepatrně pod Ni-62, a má nejnižší hmotnost na nukleon ze všech nuklidů, a je proto koncovým bodem hvězdné nukleosyntézy."
       },
       "palladiumNae": {
         "name": "Analýza NAE palladia",
@@ -1301,7 +1301,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Vazebná energie na nukleon (BEN)",
-        "definition": "Vazebná energie dělená nukleonovým číslem (BE/A). Nikl-62 má nejvyšší BEN (~8,79 MeV), a je tedy nejpevněji vázaným jádrem; železo-56, které je těsně za ním, má nejnižší hmotnost na nukleon. Reakce směřující k tomuto železo-niklovému vrcholu uvolňují energii."
+        "definition": "Vazebná energie dělená nukleonovým číslem (BE/A). Nikl-62 má nejvyšší BEN (~8,79 MeV), a je tedy nejpevněji vázaným jádrem; železo-56, jehož BEN je jen o málo nižší, má nejnižší hmotnost na nukleon. Reakce směřující k tomuto železo-niklovému vrcholu uvolňují energii."
       },
       "halfLife": {
         "term": "Poločas rozpadu",
