@@ -1234,7 +1234,7 @@
       },
       "iron56": {
         "name": "Ferro-56: picco dell'energia di legame",
-        "description": "Il Fe-56 ha la più alta energia di legame per nucleone fra tutti i nuclidi, il che lo rende il punto finale della nucleosintesi stellare."
+        "description": "Il Fe-56 si trova subito dietro il Ni-62 al vertice della curva dell'energia di legame e ha la massa per nucleone più bassa fra tutti i nuclidi, il che lo rende il punto finale della nucleosintesi stellare."
       },
       "palladiumNae": {
         "name": "Analisi NAE del palladio",
@@ -1297,7 +1297,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Energia di legame per nucleone (BEN)",
-        "definition": "Energia di legame divisa per il numero di massa (BE/A). Il ferro-56 ha la BEN più alta (~8,8 MeV) ed è quindi il nucleo più fortemente legato. Le reazioni che procedono verso Fe-56 rilasciano energia."
+        "definition": "Energia di legame divisa per il numero di massa (BE/A). Il nichel-62 ha la BEN più alta (~8,79 MeV) ed è quindi il nucleo più fortemente legato; il ferro-56, subito dietro, ha la massa per nucleone più bassa. Le reazioni che procedono verso questo picco ferro-nichel rilasciano energia."
       },
       "halfLife": {
         "term": "Emivita",

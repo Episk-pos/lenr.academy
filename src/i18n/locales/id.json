@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Besi-56 — Energi Ikat Puncak",
-        "description": "Fe-56 memiliki energi ikat per nukleon tertinggi di antara semua nuklida, menjadikannya titik akhir nukleosintesis bintang."
+        "description": "Fe-56 berada tepat di belakang Ni-62 di puncak kurva energi ikat dan memiliki massa per nukleon terendah di antara semua nuklida, menjadikannya titik akhir nukleosintesis bintang."
       },
       "palladiumNae": {
         "name": "Analisis NAE Paladium",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Energi Ikat per Nukleon (BEN)",
-        "definition": "Energi ikat dibagi nomor massa (BE/A). Besi-56 memiliki BEN tertinggi (~8,8 MeV), sehingga menjadi inti yang paling kuat terikat. Reaksi yang bergerak menuju Fe-56 melepaskan energi."
+        "definition": "Energi ikat dibagi nomor massa (BE/A). Nikel-62 memiliki BEN tertinggi (~8,79 MeV), sehingga menjadi inti yang paling kuat terikat; besi-56, tepat di belakangnya, memiliki massa per nukleon terendah. Reaksi yang bergerak menuju puncak besi–nikel ini melepaskan energi."
       },
       "halfLife": {
         "term": "Waktu Paruh",

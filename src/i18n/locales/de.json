@@ -50,7 +50,7 @@
     "privacySettings": "Datenschutzeinstellungen",
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen",
-    "help": "Hilfe &amp; Glossar",
+    "help": "Hilfe & Glossar",
     "mullerResonance": "Muller-Resonanz",
     "transmutations": "Transmutationen"
   },
@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Zyklus mit {{count}} Schritten"
   },
   "help": {
-    "title": "Hilfe &amp; Glossar",
+    "title": "Hilfe & Glossar",
     "subtitle": "Erfahren Sie mehr über kernphysikalische Begriffe, Datenbankfelder und probieren Sie Beispielabfragen aus, um LENR-Transmutationsdaten zu erkunden.",
     "exampleQueries": "Beispielabfragen",
     "exampleQueriesDescription": "Klicken Sie auf ein Beispiel, um es auf der Abfrageseite zu laden und auszuführen.",
@@ -1197,7 +1197,7 @@
       "nuclear": "Kernphysik",
       "reaction": "Reaktionstypen",
       "database": "Datenbankfelder",
-      "measurement": "Messungen &amp; Einheiten"
+      "measurement": "Messungen & Einheiten"
     },
     "examples": {
       "hLiFusion": {
@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Eisen-56 – maximale Bindungsenergie",
-        "description": "Fe-56 hat die höchste Bindungsenergie pro Nukleon aller Nuklide und ist damit der Endpunkt der stellaren Nukleosynthese."
+        "description": "Fe-56 liegt knapp hinter Ni-62 an der Spitze der Bindungsenergiekurve und hat die geringste Masse pro Nukleon aller Nuklide; damit ist es der Endpunkt der stellaren Nukleosynthese."
       },
       "palladiumNae": {
         "name": "Palladium-NAE-Analyse",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Bindungsenergie pro Nukleon (BEN)",
-        "definition": "Bindungsenergie geteilt durch die Massenzahl (BE/A). Eisen-56 hat die höchste BEN (~8,8 MeV) und ist damit der am stärksten gebundene Kern. Reaktionen in Richtung Fe-56 setzen Energie frei."
+        "definition": "Bindungsenergie geteilt durch die Massenzahl (BE/A). Nickel-62 hat die höchste BEN (~8,79 MeV) und ist damit der am stärksten gebundene Kern; Eisen-56, knapp dahinter, hat die geringste Masse pro Nukleon. Reaktionen in Richtung dieses Eisen-Nickel-Maximums setzen Energie frei."
       },
       "halfLife": {
         "term": "Halbwertszeit",

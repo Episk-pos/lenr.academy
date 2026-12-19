@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Sắt-56 — Năng lượng liên kết cực đại",
-        "description": "Fe-56 có năng lượng liên kết trên mỗi nucleon cao nhất trong mọi nuclide, khiến nó trở thành điểm cuối của quá trình tổng hợp hạt nhân trong sao."
+        "description": "Fe-56 đứng ngay sau Ni-62 ở đỉnh đường cong năng lượng liên kết và có khối lượng trên mỗi nucleon thấp nhất trong mọi nuclide, khiến nó trở thành điểm cuối của quá trình tổng hợp hạt nhân trong sao."
       },
       "palladiumNae": {
         "name": "Phân tích NAE của palađi",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Năng lượng liên kết mỗi nucleon (BEN)",
-        "definition": "Năng lượng liên kết chia cho số khối (BE/A). Sắt-56 có BEN cao nhất (~8,8 MeV), là hạt nhân liên kết chặt chẽ nhất. Các phản ứng dịch chuyển về phía Fe-56 sẽ giải phóng năng lượng."
+        "definition": "Năng lượng liên kết chia cho số khối (BE/A). Niken-62 có BEN cao nhất (~8,79 MeV), là hạt nhân liên kết chặt chẽ nhất; sắt-56, đứng ngay sau, có khối lượng trên mỗi nucleon thấp nhất. Các phản ứng dịch chuyển về phía đỉnh sắt–niken này sẽ giải phóng năng lượng."
       },
       "halfLife": {
         "term": "Chu kỳ bán rã",

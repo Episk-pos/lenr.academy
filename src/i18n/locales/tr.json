@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Demir-56 — En Yüksek Bağlanma Enerjisi",
-        "description": "Fe-56, tüm nüklidler arasında nükleon başına en yüksek bağlanma enerjisine sahiptir ve bu da onu yıldız nükleosentezinin son noktası yapar."
+        "description": "Fe-56, bağlanma enerjisi eğrisinin zirvesinde Ni-62'nin hemen ardından gelir ve tüm nüklidler arasında nükleon başına en düşük kütleye sahiptir; bu da onu yıldız nükleosentezinin son noktası yapar."
       },
       "palladiumNae": {
         "name": "Paladyum NAE Analizi",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Nükleon Başına Bağlanma Enerjisi (BEN)",
-        "definition": "Bağlanma enerjisinin kütle numarasına bölümü (BE/A). Demir-56 en yüksek BEN değerine (~8,8 MeV) sahiptir ve bu da onu en sıkı bağlı çekirdek yapar. Fe-56'ya doğru ilerleyen reaksiyonlar enerji açığa çıkarır."
+        "definition": "Bağlanma enerjisinin kütle numarasına bölümü (BE/A). Nikel-62 en yüksek BEN değerine (~8,79 MeV) sahiptir ve bu da onu en sıkı bağlı çekirdek yapar; hemen ardından gelen demir-56 ise nükleon başına en düşük kütleye sahiptir. Bu demir–nikel zirvesine doğru ilerleyen reaksiyonlar enerji açığa çıkarır."
       },
       "halfLife": {
         "term": "Yarı Ömür",

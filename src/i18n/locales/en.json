@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Iron-56 — Peak Binding Energy",
-        "description": "Fe-56 has the highest binding energy per nucleon of any nuclide, making it the endpoint of stellar nucleosynthesis."
+        "description": "Fe-56 sits just behind Ni-62 at the top of the binding energy curve and has the lowest mass per nucleon of any nuclide, making it the endpoint of stellar nucleosynthesis."
       },
       "palladiumNae": {
         "name": "Palladium NAE Analysis",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Binding Energy per Nucleon (BEN)",
-        "definition": "Binding energy divided by mass number (BE/A). Iron-56 has the highest BEN (~8.8 MeV), making it the most tightly bound nucleus. Reactions moving toward Fe-56 release energy."
+        "definition": "Binding energy divided by mass number (BE/A). Nickel-62 has the highest BEN (~8.79 MeV), making it the most tightly bound nucleus; iron-56, just behind it, has the lowest mass per nucleon. Reactions moving toward this iron–nickel peak release energy."
       },
       "halfLife": {
         "term": "Half-Life",

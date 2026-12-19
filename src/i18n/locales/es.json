@@ -304,14 +304,14 @@
     "nuclearType": "Tipo nuclear",
     "boson": "Bosón",
     "fermion": "Fermión",
-    "halfLife": "Vida media",
-    "halfLifeYears": "Vida media (años)",
-    "logHalfLife": "Log₁₀ Vida media",
+    "halfLife": "Semivida",
+    "halfLifeYears": "Semivida (años)",
+    "logHalfLife": "Log₁₀ Semivida",
     "abundance": "Abundancia",
     "abundancePercent": "Abundancia (%)",
     "stableNuclide": "Estable",
     "legend": "Leyenda",
-    "noStableIsotopes": "Sin isótopos estables (vida media < 10⁹ años)",
+    "noStableIsotopes": "Sin isótopos estables (semivida < 10⁹ años)",
     "hydrogenIsotopes": "Isótopos del hidrógeno",
     "deuterium": "Deuterio",
     "tritium": "Tritio",
@@ -359,7 +359,7 @@
     "earthsCrust": "Corteza terrestre",
     "solarSystem": "Sistema solar",
     "isotopicRelative": "El % isotópico es relativo a todos los isótopos de {{element}}",
-    "logHalfLifeYears": "Log₁₀ Vida media",
+    "logHalfLifeYears": "Log₁₀ Semivida",
     "stableOrLongLived": "Estable o de vida muy larga",
     "shortLivedRadioactive": "Radiactivo de vida corta",
     "viewDaughterNuclide": "Ver nucleido hijo",
@@ -387,7 +387,7 @@
     "electricalConductivity": "Conductividad eléctrica",
     "valueYears": "{{value}} años",
     "longLived": "Larga vida",
-    "longLivedTooltip": "Vida media superior a 1000 millones de años: prácticamente estable en escalas de tiempo humanas, pero aún radiactivo."
+    "longLivedTooltip": "Semivida superior a 1000 millones de años: prácticamente estable en escalas de tiempo humanas, pero aún radiactivo."
   },
   "reactions": {
     "reaction": "Reacción",
@@ -603,9 +603,9 @@
     "description": "Carta interactiva de nucleidos representados por número de protones (Z) frente a número de neutrones (N), codificados por color según su estabilidad",
     "sectionTitle": "Carta de nucleidos (diagrama de Segrè)",
     "stable": "Estable (>10⁹ años)",
-    "longHalfLife": "Vida media larga (>100 años)",
-    "shortHalfLife": "Vida media corta (<100 años)",
-    "unknown": "Vida media desconocida",
+    "longHalfLife": "Semivida larga (>100 años)",
+    "shortHalfLife": "Semivida corta (<100 años)",
+    "unknown": "Semivida desconocida",
     "magicNumbers": "Números mágicos",
     "valleyOfStability": "Valle de estabilidad",
     "legend": "Leyenda",
@@ -1232,7 +1232,7 @@
       },
       "iron56": {
         "name": "Hierro-56: máxima energía de enlace",
-        "description": "El Fe-56 tiene la mayor energía de enlace por nucleón de todos los nucleidos, lo que lo convierte en el punto final de la nucleosíntesis estelar."
+        "description": "El Fe-56 se sitúa justo detrás del Ni-62 en la cima de la curva de energía de enlace y tiene la menor masa por nucleón de todos los nucleidos, lo que lo convierte en el punto final de la nucleosíntesis estelar."
       },
       "palladiumNae": {
         "name": "Análisis NAE del paladio",
@@ -1295,15 +1295,15 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Energía de enlace por nucleón (BEN)",
-        "definition": "Energía de enlace dividida por el número másico (BE/A). El hierro-56 tiene la BEN más alta (~8,8 MeV), lo que lo convierte en el núcleo más fuertemente ligado. Las reacciones que se aproximan al Fe-56 liberan energía."
+        "definition": "Energía de enlace dividida por el número másico (BE/A). El níquel-62 tiene la BEN más alta (~8,79 MeV), lo que lo convierte en el núcleo más fuertemente ligado; el hierro-56, justo detrás, tiene la menor masa por nucleón. Las reacciones que se aproximan a este pico del hierro y el níquel liberan energía."
       },
       "halfLife": {
-        "term": "Vida media",
-        "definition": "Tiempo necesario para que se desintegre la mitad de una muestra radiactiva. Va desde fracciones de segundo hasta miles de millones de años. En esta base de datos, un nucleido con log₁₀(vida media en años) > 9 se considera estable."
+        "term": "Semivida",
+        "definition": "Tiempo necesario para que se desintegre la mitad de una muestra radiactiva. Va desde fracciones de segundo hasta miles de millones de años. En esta base de datos, un nucleido con log₁₀(semivida en años) > 9 se considera estable."
       },
       "stableNuclide": {
         "term": "Nucleido estable",
-        "definition": "Nucleido que no experimenta desintegración radiactiva (o cuya vida media supera los 1000 millones de años). En esta base de datos, la estabilidad se define como LHL > 9."
+        "definition": "Nucleido que no experimenta desintegración radiactiva (o cuya semivida supera los 1000 millones de años). En esta base de datos, la estabilidad se define como LHL > 9."
       },
       "boson": {
         "term": "Bosón",
@@ -1387,7 +1387,7 @@
       },
       "lhl": {
         "term": "LHL",
-        "definition": "Log₁₀ de la vida media en años. Representación compacta de la vida media. LHL = 0 corresponde a 1 año y LHL = 9 a 1000 millones de años (umbral de estabilidad). Los valores negativos indican vidas medias inferiores a un año."
+        "definition": "Log₁₀ de la semivida en años. Representación compacta de la semivida. LHL = 0 corresponde a 1 año y LHL = 9 a 1000 millones de años (umbral de estabilidad). Los valores negativos indican semividas inferiores a un año."
       },
       "sus": {
         "term": "SUS",
@@ -1403,7 +1403,7 @@
       },
       "tritium": {
         "term": "Tritio (T)",
-        "definition": "Hidrógeno-3 (un protón + dos neutrones). Es radiactivo, con una vida media de 12,3 años. En la base de datos, el tritio usa el símbolo «T» en lugar de «H» con A=3."
+        "definition": "Hidrógeno-3 (un protón + dos neutrones). Es radiactivo, con una semivida de 12,3 años. En la base de datos, el tritio usa el símbolo «T» en lugar de «H» con A=3."
       },
       "protium": {
         "term": "Protio (H)",
@@ -1812,7 +1812,7 @@
     "nuclidesTable": "Tabla de nucleidos",
     "nuclidesTableDescription": "Explore todos los isótopos nucleares con energías de enlace, clasificaciones bosón/fermión e indicadores de estabilidad. Haga clic en cualquier fila para ver las propiedades detalladas en la pestaña Integrado.",
     "decaysTable": "Tabla de desintegraciones radiactivas",
-    "decaysTableDescription": "Explore los modos de desintegración radiactiva, vidas medias, energías e intensidades de todos los isótopos inestables. Haga clic en cualquier fila para ver el nucleido padre en la pestaña Integrado.",
+    "decaysTableDescription": "Explore los modos de desintegración radiactiva, semividas, energías e intensidades de todos los isótopos inestables. Haga clic en cualquier fila para ver el nucleido padre en la pestaña Integrado.",
     "searchElements": "Buscar elementos por símbolo o nombre...",
     "searchNuclides": "Buscar nucleidos por nombre de elemento, símbolo, Z o A...",
     "searchDecays": "Buscar desintegraciones por elemento, modo de desintegración o tipo de radiación...",

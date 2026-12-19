@@ -1232,7 +1232,7 @@
       },
       "iron56": {
         "name": "Fer 56 — énergie de liaison maximale",
-        "description": "Le Fe-56 possède l'énergie de liaison par nucléon la plus élevée de tous les nucléides, ce qui en fait le point final de la nucléosynthèse stellaire."
+        "description": "Le Fe-56 se situe juste derrière le Ni-62 au sommet de la courbe d'énergie de liaison et possède la plus faible masse par nucléon de tous les nucléides, ce qui en fait le point final de la nucléosynthèse stellaire."
       },
       "palladiumNae": {
         "name": "Analyse NAE du palladium",
@@ -1295,7 +1295,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Énergie de liaison par nucléon (BEN)",
-        "definition": "Énergie de liaison divisée par le nombre de masse (BE/A). Le fer 56 possède la BEN la plus élevée (~8,8 MeV), ce qui en fait le noyau le plus fortement lié. Les réactions qui tendent vers Fe-56 libèrent de l'énergie."
+        "definition": "Énergie de liaison divisée par le nombre de masse (BE/A). Le nickel 62 possède la BEN la plus élevée (~8,79 MeV), ce qui en fait le noyau le plus fortement lié ; le fer 56, juste derrière, a la plus faible masse par nucléon. Les réactions qui tendent vers ce pic fer-nickel libèrent de l'énergie."
       },
       "halfLife": {
         "term": "Demi-vie",

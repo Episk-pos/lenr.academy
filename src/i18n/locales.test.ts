@@ -133,6 +133,17 @@ describe('i18n locale consistency', () => {
     expect(Object.keys(identicalAllowlist.locales).sort()).toEqual(Object.keys(locales).sort());
   });
 
+  it('has no HTML entities in any value (interpolation does not unescape them)', () => {
+    // escapeValue is false and React renders text verbatim, so "&amp;" would show literally
+    const entity = /&(?:[a-z]+|#\d+|#x[\da-f]+);/i;
+    const offenders = Object.entries({ en, ...locales }).flatMap(([locale, translations]) =>
+      Object.entries(flattenStrings(translations as Record<string, unknown>))
+        .filter(([, value]) => entity.test(value))
+        .map(([key, value]) => `${locale}:${key}: ${value}`),
+    );
+    expect(offenders, 'use the literal character instead of an HTML entity').toEqual([]);
+  });
+
   for (const [locale, translations] of Object.entries(locales)) {
     describe(`${locale} locale`, () => {
       const identical = new Set(
