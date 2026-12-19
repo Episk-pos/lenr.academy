@@ -1180,7 +1180,18 @@
     "byproductLabel": "biprodukt",
     "cycleAroundCatalyst": "← reaktionerna cirkulerar kring katalysatorn →",
     "cycleIconLabel_one": "Cykel med {{count}} steg",
-    "cycleIconLabel_other": "Cykel med {{count}} steg"
+    "cycleIconLabel_other": "Cykel med {{count}} steg",
+    "columnClosure": "Slutenhet",
+    "closurePartial": "Delvis",
+    "closureHasFullyFedLeg": "Helt matat steg",
+    "closureFullyClosed": "Helt sluten",
+    "closurePartialDesc": "Varje steg behöver minst en insats utifrån cykeln (bränsle).",
+    "closureHasFullyFedLegDesc": "Minst ett steg matas helt inifrån cykeln och behöver ingen extern tillförsel.",
+    "closureFullyClosedDesc": "Varje steg matas inifrån cykeln; ingen extern tillförsel behövs.",
+    "stepExternallyFed": "Externt matat: minst en insats måste komma utifrån cykeln.",
+    "stepFullyFed": "Helt matat: varje insats produceras inom cykeln.",
+    "stepCatalyticallyClosed": "Katalytiskt slutet: varje insats återbildas i ett senare steg.",
+    "legendFullyFedStep": "Helt matat steg (ingen extern tillförsel)"
   },
   "help": {
     "title": "Hjälp & ordlista",

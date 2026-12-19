@@ -1180,7 +1180,18 @@
     "byproductLabel": "yan ürün",
     "cycleAroundCatalyst": "← reaksiyonlar katalizör etrafında döner →",
     "cycleIconLabel_one": "{{count}} adımlı döngü",
-    "cycleIconLabel_other": "{{count}} adımlı döngü"
+    "cycleIconLabel_other": "{{count}} adımlı döngü",
+    "columnClosure": "Kapanma",
+    "closurePartial": "Kısmi",
+    "closureHasFullyFedLeg": "Tamamen beslenen adım",
+    "closureFullyClosed": "Tamamen kapalı",
+    "closurePartialDesc": "Her adım, döngü dışından en az bir girdiye (yakıt) ihtiyaç duyar.",
+    "closureHasFullyFedLegDesc": "En az bir adım tamamen döngünün içinden beslenir ve dış girdiye ihtiyaç duymaz.",
+    "closureFullyClosedDesc": "Her adım döngünün içinden beslenir; dış girdi gerekmez.",
+    "stepExternallyFed": "Dışarıdan beslenen: en az bir girdi döngü dışından gelmelidir.",
+    "stepFullyFed": "Tamamen beslenen: her girdi döngü içinde üretilir.",
+    "stepCatalyticallyClosed": "Katalitik olarak kapalı: her girdi daha sonraki bir adımda yeniden üretilir.",
+    "legendFullyFedStep": "Tamamen beslenen adım (dış girdi yok)"
   },
   "help": {
     "title": "Yardım ve Sözlük",

@@ -1180,7 +1180,18 @@
     "byproductLabel": "biprodukt",
     "cycleAroundCatalyst": "← reaksjonene går i syklus rundt katalysatoren →",
     "cycleIconLabel_one": "Syklus med {{count}} steg",
-    "cycleIconLabel_other": "Syklus med {{count}} steg"
+    "cycleIconLabel_other": "Syklus med {{count}} steg",
+    "columnClosure": "Lukking",
+    "closurePartial": "Delvis",
+    "closureHasFullyFedLeg": "Fullt forsynt trinn",
+    "closureFullyClosed": "Helt lukket",
+    "closurePartialDesc": "Hvert trinn trenger minst én tilførsel utenfra syklusen (brensel).",
+    "closureHasFullyFedLegDesc": "Minst ett trinn forsynes helt innenfra syklusen og trenger ingen ekstern tilførsel.",
+    "closureFullyClosedDesc": "Hvert trinn forsynes innenfra syklusen; ingen ekstern tilførsel trengs.",
+    "stepExternallyFed": "Eksternt forsynt: minst én tilførsel må komme utenfra syklusen.",
+    "stepFullyFed": "Fullt forsynt: hver tilførsel produseres i syklusen.",
+    "stepCatalyticallyClosed": "Katalytisk lukket: hver tilførsel gjenskapes i et senere trinn.",
+    "legendFullyFedStep": "Fullt forsynt trinn (ingen ekstern tilførsel)"
   },
   "help": {
     "title": "Hjelp og ordliste",

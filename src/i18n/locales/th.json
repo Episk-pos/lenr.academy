@@ -1180,7 +1180,18 @@
     "byproductLabel": "ผลพลอยได้",
     "cycleAroundCatalyst": "← ปฏิกิริยาหมุนเวียนรอบตัวเร่งปฏิกิริยา →",
     "cycleIconLabel_one": "วัฏจักรที่มี {{count}} ขั้นตอน",
-    "cycleIconLabel_other": "วัฏจักรที่มี {{count}} ขั้นตอน"
+    "cycleIconLabel_other": "วัฏจักรที่มี {{count}} ขั้นตอน",
+    "columnClosure": "ความปิด",
+    "closurePartial": "บางส่วน",
+    "closureHasFullyFedLeg": "มีขั้นที่ป้อนเต็ม",
+    "closureFullyClosed": "ปิดสมบูรณ์",
+    "closurePartialDesc": "ทุกขั้นต้องการอินพุตจากนอกวัฏจักรอย่างน้อยหนึ่งรายการ (เชื้อเพลิง)",
+    "closureHasFullyFedLegDesc": "มีอย่างน้อยหนึ่งขั้นที่ได้รับการป้อนจากภายในวัฏจักรทั้งหมดและไม่ต้องการอินพุตภายนอก",
+    "closureFullyClosedDesc": "ทุกขั้นได้รับการป้อนจากภายในวัฏจักร ไม่ต้องการอินพุตภายนอก",
+    "stepExternallyFed": "ป้อนจากภายนอก: อินพุตอย่างน้อยหนึ่งรายการต้องมาจากนอกวัฏจักร",
+    "stepFullyFed": "ป้อนเต็ม: อินพุตทุกรายการถูกผลิตภายในวัฏจักร",
+    "stepCatalyticallyClosed": "ปิดเชิงเร่งปฏิกิริยา: อินพุตทุกรายการถูกสร้างใหม่ในขั้นถัดไป",
+    "legendFullyFedStep": "ขั้นที่ป้อนเต็ม (ไม่มีอินพุตภายนอก)"
   },
   "help": {
     "title": "ความช่วยเหลือและอภิธานศัพท์",

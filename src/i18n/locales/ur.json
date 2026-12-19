@@ -1180,7 +1180,18 @@
     "byproductLabel": "ضمنی پیداوار",
     "cycleAroundCatalyst": "← تعامل عمل انگیز کے گرد گھومتے ہیں →",
     "cycleIconLabel_one": "{{count}} مرحلے والا سائیکل",
-    "cycleIconLabel_other": "{{count}} مراحل والا سائیکل"
+    "cycleIconLabel_other": "{{count}} مراحل والا سائیکل",
+    "columnClosure": "بندش",
+    "closurePartial": "جزوی",
+    "closureHasFullyFedLeg": "مکمل طور پر فراہم مرحلہ",
+    "closureFullyClosed": "مکمل طور پر بند",
+    "closurePartialDesc": "ہر مرحلے کو چکر کے باہر سے کم از کم ایک ان پٹ (ایندھن) درکار ہے۔",
+    "closureHasFullyFedLegDesc": "کم از کم ایک مرحلہ مکمل طور پر چکر کے اندر سے فراہم ہوتا ہے اور اسے بیرونی ان پٹ درکار نہیں۔",
+    "closureFullyClosedDesc": "ہر مرحلہ چکر کے اندر سے فراہم ہوتا ہے؛ کسی بیرونی ان پٹ کی ضرورت نہیں۔",
+    "stepExternallyFed": "بیرونی فراہمی: کم از کم ایک ان پٹ چکر کے باہر سے آنا چاہیے۔",
+    "stepFullyFed": "مکمل فراہمی: ہر ان پٹ چکر کے اندر پیدا ہوتا ہے۔",
+    "stepCatalyticallyClosed": "عمل انگیزی طور پر بند: ہر ان پٹ بعد کے کسی مرحلے میں دوبارہ بنتا ہے۔",
+    "legendFullyFedStep": "مکمل طور پر فراہم مرحلہ (کوئی بیرونی ان پٹ نہیں)"
   },
   "help": {
     "title": "مدد اور فرہنگ",

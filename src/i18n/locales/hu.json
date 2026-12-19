@@ -1180,7 +1180,18 @@
     "byproductLabel": "melléktermék",
     "cycleAroundCatalyst": "← a reakciók a katalizátor körül keringenek →",
     "cycleIconLabel_one": "{{count}} lépéses ciklus",
-    "cycleIconLabel_other": "{{count}} lépéses ciklus"
+    "cycleIconLabel_other": "{{count}} lépéses ciklus",
+    "columnClosure": "Zártság",
+    "closurePartial": "Részleges",
+    "closureHasFullyFedLeg": "Teljesen táplált lépés",
+    "closureFullyClosed": "Teljesen zárt",
+    "closurePartialDesc": "Minden lépésnek legalább egy, a cikluson kívülről érkező bemenet kell (üzemanyag).",
+    "closureHasFullyFedLegDesc": "Legalább egy lépés teljesen a ciklus belsejéből táplálkozik, külső bemenet nélkül.",
+    "closureFullyClosedDesc": "Minden lépés a ciklus belsejéből táplálkozik; nincs szükség külső bemenetre.",
+    "stepExternallyFed": "Kívülről táplált: legalább egy bemenetnek a cikluson kívülről kell érkeznie.",
+    "stepFullyFed": "Teljesen táplált: minden bemenet a cikluson belül keletkezik.",
+    "stepCatalyticallyClosed": "Katalitikusan zárt: minden bemenet egy későbbi lépésben újraképződik.",
+    "legendFullyFedStep": "Teljesen táplált lépés (külső bemenet nélkül)"
   },
   "help": {
     "title": "Súgó és szójegyzék",

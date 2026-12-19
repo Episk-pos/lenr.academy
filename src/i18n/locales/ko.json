@@ -1180,7 +1180,18 @@
     "byproductLabel": "부산물",
     "cycleAroundCatalyst": "← 촉매를 중심으로 반응이 순환합니다 →",
     "cycleIconLabel_one": "{{count}}단계 순환",
-    "cycleIconLabel_other": "{{count}}단계 순환"
+    "cycleIconLabel_other": "{{count}}단계 순환",
+    "columnClosure": "폐쇄도",
+    "closurePartial": "부분",
+    "closureHasFullyFedLeg": "완전 공급 단계 포함",
+    "closureFullyClosed": "완전 폐쇄",
+    "closurePartialDesc": "모든 단계가 사이클 외부의 입력(연료)을 최소 하나 필요로 합니다.",
+    "closureHasFullyFedLegDesc": "최소 한 단계가 사이클 내부에서 완전히 공급되어 외부 입력이 필요 없습니다.",
+    "closureFullyClosedDesc": "모든 단계가 사이클 내부에서 공급되며 외부 입력이 필요 없습니다.",
+    "stepExternallyFed": "외부 공급: 최소 하나의 입력이 사이클 외부에서 와야 합니다.",
+    "stepFullyFed": "완전 공급: 모든 입력이 사이클 내부에서 생성됩니다.",
+    "stepCatalyticallyClosed": "촉매적 폐쇄: 모든 입력이 이후 단계에서 재생됩니다.",
+    "legendFullyFedStep": "완전 공급 단계(외부 입력 없음)"
   },
   "help": {
     "title": "도움말 및 용어집",

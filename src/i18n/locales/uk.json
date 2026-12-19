@@ -1188,7 +1188,18 @@
     "cycleIconLabel_one": "Цикл із {{count}} кроку",
     "cycleIconLabel_few": "Цикл із {{count}} кроків",
     "cycleIconLabel_many": "Цикл із {{count}} кроків",
-    "cycleIconLabel_other": "Цикл із {{count}} кроку"
+    "cycleIconLabel_other": "Цикл із {{count}} кроку",
+    "columnClosure": "Замкненість",
+    "closurePartial": "Часткова",
+    "closureHasFullyFedLeg": "Повністю живлений крок",
+    "closureFullyClosed": "Повністю замкнений",
+    "closurePartialDesc": "Кожному кроку потрібен щонайменше один вхід ззовні циклу (паливо).",
+    "closureHasFullyFedLegDesc": "Щонайменше один крок повністю живиться зсередини циклу й не потребує зовнішнього входу.",
+    "closureFullyClosedDesc": "Кожен крок живиться зсередини циклу; зовнішній вхід не потрібен.",
+    "stepExternallyFed": "Зовнішнє живлення: щонайменше один вхід має надходити ззовні циклу.",
+    "stepFullyFed": "Повне живлення: кожен вхід утворюється всередині циклу.",
+    "stepCatalyticallyClosed": "Каталітично замкнений: кожен вхід відновлюється на пізнішому кроці.",
+    "legendFullyFedStep": "Повністю живлений крок (без зовнішнього входу)"
   },
   "help": {
     "title": "Довідка та глосарій",

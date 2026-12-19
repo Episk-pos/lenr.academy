@@ -1180,7 +1180,18 @@
     "byproductLabel": "sivutuote",
     "cycleAroundCatalyst": "← reaktiot kiertävät katalyytin ympäri →",
     "cycleIconLabel_one": "Sykli, {{count}} vaihe",
-    "cycleIconLabel_other": "Sykli, {{count}} vaihetta"
+    "cycleIconLabel_other": "Sykli, {{count}} vaihetta",
+    "columnClosure": "Sulkeutuminen",
+    "closurePartial": "Osittainen",
+    "closureHasFullyFedLeg": "Täysin syötetty vaihe",
+    "closureFullyClosed": "Täysin suljettu",
+    "closurePartialDesc": "Jokainen vaihe tarvitsee vähintään yhden syötteen syklin ulkopuolelta (polttoaine).",
+    "closureHasFullyFedLegDesc": "Vähintään yksi vaihe saa kaikki syötteensä syklin sisältä eikä tarvitse ulkoista syöttöä.",
+    "closureFullyClosedDesc": "Jokainen vaihe saa syötteensä syklin sisältä; ulkoista syöttöä ei tarvita.",
+    "stepExternallyFed": "Ulkoisesti syötetty: vähintään yhden syötteen on tultava syklin ulkopuolelta.",
+    "stepFullyFed": "Täysin syötetty: jokainen syöte tuotetaan syklin sisällä.",
+    "stepCatalyticallyClosed": "Katalyyttisesti suljettu: jokainen syöte uusiutuu myöhemmässä vaiheessa.",
+    "legendFullyFedStep": "Täysin syötetty vaihe (ei ulkoista syöttöä)"
   },
   "help": {
     "title": "Ohje ja sanasto",

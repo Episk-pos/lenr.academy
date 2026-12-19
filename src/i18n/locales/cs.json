@@ -1188,7 +1188,18 @@
     "cycleIconLabel_one": "Cyklus s {{count}} krokem",
     "cycleIconLabel_few": "Cyklus se {{count}} kroky",
     "cycleIconLabel_many": "Cyklus s {{count}} kroku",
-    "cycleIconLabel_other": "Cyklus s {{count}} kroky"
+    "cycleIconLabel_other": "Cyklus s {{count}} kroky",
+    "columnClosure": "Uzavřenost",
+    "closurePartial": "Částečná",
+    "closureHasFullyFedLeg": "Plně napájený krok",
+    "closureFullyClosed": "Plně uzavřený",
+    "closurePartialDesc": "Každý krok potřebuje alespoň jeden vstup zvenčí cyklu (palivo).",
+    "closureHasFullyFedLegDesc": "Alespoň jeden krok je plně napájen zevnitř cyklu a nepotřebuje vnější vstup.",
+    "closureFullyClosedDesc": "Každý krok je napájen zevnitř cyklu; vnější vstup není potřeba.",
+    "stepExternallyFed": "Napájen zvenčí: alespoň jeden vstup musí přijít zvenčí cyklu.",
+    "stepFullyFed": "Plně napájen: každý vstup vzniká uvnitř cyklu.",
+    "stepCatalyticallyClosed": "Katalyticky uzavřen: každý vstup se obnoví v pozdějším kroku.",
+    "legendFullyFedStep": "Plně napájený krok (bez vnějšího vstupu)"
   },
   "help": {
     "title": "Nápověda a glosář",

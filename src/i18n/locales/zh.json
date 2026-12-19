@@ -1180,7 +1180,18 @@
     "byproductLabel": "副产物",
     "cycleAroundCatalyst": "← 反应围绕催化剂循环 →",
     "cycleIconLabel_one": "{{count}} 步循环",
-    "cycleIconLabel_other": "{{count}} 步循环"
+    "cycleIconLabel_other": "{{count}} 步循环",
+    "columnClosure": "闭合程度",
+    "closurePartial": "部分闭合",
+    "closureHasFullyFedLeg": "含完全供给步骤",
+    "closureFullyClosed": "完全闭合",
+    "closurePartialDesc": "每个步骤都至少需要一个来自循环外部的输入（燃料）。",
+    "closureHasFullyFedLegDesc": "至少有一个步骤完全由循环内部供给，无需外部输入。",
+    "closureFullyClosedDesc": "每个步骤都由循环内部供给，无需外部输入。",
+    "stepExternallyFed": "外部供给：至少有一个输入必须来自循环外部。",
+    "stepFullyFed": "完全供给：每个输入都在循环内部产生。",
+    "stepCatalyticallyClosed": "催化闭合：每个输入都会在后续步骤中再生。",
+    "legendFullyFedStep": "完全供给步骤（无外部输入）"
   },
   "help": {
     "title": "帮助与术语表",
