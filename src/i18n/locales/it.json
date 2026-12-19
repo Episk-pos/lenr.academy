@@ -1187,7 +1187,7 @@
     "cycleIconLabel_many": "Ciclo di {{count}} passi",
     "columnClosure": "Chiusura",
     "closurePartial": "Parziale",
-    "closureHasFullyFedLeg": "Passo completamente alimentato",
+    "closureHasFullyFedLeg": "Con passo completamente alimentato",
     "closureFullyClosed": "Completamente chiuso",
     "closurePartialDesc": "Ogni passo richiede almeno un ingresso esterno al ciclo (combustibile).",
     "closureHasFullyFedLegDesc": "Almeno un passo è alimentato interamente dall’interno del ciclo e non richiede apporti esterni.",

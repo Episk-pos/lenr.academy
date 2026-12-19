@@ -44,20 +44,20 @@ const rowBadges = () =>
   screen
     .getAllByRole('button', { name: /cycle/i })
     .filter((el) => el.tagName === 'TR')
-    .map((row) => within(row).getByText(/Partial|Fully-fed leg|Fully closed/).textContent)
+    .map((row) => within(row).getByText(/Partial|Has fully-fed leg|Fully closed/).textContent)
 
 describe('CycleResultsTable closure badge', () => {
   it('shows a closure badge on each cycle row', () => {
     renderTable()
     expect(screen.getByText('Partial')).toHaveAttribute('data-closure', 'partial')
-    expect(screen.getByText('Fully-fed leg')).toHaveAttribute('data-closure', 'hasFullyFedLeg')
+    expect(screen.getByText('Has fully-fed leg')).toHaveAttribute('data-closure', 'hasFullyFedLeg')
   })
 
   it('sorts by closure type when the Closure header is clicked', () => {
     renderTable()
     // Default sort is energy desc: partial (30 MeV) first
-    expect(rowBadges()).toEqual(['Partial', 'Fully-fed leg'])
+    expect(rowBadges()).toEqual(['Partial', 'Has fully-fed leg'])
     fireEvent.click(screen.getByText('Closure'))
-    expect(rowBadges()).toEqual(['Fully-fed leg', 'Partial'])
+    expect(rowBadges()).toEqual(['Has fully-fed leg', 'Partial'])
   })
 })

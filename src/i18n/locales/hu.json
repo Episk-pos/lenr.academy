@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "{{count}} lépéses ciklus",
     "columnClosure": "Zártság",
     "closurePartial": "Részleges",
-    "closureHasFullyFedLeg": "Teljesen táplált lépés",
+    "closureHasFullyFedLeg": "Van teljesen táplált lépése",
     "closureFullyClosed": "Teljesen zárt",
     "closurePartialDesc": "Minden lépésnek legalább egy, a cikluson kívülről érkező bemenet kell (üzemanyag).",
     "closureHasFullyFedLegDesc": "Legalább egy lépés teljesen a ciklus belsejéből táplálkozik, külső bemenet nélkül.",

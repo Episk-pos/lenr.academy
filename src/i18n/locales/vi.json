@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Chu trình gồm {{count}} bước",
     "columnClosure": "Mức khép kín",
     "closurePartial": "Một phần",
-    "closureHasFullyFedLeg": "Bước được cấp đủ",
+    "closureHasFullyFedLeg": "Có bước được cấp đủ",
     "closureFullyClosed": "Khép kín hoàn toàn",
     "closurePartialDesc": "Mỗi bước cần ít nhất một đầu vào từ bên ngoài chu trình (nhiên liệu).",
     "closureHasFullyFedLegDesc": "Ít nhất một bước được cấp hoàn toàn từ bên trong chu trình và không cần đầu vào bên ngoài.",

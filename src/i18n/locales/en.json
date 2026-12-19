@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Cycle with {{count}} steps",
     "columnClosure": "Closure",
     "closurePartial": "Partial",
-    "closureHasFullyFedLeg": "Fully-fed leg",
+    "closureHasFullyFedLeg": "Has fully-fed leg",
     "closureFullyClosed": "Fully closed",
     "closurePartialDesc": "Every step needs at least one input from outside the cycle (fuel).",
     "closureHasFullyFedLegDesc": "At least one step is fed entirely from inside the cycle and needs no external input.",

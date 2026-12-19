@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Cyclus met {{count}} stappen",
     "columnClosure": "Sluiting",
     "closurePartial": "Gedeeltelijk",
-    "closureHasFullyFedLeg": "Volledig gevoede stap",
+    "closureHasFullyFedLeg": "Met volledig gevoede stap",
     "closureFullyClosed": "Volledig gesloten",
     "closurePartialDesc": "Elke stap heeft minstens één invoer van buiten de cyclus nodig (brandstof).",
     "closureHasFullyFedLegDesc": "Minstens één stap wordt volledig vanuit de cyclus gevoed en heeft geen externe invoer nodig.",

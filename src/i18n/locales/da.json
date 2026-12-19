@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Cyklus med {{count}} trin",
     "columnClosure": "Lukning",
     "closurePartial": "Delvis",
-    "closureHasFullyFedLeg": "Fuldt forsynet trin",
+    "closureHasFullyFedLeg": "Har fuldt forsynet trin",
     "closureFullyClosed": "Helt lukket",
     "closurePartialDesc": "Hvert trin kræver mindst ét input udefra cyklussen (brændsel).",
     "closureHasFullyFedLegDesc": "Mindst ét trin forsynes helt indefra cyklussen og kræver ingen ekstern tilførsel.",

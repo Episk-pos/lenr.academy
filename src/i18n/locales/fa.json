@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "چرخه با {{count}} مرحله",
     "columnClosure": "بسته‌بودن",
     "closurePartial": "جزئی",
-    "closureHasFullyFedLeg": "گام کاملاً تغذیه‌شده",
+    "closureHasFullyFedLeg": "دارای گام کاملاً تغذیه‌شده",
     "closureFullyClosed": "کاملاً بسته",
     "closurePartialDesc": "هر گام دست‌کم به یک ورودی از بیرون چرخه (سوخت) نیاز دارد.",
     "closureHasFullyFedLegDesc": "دست‌کم یک گام کاملاً از درون چرخه تغذیه می‌شود و به ورودی بیرونی نیاز ندارد.",

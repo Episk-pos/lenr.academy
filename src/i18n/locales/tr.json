@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "{{count}} adımlı döngü",
     "columnClosure": "Kapanma",
     "closurePartial": "Kısmi",
-    "closureHasFullyFedLeg": "Tamamen beslenen adım",
+    "closureHasFullyFedLeg": "Tamamen beslenen adımı var",
     "closureFullyClosed": "Tamamen kapalı",
     "closurePartialDesc": "Her adım, döngü dışından en az bir girdiye (yakıt) ihtiyaç duyar.",
     "closureHasFullyFedLegDesc": "En az bir adım tamamen döngünün içinden beslenir ve dış girdiye ihtiyaç duymaz.",

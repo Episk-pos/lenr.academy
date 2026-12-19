@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Sykli, {{count}} vaihetta",
     "columnClosure": "Sulkeutuminen",
     "closurePartial": "Osittainen",
-    "closureHasFullyFedLeg": "Täysin syötetty vaihe",
+    "closureHasFullyFedLeg": "Sisältää täysin syötetyn vaiheen",
     "closureFullyClosed": "Täysin suljettu",
     "closurePartialDesc": "Jokainen vaihe tarvitsee vähintään yhden syötteen syklin ulkopuolelta (polttoaine).",
     "closureHasFullyFedLegDesc": "Vähintään yksi vaihe saa kaikki syötteensä syklin sisältä eikä tarvitse ulkoista syöttöä.",

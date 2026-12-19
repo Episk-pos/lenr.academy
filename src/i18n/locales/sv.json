@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Cykel med {{count}} steg",
     "columnClosure": "Slutenhet",
     "closurePartial": "Delvis",
-    "closureHasFullyFedLeg": "Helt matat steg",
+    "closureHasFullyFedLeg": "Har helt matat steg",
     "closureFullyClosed": "Helt sluten",
     "closurePartialDesc": "Varje steg behöver minst en insats utifrån cykeln (bränsle).",
     "closureHasFullyFedLegDesc": "Minst ett steg matas helt inifrån cykeln och behöver ingen extern tillförsel.",

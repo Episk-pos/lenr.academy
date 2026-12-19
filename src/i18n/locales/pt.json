@@ -1185,7 +1185,7 @@
     "cycleIconLabel_many": "Ciclo com {{count}} etapas",
     "columnClosure": "Fechamento",
     "closurePartial": "Parcial",
-    "closureHasFullyFedLeg": "Etapa totalmente alimentada",
+    "closureHasFullyFedLeg": "Com etapa totalmente alimentada",
     "closureFullyClosed": "Totalmente fechado",
     "closurePartialDesc": "Cada etapa precisa de pelo menos uma entrada de fora do ciclo (combustível).",
     "closureHasFullyFedLegDesc": "Pelo menos uma etapa é alimentada inteiramente de dentro do ciclo e não precisa de entrada externa.",

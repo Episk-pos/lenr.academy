@@ -1183,7 +1183,7 @@
     "cycleIconLabel_other": "Mzunguko wenye hatua {{count}}",
     "columnClosure": "Ufungaji",
     "closurePartial": "Sehemu",
-    "closureHasFullyFedLeg": "Hatua inayolishwa kikamilifu",
+    "closureHasFullyFedLeg": "Ina hatua inayolishwa kikamilifu",
     "closureFullyClosed": "Imefungwa kikamilifu",
     "closurePartialDesc": "Kila hatua inahitaji angalau ingizo moja kutoka nje ya mzunguko (mafuta).",
     "closureHasFullyFedLegDesc": "Angalau hatua moja inalishwa kikamilifu kutoka ndani ya mzunguko na haihitaji ingizo la nje.",
