@@ -91,7 +91,7 @@ export const EXAMPLE_QUERIES: ExampleQuery[] = [
   {
     key: 'iron56',
     name: 'Iron-56 — Peak Binding Energy',
-    description: 'Fe-56 has the highest binding energy per nucleon of any nuclide, making it the endpoint of stellar nucleosynthesis.',
+    description: 'Fe-56 sits near the top of the binding energy curve, only slightly below Ni-62, and has the lowest mass per nucleon of any nuclide, making it the endpoint of stellar nucleosynthesis.',
     queryType: 'element-data',
     elementZ: 26,
     elementA: 56,

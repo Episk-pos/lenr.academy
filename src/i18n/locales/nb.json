@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Jern-56 – høyest bindingsenergi",
-        "description": "Fe-56 har den høyeste bindingsenergien per nukleon av alle nuklider, noe som gjør det til endepunktet for stjernenukleosyntesen."
+        "description": "Fe-56 ligger nær toppen av bindingsenergikurven, bare litt under Ni-62, og har den laveste massen per nukleon av alle nuklider, noe som gjør det til endepunktet for stjernenukleosyntesen."
       },
       "palladiumNae": {
         "name": "NAE-analyse for palladium",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Bindingsenergi per nukleon (BEN)",
-        "definition": "Bindingsenergien delt på massetallet (BE/A). Jern-56 har den høyeste BEN-verdien (~8,8 MeV) og er dermed den mest fast bundne kjernen. Reaksjoner som går i retning av Fe-56, frigjør energi."
+        "definition": "Bindingsenergien delt på massetallet (BE/A). Nikkel-62 har den høyeste BEN-verdien (~8,79 MeV) og er dermed den mest fast bundne kjernen; jern-56, som ligger bare litt lavere, har den laveste massen per nukleon. Reaksjoner som går i retning av denne jern–nikkel-toppen, frigjør energi."
       },
       "halfLife": {
         "term": "Halveringstid",

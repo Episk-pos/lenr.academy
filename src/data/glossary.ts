@@ -50,7 +50,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Binding Energy per Nucleon (BEN)',
-    definition: 'Binding energy divided by mass number (BE/A). Iron-56 has the highest BEN (~8.8 MeV), making it the most tightly bound nucleus. Reactions moving toward Fe-56 release energy.',
+    definition: 'Binding energy divided by mass number (BE/A). Nickel-62 has the highest BEN (~8.79 MeV), making it the most tightly bound nucleus; iron-56, only slightly lower, has the lowest mass per nucleon. Reactions moving toward this iron–nickel peak release energy.',
     category: 'nuclear',
     relatedTerms: ['Binding Energy (BE)', 'MeV'],
     i18nKey: 'help.glossaryTerms.bindingEnergyPerNucleon',

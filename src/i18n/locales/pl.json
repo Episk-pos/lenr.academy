@@ -1238,7 +1238,7 @@
       },
       "iron56": {
         "name": "Żelazo-56 — szczyt energii wiązania",
-        "description": "Fe-56 ma najwyższą energię wiązania na nukleon spośród wszystkich nuklidów, co czyni go punktem końcowym nukleosyntezy gwiazdowej."
+        "description": "Fe-56 znajduje się w pobliżu szczytu krzywej energii wiązania, tylko nieznacznie poniżej Ni-62, i ma najniższą masę na nukleon spośród wszystkich nuklidów, co czyni go punktem końcowym nukleosyntezy gwiazdowej."
       },
       "palladiumNae": {
         "name": "Analiza NAE palladu",
@@ -1301,7 +1301,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Energia wiązania na nukleon (BEN)",
-        "definition": "Energia wiązania podzielona przez liczbę masową (BE/A). Żelazo-56 ma najwyższą wartość BEN (~8,8 MeV), co czyni je najsilniej związanym jądrem. Reakcje prowadzące w kierunku Fe-56 uwalniają energię."
+        "definition": "Energia wiązania podzielona przez liczbę masową (BE/A). Nikiel-62 ma najwyższą wartość BEN (~8,79 MeV), co czyni go najsilniej związanym jądrem; żelazo-56, tylko nieznacznie niżej, ma najniższą masę na nukleon. Reakcje prowadzące w kierunku tego szczytu żelaza i niklu uwalniają energię."
       },
       "halfLife": {
         "term": "Czas połowicznego rozpadu",

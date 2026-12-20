@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Vas-56 — a kötési energia csúcsa",
-        "description": "A Fe-56 rendelkezik a legnagyobb nukleononkénti kötési energiával az összes nuklid közül, így ez a csillagok nukleoszintézisének végpontja."
+        "description": "A Fe-56 a kötésienergia-görbe csúcsának közelében, csak kissé a Ni-62 alatt helyezkedik el, és az összes nuklid közül neki a legkisebb a nukleononkénti tömege, így ez a csillagok nukleoszintézisének végpontja."
       },
       "palladiumNae": {
         "name": "Palládium NAE-elemzése",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Nukleononkénti kötési energia (BEN)",
-        "definition": "A kötési energia osztva a tömegszámmal (BE/A). A vas-56 rendelkezik a legnagyobb BEN-értékkel (~8,8 MeV), így ez a legerősebben kötött atommag. A Fe-56 felé haladó reakciók energiát szabadítanak fel."
+        "definition": "A kötési energia osztva a tömegszámmal (BE/A). A nikkel-62 rendelkezik a legnagyobb BEN-értékkel (~8,79 MeV), így ez a legerősebben kötött atommag; a csak kissé elmaradó vas-56 nukleononkénti tömege a legkisebb. Az e vas–nikkel csúcs felé haladó reakciók energiát szabadítanak fel."
       },
       "halfLife": {
         "term": "Felezési idő",

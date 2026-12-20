@@ -1230,7 +1230,7 @@
       },
       "iron56": {
         "name": "Rauta-56 – suurin sidosenergia",
-        "description": "Fe-56:lla on suurin sidosenergia nukleonia kohden kaikista nuklideista, mikä tekee siitä tähtien nukleosynteesin päätepisteen."
+        "description": "Fe-56 on lähellä sidosenergiakäyrän huippua, vain hieman Ni-62:n alapuolella, ja sillä on pienin massa nukleonia kohden kaikista nuklideista, mikä tekee siitä tähtien nukleosynteesin päätepisteen."
       },
       "palladiumNae": {
         "name": "Palladiumin NAE-analyysi",
@@ -1293,7 +1293,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Sidosenergia nukleonia kohden (BEN)",
-        "definition": "Sidosenergia jaettuna massaluvulla (BE/A). Rauta-56:lla on suurin BEN (~8,8 MeV), joten se on kaikkein tiukimmin sitoutunut ydin. Kohti Fe-56:ta etenevät reaktiot vapauttavat energiaa."
+        "definition": "Sidosenergia jaettuna massaluvulla (BE/A). Nikkeli-62:lla on suurin BEN (~8,79 MeV), joten se on kaikkein tiukimmin sitoutunut ydin; vain hieman alemman BEN:n omaavalla rauta-56:lla on pienin massa nukleonia kohden. Kohti tätä rauta–nikkeli-huippua etenevät reaktiot vapauttavat energiaa."
       },
       "halfLife": {
         "term": "Puoliintumisaika",

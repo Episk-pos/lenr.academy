@@ -1232,7 +1232,7 @@
       },
       "iron56": {
         "name": "Ferro-56 — Pico de Energia de Ligação",
-        "description": "O Fe-56 tem a maior energia de ligação por núcleon de todos os nuclídeos, sendo o ponto final da nucleossíntese estelar."
+        "description": "O Fe-56 fica perto do topo da curva de energia de ligação, apenas ligeiramente abaixo do Ni-62, e tem a menor massa por núcleon de todos os nuclídeos, sendo o ponto final da nucleossíntese estelar."
       },
       "palladiumNae": {
         "name": "Análise NAE do Paládio",
@@ -1295,7 +1295,7 @@
       },
       "bindingEnergyPerNucleon": {
         "term": "Energia de Ligação por Núcleon (BEN)",
-        "definition": "Energia de ligação dividida pelo número de massa (BE/A). O ferro-56 tem a maior BEN (~8,8 MeV), sendo o núcleo mais fortemente ligado. Reações que se aproximam do Fe-56 liberam energia."
+        "definition": "Energia de ligação dividida pelo número de massa (BE/A). O níquel-62 tem a maior BEN (~8,79 MeV), sendo o núcleo mais fortemente ligado; o ferro-56, apenas ligeiramente abaixo, tem a menor massa por núcleon. Reações que se aproximam deste pico do ferro e do níquel liberam energia."
       },
       "halfLife": {
         "term": "Meia-vida",
