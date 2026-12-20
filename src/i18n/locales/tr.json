@@ -386,7 +386,8 @@
     "electricalConductivity": "Elektriksel İletkenlik",
     "valueYears": "{{value}} yıl",
     "longLived": "Uzun ömürlü",
-    "longLivedTooltip": "Yarı ömrü 1 milyar yılın üzerinde: insan zaman ölçeğinde fiilen kararlı, ancak yine de radyoaktif."
+    "longLivedTooltip": "Yarı ömrü 1 milyar yılın üzerinde: insan zaman ölçeğinde fiilen kararlı, ancak yine de radyoaktif.",
+    "iaeaSourceTag": "(UAEA)"
   },
   "reactions": {
     "reaction": "Reaksiyon",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Bu sürüm için değişiklik günlüğü ayrıntısı sağlanmadı.",
     "latestRelease": "En Son Sürüm",
     "releaseNotesUnavailable": "Bu derleme için ayrıntılı sürüm notları mevcut değil.",
-    "releaseNotesLoadFailed": "Sürüm notları yüklenemedi."
+    "releaseNotesLoadFailed": "Sürüm notları yüklenemedi.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "Görünür sütunları özelleştir",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Parkhomov nükleer reaksiyon veritabanı indiriliyor...",
     "initializingMessage": "Veritabanı motoru başlatılıyor...",
     "cachedNotice": "Bu veritabanı, sonraki ziyaretlerinizde anında yüklenmesi için önbelleğe alınacaktır",
-    "pleaseWait": "Lütfen biraz bekleyin..."
+    "pleaseWait": "Lütfen biraz bekleyin...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Veritabanı Hatası",

@@ -388,7 +388,8 @@
     "electricalConductivity": "Elektrická vodivost",
     "valueYears": "{{value}} let",
     "longLived": "Dlouhožijící",
-    "longLivedTooltip": "Poločas rozpadu přes 1 miliardu let: v lidském časovém měřítku prakticky stabilní, ale stále radioaktivní."
+    "longLivedTooltip": "Poločas rozpadu přes 1 miliardu let: v lidském časovém měřítku prakticky stabilní, ale stále radioaktivní.",
+    "iaeaSourceTag": "(MAAE)"
   },
   "reactions": {
     "reaction": "Reakce",
@@ -1076,7 +1077,8 @@
     "noChangelogDetails": "K tomuto vydání nejsou uvedeny žádné podrobnosti o změnách.",
     "latestRelease": "Nejnovější vydání",
     "releaseNotesUnavailable": "Podrobné poznámky k vydání nejsou pro toto sestavení k dispozici.",
-    "releaseNotesLoadFailed": "Načtení poznámek k vydání se nezdařilo."
+    "releaseNotesLoadFailed": "Načtení poznámek k vydání se nezdařilo.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Přizpůsobit viditelné sloupce",
@@ -1874,7 +1876,8 @@
     "downloadingMessage": "Stahování Parkhomovovy databáze jaderných reakcí...",
     "initializingMessage": "Inicializace databázového stroje...",
     "cachedNotice": "Databáze bude uložena do mezipaměti, aby se při dalších návštěvách načetla okamžitě",
-    "pleaseWait": "Chvíli prosím počkejte..."
+    "pleaseWait": "Chvíli prosím počkejte...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Chyba databáze",

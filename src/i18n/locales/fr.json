@@ -387,7 +387,8 @@
     "electricalConductivity": "Conductivité électrique",
     "valueYears": "{{value}} ans",
     "longLived": "Longue durée de vie",
-    "longLivedTooltip": "Demi-vie supérieure à 1 milliard d'années : pratiquement stable à l'échelle humaine, mais toujours radioactif."
+    "longLivedTooltip": "Demi-vie supérieure à 1 milliard d'années : pratiquement stable à l'échelle humaine, mais toujours radioactif.",
+    "iaeaSourceTag": "(AIEA)"
   },
   "reactions": {
     "reaction": "Réaction",
@@ -1071,7 +1072,8 @@
     "noChangelogDetails": "Aucun détail du journal des modifications n'est fourni pour cette version.",
     "latestRelease": "Dernière version",
     "releaseNotesUnavailable": "Les notes de version détaillées ne sont pas disponibles pour cette build.",
-    "releaseNotesLoadFailed": "Échec du chargement des notes de version."
+    "releaseNotesLoadFailed": "Échec du chargement des notes de version.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} Mo ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Personnaliser les colonnes visibles",
@@ -1863,7 +1865,8 @@
     "downloadingMessage": "Téléchargement de la base de données de réactions nucléaires de Parkhomov...",
     "initializingMessage": "Initialisation du moteur de base de données...",
     "cachedNotice": "Cette base de données sera mise en cache pour un chargement instantané lors de vos prochaines visites",
-    "pleaseWait": "Veuillez patienter un instant..."
+    "pleaseWait": "Veuillez patienter un instant...",
+    "progressMB": "{{downloaded}} Mo / {{total}} Mo"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Erreur de base de données",

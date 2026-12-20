@@ -134,7 +134,7 @@ export default function DatabaseUpdateBanner({ className = '' }: DatabaseUpdateB
                     />
                   </div>
                   <span className="text-xs whitespace-nowrap">
-                    {formatBytes(downloaded)} / {formatBytes(total)} MB ({percentage.toFixed(0)}%)
+                    {t('updates.downloadProgressMB', { downloaded: formatBytes(downloaded), total: formatBytes(total), percent: percentage.toFixed(0) })}
                   </span>
                 </div>
               )}

@@ -386,7 +386,8 @@
     "electricalConductivity": "Elektrisk ledningsevne",
     "valueYears": "{{value}} år",
     "longLived": "Langlivet",
-    "longLivedTooltip": "Halveringstid over 1 milliard år: i praksis stabil på menneskelige tidsskalaer, men fortsatt radioaktiv."
+    "longLivedTooltip": "Halveringstid over 1 milliard år: i praksis stabil på menneskelige tidsskalaer, men fortsatt radioaktiv.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Reaksjon",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Ingen detaljer i endringsloggen for denne versjonen.",
     "latestRelease": "Siste versjon",
     "releaseNotesUnavailable": "Detaljerte versjonsmerknader er ikke tilgjengelige for denne versjonen.",
-    "releaseNotesLoadFailed": "Kunne ikke laste inn versjonsmerknadene."
+    "releaseNotesLoadFailed": "Kunne ikke laste inn versjonsmerknadene.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Tilpass synlige kolonner",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Laster ned Parkhomovs database over kjernereaksjoner...",
     "initializingMessage": "Initialiserer databasemotoren...",
     "cachedNotice": "Databasen blir lagret i hurtigbufferen, slik at den lastes umiddelbart ved senere besøk",
-    "pleaseWait": "Vent litt..."
+    "pleaseWait": "Vent litt...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Databasefeil",

@@ -386,7 +386,8 @@
     "electricalConductivity": "สภาพนำไฟฟ้า",
     "valueYears": "{{value}} ปี",
     "longLived": "อายุยืนยาว",
-    "longLivedTooltip": "ครึ่งชีวิตมากกว่า 1 พันล้านปี: ถือว่าเสถียรในช่วงเวลาของมนุษย์ แต่ยังคงเป็นสารกัมมันตรังสี"
+    "longLivedTooltip": "ครึ่งชีวิตมากกว่า 1 พันล้านปี: ถือว่าเสถียรในช่วงเวลาของมนุษย์ แต่ยังคงเป็นสารกัมมันตรังสี",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "ปฏิกิริยา",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "ไม่มีรายละเอียดบันทึกการเปลี่ยนแปลงสำหรับรุ่นนี้",
     "latestRelease": "รุ่นล่าสุด",
     "releaseNotesUnavailable": "ไม่มีบันทึกประจำรุ่นโดยละเอียดสำหรับบิลด์นี้",
-    "releaseNotesLoadFailed": "โหลดบันทึกประจำรุ่นไม่สำเร็จ"
+    "releaseNotesLoadFailed": "โหลดบันทึกประจำรุ่นไม่สำเร็จ",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "กำหนดคอลัมน์ที่แสดง",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "กำลังดาวน์โหลดฐานข้อมูลปฏิกิริยานิวเคลียร์ของปาร์โคมอฟ...",
     "initializingMessage": "กำลังเริ่มต้นเอนจินฐานข้อมูล...",
     "cachedNotice": "ฐานข้อมูลนี้จะถูกแคชไว้เพื่อให้โหลดได้ทันทีในการเข้าชมครั้งถัดไป",
-    "pleaseWait": "โปรดรอสักครู่..."
+    "pleaseWait": "โปรดรอสักครู่...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "ข้อผิดพลาดของฐานข้อมูล",

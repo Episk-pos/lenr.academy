@@ -386,7 +386,8 @@
     "electricalConductivity": "전기 전도도",
     "valueYears": "{{value}}년",
     "longLived": "장수명",
-    "longLivedTooltip": "반감기가 10억 년을 넘는 핵종: 인간의 시간 척도에서는 사실상 안정적이지만 여전히 방사성입니다."
+    "longLivedTooltip": "반감기가 10억 년을 넘는 핵종: 인간의 시간 척도에서는 사실상 안정적이지만 여전히 방사성입니다.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "반응",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "이 릴리스에 대한 변경 내역 정보가 없습니다.",
     "latestRelease": "최신 릴리스",
     "releaseNotesUnavailable": "이 빌드에는 상세 릴리스 노트가 없습니다.",
-    "releaseNotesLoadFailed": "릴리스 노트를 불러오지 못했습니다."
+    "releaseNotesLoadFailed": "릴리스 노트를 불러오지 못했습니다.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "표시할 열 사용자 지정",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "파르호모프 핵반응 데이터베이스를 다운로드하는 중...",
     "initializingMessage": "데이터베이스 엔진을 초기화하는 중...",
     "cachedNotice": "이 데이터베이스는 캐시되어 다음 방문 시 즉시 로드됩니다",
-    "pleaseWait": "잠시만 기다려 주세요..."
+    "pleaseWait": "잠시만 기다려 주세요...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "데이터베이스 오류",

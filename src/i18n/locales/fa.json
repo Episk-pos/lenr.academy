@@ -386,7 +386,8 @@
     "electricalConductivity": "رسانایی الکتریکی",
     "valueYears": "{{value}} سال",
     "longLived": "دیرپا",
-    "longLivedTooltip": "نیمه‌عمر بیش از 1 میلیارد سال: در مقیاس زمانی انسانی عملاً پایدار است، اما همچنان پرتوزاست."
+    "longLivedTooltip": "نیمه‌عمر بیش از 1 میلیارد سال: در مقیاس زمانی انسانی عملاً پایدار است، اما همچنان پرتوزاست.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "واکنش",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "جزئیاتی از تغییرات برای این انتشار ارائه نشده است.",
     "latestRelease": "آخرین انتشار",
     "releaseNotesUnavailable": "یادداشت‌های تفصیلی انتشار برای این نسخه در دسترس نیست.",
-    "releaseNotesLoadFailed": "بارگذاری یادداشت‌های انتشار ناموفق بود."
+    "releaseNotesLoadFailed": "بارگذاری یادداشت‌های انتشار ناموفق بود.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} مگابایت ({{percent}}%)"
   },
   "columnToggle": {
     "title": "سفارشی‌سازی ستون‌های نمایان",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "در حال دانلود پایگاه داده واکنش‌های هسته‌ای پارخوموف...",
     "initializingMessage": "در حال راه‌اندازی موتور پایگاه داده...",
     "cachedNotice": "این پایگاه داده برای بارگذاری فوری در بازدیدهای بعدی در حافظه نهان ذخیره خواهد شد",
-    "pleaseWait": "لطفاً لحظه‌ای صبر کنید..."
+    "pleaseWait": "لطفاً لحظه‌ای صبر کنید...",
+    "progressMB": "{{downloaded}} / {{total}} مگابایت"
   },
   "errorDisplay": {
     "databaseErrorTitle": "خطای پایگاه داده",

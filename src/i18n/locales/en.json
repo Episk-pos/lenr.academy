@@ -386,7 +386,8 @@
     "electricalConductivity": "Electrical Conductivity",
     "valueYears": "{{value}} years",
     "longLived": "Long-lived",
-    "longLivedTooltip": "Half-life over 1 billion years: effectively stable on human timescales, but still radioactive."
+    "longLivedTooltip": "Half-life over 1 billion years: effectively stable on human timescales, but still radioactive.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Reaction",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "No changelog details provided for this release.",
     "latestRelease": "Latest Release",
     "releaseNotesUnavailable": "Detailed release notes are not available for this build.",
-    "releaseNotesLoadFailed": "Failed to load release notes."
+    "releaseNotesLoadFailed": "Failed to load release notes.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "Customize visible columns",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Downloading Parkhomov nuclear reactions database...",
     "initializingMessage": "Initializing database engine...",
     "cachedNotice": "This database will be cached for instant loading on future visits",
-    "pleaseWait": "Please wait a moment..."
+    "pleaseWait": "Please wait a moment...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Database Error",

@@ -42,7 +42,7 @@ export default function DatabaseLoadingCard({ downloadProgress }: DatabaseLoadin
               <div className="w-full flex justify-between text-sm text-gray-600 dark:text-gray-400 mb-2">
                 <span>{downloadProgress.percentage.toFixed(0)}%</span>
                 <span>
-                  {formatBytes(downloadProgress.downloadedBytes)} MB / {formatBytes(downloadProgress.totalBytes)} MB
+                  {t('databaseLoading.progressMB', { downloaded: formatBytes(downloadProgress.downloadedBytes), total: formatBytes(downloadProgress.totalBytes) })}
                 </span>
               </div>
 

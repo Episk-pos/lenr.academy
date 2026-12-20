@@ -386,7 +386,8 @@
     "electricalConductivity": "电导率",
     "valueYears": "{{value}} 年",
     "longLived": "长寿命",
-    "longLivedTooltip": "半衰期超过 10 亿年：在人类时间尺度上实际上是稳定的，但仍具有放射性。"
+    "longLivedTooltip": "半衰期超过 10 亿年：在人类时间尺度上实际上是稳定的，但仍具有放射性。",
+    "iaeaSourceTag": "（IAEA）"
   },
   "reactions": {
     "reaction": "反应",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "此版本未提供更新日志详情。",
     "latestRelease": "最新版本",
     "releaseNotesUnavailable": "此构建没有详细的版本说明。",
-    "releaseNotesLoadFailed": "加载版本说明失败。"
+    "releaseNotesLoadFailed": "加载版本说明失败。",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "自定义可见列",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "正在下载帕尔霍莫夫核反应数据库...",
     "initializingMessage": "正在初始化数据库引擎...",
     "cachedNotice": "此数据库将被缓存，以后访问时可即时加载",
-    "pleaseWait": "请稍候..."
+    "pleaseWait": "请稍候...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "数据库错误",

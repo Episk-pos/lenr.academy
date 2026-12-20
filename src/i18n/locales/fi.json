@@ -386,7 +386,8 @@
     "electricalConductivity": "Sähkönjohtavuus",
     "valueYears": "{{value}} vuotta",
     "longLived": "Pitkäikäinen",
-    "longLivedTooltip": "Puoliintumisaika yli miljardi vuotta: käytännössä stabiili ihmisen aikaskaalassa, mutta silti radioaktiivinen."
+    "longLivedTooltip": "Puoliintumisaika yli miljardi vuotta: käytännössä stabiili ihmisen aikaskaalassa, mutta silti radioaktiivinen.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Reaktio",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Tälle julkaisulle ei ole muutoslokin tietoja.",
     "latestRelease": "Uusin julkaisu",
     "releaseNotesUnavailable": "Tälle versiolle ei ole saatavilla yksityiskohtaisia julkaisutietoja.",
-    "releaseNotesLoadFailed": "Julkaisutietojen lataaminen epäonnistui."
+    "releaseNotesLoadFailed": "Julkaisutietojen lataaminen epäonnistui.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Mukauta näkyviä sarakkeita",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Ladataan Parkhomovin ydinreaktiotietokantaa...",
     "initializingMessage": "Alustetaan tietokantamoottoria...",
     "cachedNotice": "Tietokanta tallennetaan välimuistiin, jotta se latautuu jatkossa välittömästi",
-    "pleaseWait": "Odota hetki..."
+    "pleaseWait": "Odota hetki...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Tietokantavirhe",
