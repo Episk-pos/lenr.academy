@@ -72,19 +72,24 @@ test.describe('Navigation and Routing', () => {
     await waitForDatabaseReady(page); // Full page load - need to wait for DB
     await expect(page).toHaveURL(/\/element-data/);
 
-    // Go back (browser history navigation - DB persists in memory, no reload needed)
+    // History entries above were created by page.goto (full document loads),
+    // so goBack/goForward load a new document too: the DB re-initializes from
+    // IndexedDB and the loading card replaces the page until it is ready.
+    // WebKit does not restore these from the back/forward cache, so wait for
+    // the DB rather than assuming it persists in memory.
     await page.goBack();
     await expect(page).toHaveURL(/\/fission/);
+    await waitForDatabaseReady(page);
     await expect(page.getByRole('heading', { name: /Fission Reactions/i })).toBeVisible();
 
-    // Go back again (browser history navigation - no DB reload needed)
     await page.goBack();
     await expect(page).toHaveURL(/\/fusion/);
+    await waitForDatabaseReady(page);
     await expect(page.getByRole('heading', { name: /Fusion Reactions/i })).toBeVisible();
 
-    // Go forward (browser history navigation - no DB reload needed)
     await page.goForward();
     await expect(page).toHaveURL(/\/fission/);
+    await waitForDatabaseReady(page);
     await expect(page.getByRole('heading', { name: /Fission Reactions/i })).toBeVisible();
   });
 

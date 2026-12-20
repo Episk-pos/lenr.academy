@@ -29,6 +29,14 @@ export async function waitForDatabaseReady(page: Page, timeout = 60000) {
         return true;
       }
 
+      // A freshly loaded document (e.g. after goBack/goForward) has an empty
+      // root until React mounts; the loading card is absent then too, so
+      // require the app to have rendered before trusting its absence.
+      const root = document.getElementById('root');
+      if (!root || root.childElementCount === 0) {
+        return false;
+      }
+
       // Check if database loading is complete (loading card is gone)
       const loadingCard = document.querySelector('[data-testid="database-loading"]');
       return !loadingCard;
