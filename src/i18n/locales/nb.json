@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell forutsa grunnstoff 94 i 1926 – oppdaget som plutonium i 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historisk bakgrunn",
+    "subtitle": "Historien bak det periodiske systemet med ni oktaver — fra en allsidig maler til påståtte transmutasjonsforsøk.",
+    "expandAll": "Utvid alle",
+    "collapseAll": "Skjul alle",
+    "whoWasRussell": {
+      "title": "Hvem var Walter Russell (1871–1963)?",
+      "p1": "Walter Russell var portrettmaler, billedhugger, arkitekt, komponist, kunstløper og hesteoppdretter, og han oppnådde anerkjennelse innen flere av disse feltene. Biografene hans tilskriver ham å ha tegnet Mark Twain Hotel, laget byster av Edison, Roosevelt, Mark Twain og Gershwin, vært president i Society of Arts and Sciences og holdt foredrag om forretningsetikk hos IBM.",
+      "p2": "Nesten uten formell naturvitenskapelig utdanning publiserte Russell i 1926 sitt eget periodiske system over grunnstoffene, ordnet i ni oktaver som en musikalsk skala. På disse tabellene plasserte han fire grunnstoffer som etter hans egen fremstilling ennå ikke var oppdaget i noe laboratorium.",
+      "p3": "Russells beundrere siterer ofte Sir Oliver Lodge: «Ingen vitenskapsmann kunne gjøre den største oppdagelsen. Den måtte komme som den høyeste inspirasjon hos en dikter, maler, filosof eller helgen.» De så Russell — maler og filosof — som nettopp en slik skikkelse.",
+      "highlight": "Ifølge biografene hans mottok Russell en æresdoktorgrad fra American Academy of Sciences for sine forutsigelser av grunnstoffer."
+    },
+    "nineOctaveStructure": {
+      "title": "Strukturen med ni oktaver",
+      "p1": "Russell ordnet alle grunnstoffer i ni oktaver, som toner på en musikalsk skala. I hans system har hver oktav en genererende side (ladende/komprimerende) og en utstrålende side (utladende/ekspanderende), med en edelgass ved dreiepunktet — balansepunktet i hver oktav.",
+      "p2": "Russell plasserte karbon ved amplituden i fjerde oktav, som han beskrev som punktet for maksimal kompresjon og fullkommen stabilitet. Fra hydrogenets bratte virvelkjegle til karbonets flate spiral kartla han grunnstoffenes posisjoner på en sammenhengende bølge av økende tetthet, der mønsteret snur gjennom den utstrålende siden.",
+      "p3": "Det vanlige periodiske systemet beskriver HVA grunnstoffene er (atomnummer, elektronkonfigurasjon). Russell hevdet at systemet hans med ni oktaver forklarer HVORFOR de finnes — som kompresjonstilstander langs et sammenhengende spektrum, ikke som atskilte, usammenhengende ting. Dette er ikke en del av etablert fysikk."
+    },
+    "westinghouse": {
+      "title": "Westinghouse-transmutasjonsforsøket (1927)",
+      "p1": "I 1927 skal Russell angivelig ha demonstrert transmutasjon ved Westinghouse Lampblack Laboratory i Bloomfield, New Jersey. Apparatet besto av to asymmetriske solenoidspoler montert i justerbare vinkler inne i et evakuert kvartsrør fylt med nitrogen.",
+      "p2": "Ifølge beretninger om forsøket omdannet en justering av spolenes vinkelforskyvning (som styrte det Russell kalte tre brutte symmetrier: vinkel, polaritet og tid) vanndamp til nitrogen og hydrogen, og forskjøv nitrogen mot andre grunnstoffer. Russells tilhengere opplyser at Westinghouses kjemiske laboratorium bekreftet resultatene.",
+      "p3": "Russells sentrale idé var at geometrien velger grunnstoffet: ved å endre magnetfeltets vinkel slik at den samsvarte med virvelkjeglens vinkel for et grunnstoffs posisjon i oktavtabellen, mente han at han kunne velge hvilken grunnstofftilstand som ville manifestere seg. Han kalte dette dobbel polaritetsstyring — det samme prinsippet som tabellen hans med ni oktaver bygger på.",
+      "highlight": "Russells tilhengere forteller at Westinghouse-kjemikeren M. Hoyt målte en omdanning på 69,1 % av det opprinnelige nitrogenet, bevitnet av flere Westinghouse-ansatte. Det er ikke kjent noen uavhengig, fagfellevurdert dokumentasjon av forsøket."
+    },
+    "modernReplication": {
+      "title": "Moderne replikasjonsforsøk og koblingen til LENR (1992–1994)",
+      "p1": "I 1992 forsøkte Toby Grotz (Tesla Engineering Laboratories) og Tim Binder fra University of Science and Philosophy å gjenta Russells transmutasjon med moderne utstyr. De rapporterte å ha påvist fluor (spektrallinjer ved 7311/7398 ångstrøm) ved en solenoidvinkel på 44° — der Russells tabell plasserer det.",
+      "p2": "I 1994 rapporterte Ron Kovac et mer oppsiktsvekkende resultat: med nitrogen som utgangspunkt ble massespektrometrimålingene hans tolket som Helium-4 på 3,75 % og Litium-5 på 2,50 %. Tilhengere knytter dette til LENR-forskning og viser til Julian Schwinger (nobelprisvinner), som foreslo sine egne teoretiske mekanismer for kald fusjon.",
+      "p3": "Grotz' resultater fra 1992 ble lagt fram på en konferanse i regi av SAE International (artikkel 929470). Tilhengere ser disse replikasjonsrapportene som støtte for Russells sentrale påstand om at grunnstoffer er kompresjonstilstander som kan forskyves ved å endre feltets geometri; de er ikke bekreftet av uavhengige etablerte laboratorier.",
+      "highlight": "Litium-5 er ekstremt kortlivet, så den rapporterte påvisningen av Li-5 er omstridt. Tilhengere ser likevel Kovacs rapport som en bro mellom Russells kosmogoni fra 1920-tallet og moderne LENR-forskning."
+    },
+    "vortexCone": {
+      "title": "Virvelkjeglemodellen",
+      "p1": "I Russells modell tilsvarer hvert grunnstoff en bestemt vinkel på en spiralformet virvelkjegle. Hydrogen befinner seg i kjeglens bratte ende (nesten loddrett). Etter hvert som kompresjonen øker, flates spiralen ut. Russell skrev: «Forkort kjeglen gradvis til disse linjene er like flate som en urfjær, og da har du karbonatomet.»",
+      "p2": "Derfor er solenoidvinkelen ifølge Russells fremstilling viktig i transmutasjonsapparatet: å stille spolene i en bestemt vinkel skulle gjenskape virvelkjeglens geometri for det aktuelle grunnstoffets posisjon. Tilhengere påpeker at vinkelen på 44°, der Grotz rapporterte fluor i 1992, tilsvarer fluors posisjon på den utrullede oktavkjeglen.",
+      "p3": "Russell ønsket at virvelkjeglemodellen skulle forene det periodiske systemet med feltgeometri. Den innebærer at ethvert grunnstoff kunne fremstilles av et hvilket som helst annet ved å endre kompresjonsforholdet — noe tilhengere mener at transmutasjonsforsøkene viste."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reaksjonsnettverk",
     "reactionNetworkDesc": "Kraftstyrt graf som viser forbindelser mellom grunnstoffer",

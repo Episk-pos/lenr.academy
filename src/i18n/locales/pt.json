@@ -585,6 +585,45 @@
       "plutoniumPrediction": "Russell previu o elemento 94 em 1926 — descoberto como Plutônio em 1941"
     }
   },
+  "russellHistory": {
+    "title": "Contexto histórico",
+    "subtitle": "A história por trás da tabela periódica de nove oitavas: de um pintor polímata a supostos experimentos de transmutação.",
+    "expandAll": "Expandir tudo",
+    "collapseAll": "Recolher tudo",
+    "whoWasRussell": {
+      "title": "Quem foi Walter Russell (1871–1963)?",
+      "p1": "Walter Russell foi retratista, escultor, arquiteto, compositor, patinador artístico e criador de cavalos, e obteve reconhecimento em vários desses campos. Seus biógrafos atribuem a ele o projeto do Mark Twain Hotel, os bustos de Edison, Roosevelt, Mark Twain e Gershwin que esculpiu, a presidência da Society of Arts and Sciences e palestras na IBM sobre ética empresarial.",
+      "p2": "Praticamente sem formação científica formal, Russell publicou em 1926 sua própria tabela periódica dos elementos, organizada em nove oitavas como uma escala musical. Nesses quadros colocou quatro elementos que, segundo ele, ainda não tinham sido descobertos em nenhum laboratório.",
+      "p3": "Os admiradores de Russell citam frequentemente Sir Oliver Lodge: “Nenhum cientista poderia fazer a descoberta suprema. Ela teria de ser a inspiração suprema de algum poeta, pintor, filósofo ou santo.” Eles viam Russell, pintor e filósofo, como uma figura assim.",
+      "highlight": "Segundo seus biógrafos, Russell recebeu um doutorado honorário da American Academy of Sciences por suas previsões de elementos."
+    },
+    "nineOctaveStructure": {
+      "title": "A estrutura de nove oitavas",
+      "p1": "Russell dispôs todos os elementos em nove oitavas, como as notas de uma escala musical. Em seu esquema, cada oitava tem um lado de geração (carga/compressão) e um lado de radiação (descarga/expansão), com um gás inerte no fulcro, o ponto de equilíbrio de cada oitava.",
+      "p2": "Russell colocou o carbono na amplitude da quarta oitava, que descrevia como o ponto de compressão máxima e estabilidade perfeita. Do cone íngreme de vórtice do hidrogênio à espiral plana do carbono, mapeou as posições dos elementos em uma onda contínua de densidade crescente, com o padrão se invertendo ao longo do lado de radiação.",
+      "p3": "A tabela periódica padrão descreve O QUE os elementos são (número atômico, configuração eletrônica). Russell afirmava que sua tabela de nove oitavas explica POR QUE existem, como condições de compressão ao longo de um espectro contínuo, e não como coisas separadas e desconectadas. Isso não faz parte da física estabelecida."
+    },
+    "westinghouse": {
+      "title": "O experimento de transmutação da Westinghouse (1927)",
+      "p1": "Em 1927, Russell teria demonstrado a transmutação no Westinghouse Lampblack Laboratory, em Bloomfield, New Jersey. O aparelho usava duas bobinas solenoides assimétricas montadas em ângulos ajustáveis dentro de um tubo de quartzo evacuado e preenchido com nitrogênio.",
+      "p2": "Segundo relatos do experimento, ajustar o desvio angular das bobinas (controlando o que Russell chamava de três simetrias quebradas: angular, de polaridade e temporal) converteu vapor de água em nitrogênio e hidrogênio, e deslocou o nitrogênio para outros elementos. Os apoiadores de Russell afirmam que o laboratório químico da Westinghouse verificou os resultados.",
+      "p3": "A ideia central de Russell era que a geometria seleciona o elemento: ao alterar o ângulo do campo magnético para coincidir com o ângulo do cone de vórtice da posição de um elemento no quadro das oitavas, acreditava poder escolher qual condição elementar se manifestaria. Chamava isso de controle de dupla polaridade, o mesmo princípio em que se baseia seu quadro de nove oitavas.",
+      "highlight": "Os apoiadores de Russell relatam que o químico da Westinghouse M. Hoyt mediu uma conversão de 69,1% do nitrogênio original, testemunhada por vários funcionários da Westinghouse. Não se conhece nenhum registro independente e revisado por pares do experimento."
+    },
+    "modernReplication": {
+      "title": "Tentativas modernas de replicação e conexão com as LENR (1992–1994)",
+      "p1": "Em 1992, Toby Grotz (Tesla Engineering Laboratories) e Tim Binder, da University of Science and Philosophy, tentaram replicar a transmutação de Russell com equipamento moderno. Relataram ter detectado flúor (linhas espectrais em 7311/7398 Ångströms) com um ângulo de solenoide de 44°, onde o quadro de Russell o coloca.",
+      "p2": "Em 1994, Ron Kovac relatou um resultado mais impressionante: partindo do nitrogênio, suas leituras de espectrometria de massa foram interpretadas como hélio-4 a 3,75% e lítio-5 a 2,50%. Os proponentes associam isso à pesquisa em LENR, citando Julian Schwinger (laureado com o Nobel), que propôs seus próprios mecanismos teóricos para a fusão a frio.",
+      "p3": "Os resultados de Grotz de 1992 foram apresentados em uma conferência da SAE International (artigo 929470). Os proponentes consideram esses relatos de replicação um apoio à afirmação central de Russell de que os elementos são condições de compressão que podem ser alteradas mudando a geometria do campo; eles não foram confirmados por laboratórios independentes da ciência convencional.",
+      "highlight": "O lítio-5 tem uma vida extremamente curta, por isso a detecção relatada de Li-5 é contestada. Ainda assim, os proponentes veem o relato de Kovac como uma ponte entre a cosmogonia de Russell dos anos 1920 e a pesquisa moderna em LENR."
+    },
+    "vortexCone": {
+      "title": "O modelo do cone de vórtice",
+      "p1": "No modelo de Russell, cada elemento corresponde a um ângulo específico em um cone de vórtice em espiral. O hidrogênio fica na extremidade íngreme do cone (quase vertical). À medida que a compressão aumenta, a espiral se achata. Russell escreveu: “Encurte o cone gradualmente até que estas linhas fiquem tão planas quanto a mola de um relógio e terá então o átomo de carbono.”",
+      "p2": "É por isso que, segundo Russell, o ângulo do solenoide importa no aparelho de transmutação: colocar as bobinas em um ângulo específico tinha o objetivo de reproduzir a geometria do cone de vórtice para a posição desse elemento. Os proponentes observam que o ângulo de 44° em que Grotz relatou ter detectado flúor em 1992 corresponde à posição do flúor no cone de oitavas desenrolado.",
+      "p3": "Russell pretendia que o modelo do cone de vórtice unificasse a tabela periódica com a geometria do campo. Ele implica que qualquer elemento poderia ser produzido a partir de qualquer outro alterando a razão de compressão, o que, segundo os proponentes, os experimentos de transmutação demonstraram."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Rede de Reações",
     "reactionNetworkDesc": "Grafo dirigido por forças mostrando as relações entre elementos",

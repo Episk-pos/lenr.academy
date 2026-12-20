@@ -590,6 +590,45 @@
       "plutoniumPrediction": "Russell předpověděl prvek 94 v roce 1926 — objeven jako plutonium v roce 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historické pozadí",
+    "subtitle": "Příběh devítioktávové periodické tabulky — od všestranného malíře k údajným transmutačním experimentům.",
+    "expandAll": "Rozbalit vše",
+    "collapseAll": "Sbalit vše",
+    "whoWasRussell": {
+      "title": "Kdo byl Walter Russell (1871–1963)?",
+      "p1": "Walter Russell byl portrétista, sochař, architekt, skladatel, krasobruslař a chovatel koní, který získal uznání v několika z těchto oborů. Jeho životopisci mu připisují návrh hotelu Mark Twain, busty Edisona, Roosevelta, Marka Twaina a Gershwina, předsednictví Society of Arts and Sciences a přednášky o obchodní etice ve firmě IBM.",
+      "p2": "Téměř bez formálního vědeckého vzdělání publikoval Russell v roce 1926 vlastní periodickou tabulku prvků, uspořádanou do devíti oktáv jako hudební stupnice. Do těchto tabulek umístil čtyři prvky, které podle jeho vlastního tvrzení dosud nebyly objeveny v žádné laboratoři.",
+      "p3": "Russellovi obdivovatelé často citují sira Olivera Lodge: „Žádný vědec nemohl učinit ten nejvyšší objev. Musel by to být nejvyšší vnuknutí nějakého básníka, malíře, filozofa nebo světce.“ Russella — malíře a filozofa — považovali právě za takovou postavu.",
+      "highlight": "Podle jeho životopisců získal Russell za své předpovědi prvků čestný doktorát od American Academy of Sciences."
+    },
+    "nineOctaveStructure": {
+      "title": "Devítioktávová struktura",
+      "p1": "Russell uspořádal všechny prvky do devíti oktáv, podobně jako tóny hudební stupnice. V jeho schématu má každá oktáva generační stranu (nabíjení/stlačování) a radiační stranu (vybíjení/rozpínání), přičemž v opěrném bodě — bodě rovnováhy každé oktávy — leží vzácný plyn.",
+      "p2": "Russell umístil uhlík do amplitudy čtvrté oktávy, kterou popsal jako bod maximální komprese a dokonalé stability. Od strmého vírového kužele vodíku po plochou spirálu uhlíku mapoval polohy prvků na souvislou vlnu rostoucí hustoty, přičemž se vzorec na radiační straně obrací.",
+      "p3": "Standardní periodická tabulka popisuje, CO prvky jsou (protonové číslo, elektronová konfigurace). Russell tvrdil, že jeho devítioktávová tabulka vysvětluje, PROČ existují — jako stavy komprese podél spojitého spektra, nikoli jako oddělené, nesouvisející věci. Nejedná se o součást uznávané fyziky."
+    },
+    "westinghouse": {
+      "title": "Transmutační experiment ve Westinghouse (1927)",
+      "p1": "V roce 1927 Russell údajně předvedl transmutaci ve Westinghouse Lampblack Laboratory v Bloomfieldu ve státě New Jersey. Aparatura se skládala ze dvou asymetrických solenoidových cívek upevněných v nastavitelných úhlech uvnitř vyčerpané křemenné trubice naplněné dusíkem.",
+      "p2": "Podle popisů experimentu se nastavením úhlového posunu cívek (jímž se řídilo to, co Russell nazýval třemi narušenými symetriemi: úhlovou, polaritní a časovou) přeměňovala vodní pára na dusík a vodík a dusík se posouval k jiným prvkům. Russellovi stoupenci uvádějí, že chemická laboratoř společnosti Westinghouse výsledky ověřila.",
+      "p3": "Russellovou ústřední myšlenkou bylo, že prvek vybírá geometrie: změnou úhlu magnetického pole tak, aby odpovídal úhlu vírového kužele pro polohu prvku v oktávové tabulce, se domníval, že může zvolit, který stav prvku se projeví. Nazval to řízením duální polarity — týmž principem, na kterém je postavena jeho devítioktávová tabulka.",
+      "highlight": "Russellovi stoupenci uvádějí, že chemik společnosti Westinghouse M. Hoyt naměřil přeměnu 69,1 % původního dusíku za přítomnosti několika zaměstnanců Westinghouse. Žádný nezávislý recenzovaný záznam o experimentu není znám."
+    },
+    "modernReplication": {
+      "title": "Moderní pokusy o replikaci a souvislost s LENR (1992–1994)",
+      "p1": "V roce 1992 se Toby Grotz (Tesla Engineering Laboratories) a Tim Binder z University of Science and Philosophy pokusili zopakovat Russellovu transmutaci s moderním vybavením. Uvedli, že detekovali fluor (spektrální čáry na 7311/7398 ångströmech) při úhlu solenoidu 44° — tedy tam, kam ho umisťuje Russellova tabulka.",
+      "p2": "V roce 1994 ohlásil Ron Kovac ještě dramatičtější výsledek: při vycházení z dusíku byly jeho hmotnostně spektrometrické údaje interpretovány jako Helium-4 (3,75 %) a Lithium-5 (2,50 %). Zastánci to spojují s výzkumem LENR a odvolávají se na nositele Nobelovy ceny Juliana Schwingera, který navrhl vlastní teoretické mechanismy studené fúze.",
+      "p3": "Grotzovy výsledky z roku 1992 byly prezentovány na konferenci SAE International (příspěvek 929470). Zastánci považují tyto zprávy o replikaci za podporu Russellova ústředního tvrzení, že prvky jsou stavy komprese, které lze posouvat změnou geometrie pole; nezávislé hlavní proudové laboratoře je nepotvrdily.",
+      "highlight": "Lithium-5 je extrémně krátkodobé, proto je hlášená detekce Li-5 sporná. Zastánci přesto vidí Kovacovu zprávu jako most mezi Russellovou kosmogonií z 20. let 20. století a moderním výzkumem LENR."
+    },
+    "vortexCone": {
+      "title": "Model vírového kužele",
+      "p1": "V Russellově modelu odpovídá každý prvek určitému úhlu na spirálovitém vírovém kuželi. Vodík se nachází na strmém konci kužele (téměř svisle). S rostoucí kompresí se spirála zplošťuje. Russell napsal: „Postupně zkracujte kužel, až budou tyto čáry ploché jako hodinové pero, a pak máte atom uhlíku.“",
+      "p2": "Proto podle Russellova výkladu záleží v transmutační aparatuře na úhlu solenoidu: nastavení cívek do určitého úhlu mělo napodobit geometrii vírového kužele pro polohu daného prvku. Zastánci upozorňují, že úhel 44°, při kterém Grotz v roce 1992 hlásil fluor, odpovídá poloze fluoru na rozvinutém oktávovém kuželi.",
+      "p3": "Russell zamýšlel, aby model vírového kužele sjednotil periodickou tabulku s geometrií pole. Z modelu vyplývá, že jakýkoli prvek by bylo možné vytvořit z jakéhokoli jiného změnou kompresního poměru — což podle zastánců transmutační experimenty prokázaly."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Síť reakcí",
     "reactionNetworkDesc": "Silově orientovaný graf znázorňující vztahy mezi prvky",

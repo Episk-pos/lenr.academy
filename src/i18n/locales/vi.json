@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell tiên đoán nguyên tố 94 vào năm 1926 — được phát hiện là Plutoni năm 1941"
     }
   },
+  "russellHistory": {
+    "title": "Bối cảnh lịch sử",
+    "subtitle": "Câu chuyện đằng sau bảng tuần hoàn chín quãng tám — từ một họa sĩ đa tài đến những thí nghiệm biến đổi nguyên tố được tuyên bố.",
+    "expandAll": "Mở rộng tất cả",
+    "collapseAll": "Thu gọn tất cả",
+    "whoWasRussell": {
+      "title": "Walter Russell (1871–1963) là ai?",
+      "p1": "Walter Russell là họa sĩ chân dung, nhà điêu khắc, kiến trúc sư, nhà soạn nhạc, vận động viên trượt băng nghệ thuật và người nuôi ngựa, đã được ghi nhận trong nhiều lĩnh vực này. Các nhà viết tiểu sử của ông ghi công ông đã thiết kế khách sạn Mark Twain, tạc tượng bán thân của Edison, Roosevelt, Mark Twain và Gershwin, từng là Chủ tịch Society of Arts and Sciences và giảng về đạo đức kinh doanh tại IBM.",
+      "p2": "Hầu như không được đào tạo khoa học chính quy, Russell đã công bố bảng tuần hoàn các nguyên tố của riêng mình vào năm 1926, được sắp xếp thành chín quãng tám như một thang âm nhạc. Trên các biểu đồ đó, ông đặt bốn nguyên tố mà, theo lời ông kể, khi ấy chưa được phát hiện ở bất kỳ phòng thí nghiệm nào.",
+      "p3": "Những người ngưỡng mộ Russell thường trích dẫn Sir Oliver Lodge: “Không nhà khoa học nào có thể tạo ra khám phá tối thượng. Điều đó phải là nguồn cảm hứng tối thượng của một nhà thơ, họa sĩ, triết gia hay bậc thánh nhân nào đó.” Họ xem Russell — một họa sĩ và triết gia — là một nhân vật như thế.",
+      "highlight": "Theo các nhà viết tiểu sử của ông, Russell đã nhận bằng tiến sĩ danh dự từ American Academy of Sciences nhờ những dự đoán về nguyên tố."
+    },
+    "nineOctaveStructure": {
+      "title": "Cấu trúc chín quãng tám",
+      "p1": "Russell sắp xếp tất cả các nguyên tố thành chín quãng tám, giống như các nốt trên một thang âm nhạc. Trong sơ đồ của ông, mỗi quãng tám có một phía sinh thành (nạp/nén) và một phía bức xạ (phóng/giãn nở), với một khí trơ ở điểm tựa — điểm cân bằng của mỗi quãng tám.",
+      "p2": "Russell đặt cacbon ở biên độ của quãng tám thứ tư, nơi ông mô tả là điểm nén cực đại và ổn định hoàn hảo. Từ hình nón xoáy dốc đứng của hydro đến vòng xoắn phẳng của cacbon, ông ánh xạ vị trí các nguyên tố lên một sóng liên tục có mật độ tăng dần, với mô hình đảo ngược khi đi qua phía bức xạ.",
+      "p3": "Bảng tuần hoàn tiêu chuẩn mô tả các nguyên tố LÀ GÌ (số hiệu nguyên tử, cấu hình electron). Russell tuyên bố rằng bảng chín quãng tám của ông giải thích TẠI SAO chúng tồn tại — như những trạng thái nén dọc theo một phổ liên tục, chứ không phải như những thực thể riêng rẽ, tách biệt. Điều này không thuộc vật lý đã được công nhận."
+    },
+    "westinghouse": {
+      "title": "Thí nghiệm biến đổi nguyên tố tại Westinghouse (1927)",
+      "p1": "Theo các tường thuật, năm 1927 Russell đã trình diễn sự biến đổi nguyên tố tại Phòng thí nghiệm Westinghouse Lampblack ở Bloomfield, New Jersey. Thiết bị dùng hai cuộn dây solenoid bất đối xứng được lắp ở các góc điều chỉnh được bên trong một ống thạch anh đã hút chân không và nạp đầy nitơ.",
+      "p2": "Theo các tường thuật về thí nghiệm, việc điều chỉnh độ lệch góc của các cuộn dây (kiểm soát điều mà Russell gọi là ba đối xứng bị phá vỡ: góc, cực tính và thời gian) đã biến hơi nước thành nitơ và hydro, đồng thời chuyển nitơ sang các nguyên tố khác. Những người ủng hộ Russell khẳng định rằng phòng thí nghiệm hóa học của Westinghouse đã xác minh kết quả.",
+      "p3": "Ý tưởng trung tâm của Russell là hình học quyết định nguyên tố: bằng cách thay đổi góc của từ trường cho khớp với góc hình nón xoáy ứng với vị trí của một nguyên tố trên biểu đồ quãng tám, ông tin rằng mình có thể chọn trạng thái nguyên tố nào sẽ biểu hiện. Ông gọi đó là điều khiển lưỡng cực tính — cùng nguyên lý làm nền tảng cho biểu đồ chín quãng tám của ông.",
+      "highlight": "Những người ủng hộ Russell cho biết nhà hóa học M. Hoyt của Westinghouse đã đo được 69,1% lượng nitơ ban đầu bị chuyển hóa, với sự chứng kiến của một số nhân viên Westinghouse. Không có hồ sơ độc lập nào được bình duyệt về thí nghiệm này được biết đến."
+    },
+    "modernReplication": {
+      "title": "Các nỗ lực tái lập hiện đại và mối liên hệ với LENR (1992–1994)",
+      "p1": "Năm 1992, Toby Grotz (Tesla Engineering Laboratories) và Tim Binder của University of Science and Philosophy đã thử tái lập thí nghiệm biến đổi nguyên tố của Russell bằng thiết bị hiện đại. Họ báo cáo đã phát hiện flo (vạch phổ tại 7311/7398 Angstrom) ở góc solenoid 44° — đúng vị trí mà biểu đồ của Russell đặt nguyên tố này.",
+      "p2": "Năm 1994, Ron Kovac báo cáo một kết quả ấn tượng hơn: bắt đầu từ nitơ, các số đo khối phổ của ông được diễn giải là Heli-4 ở mức 3,75% và Liti-5 ở mức 2,50%. Những người ủng hộ liên hệ điều này với nghiên cứu LENR, viện dẫn Julian Schwinger (người đoạt giải Nobel), người đã đề xuất các cơ chế lý thuyết riêng cho nhiệt hạch lạnh.",
+      "p3": "Kết quả năm 1992 của Grotz được trình bày tại một hội nghị của SAE International (bài báo 929470). Những người ủng hộ coi các báo cáo tái lập này là sự ủng hộ cho luận điểm cốt lõi của Russell rằng các nguyên tố là những trạng thái nén có thể dịch chuyển bằng cách thay đổi hình học trường; các báo cáo này chưa được các phòng thí nghiệm chính thống độc lập xác nhận.",
+      "highlight": "Liti-5 có thời gian sống cực ngắn, nên việc phát hiện Li-5 được báo cáo vẫn còn gây tranh cãi. Dù vậy, những người ủng hộ vẫn xem báo cáo của Kovac là cầu nối giữa vũ trụ luận của Russell từ thập niên 1920 và nghiên cứu LENR hiện đại."
+    },
+    "vortexCone": {
+      "title": "Mô hình hình nón xoáy",
+      "p1": "Trong mô hình của Russell, mỗi nguyên tố tương ứng với một góc cụ thể trên một hình nón xoáy dạng xoắn ốc. Hydro nằm ở đầu dốc của hình nón (gần như thẳng đứng). Khi độ nén tăng, vòng xoắn dẹt dần. Russell viết: “Hãy rút ngắn hình nón dần dần cho đến khi những đường này phẳng như dây cót đồng hồ, và khi đó bạn có nguyên tử cacbon.”",
+      "p2": "Theo cách giải thích của Russell, đó là lý do góc solenoid quan trọng trong thiết bị biến đổi nguyên tố: việc đặt các cuộn dây ở một góc cụ thể nhằm tái tạo hình học hình nón xoáy ứng với vị trí của nguyên tố đó. Những người ủng hộ lưu ý rằng góc 44° mà Grotz báo cáo phát hiện flo vào năm 1992 tương ứng với vị trí của flo trên hình nón quãng tám được trải phẳng.",
+      "p3": "Russell muốn mô hình hình nón xoáy thống nhất bảng tuần hoàn với hình học trường. Mô hình này hàm ý rằng bất kỳ nguyên tố nào cũng có thể được tạo ra từ bất kỳ nguyên tố nào khác bằng cách thay đổi tỷ lệ nén — điều mà những người ủng hộ cho rằng các thí nghiệm biến đổi nguyên tố đã chứng minh."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Mạng phản ứng",
     "reactionNetworkDesc": "Đồ thị lực hướng thể hiện mối quan hệ giữa các nguyên tố",

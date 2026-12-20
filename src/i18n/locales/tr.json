@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell 94. elementi 1926'da öngördü — 1941'de Plütonyum olarak keşfedildi"
     }
   },
+  "russellHistory": {
+    "title": "Tarihsel Arka Plan",
+    "subtitle": "Dokuz oktavlı periyodik tablonun hikâyesi: çok yönlü bir ressamdan iddia edilen dönüşüm deneylerine.",
+    "expandAll": "Tümünü genişlet",
+    "collapseAll": "Tümünü daralt",
+    "whoWasRussell": {
+      "title": "Walter Russell (1871–1963) Kimdi?",
+      "p1": "Walter Russell; portre ressamı, heykeltıraş, mimar, besteci, artistik patinajcı ve at yetiştiricisiydi ve bu alanların birçoğunda tanınırlık kazandı. Biyografi yazarları ona Mark Twain Oteli'ni tasarlamayı; Edison, Roosevelt, Mark Twain ve Gershwin'in büstlerini yapmayı; Society of Arts and Sciences'ın başkanlığını yürütmeyi ve IBM'de iş etiği üzerine konferanslar vermeyi atfeder.",
+      "p2": "Neredeyse hiç resmî bilim eğitimi almamış olan Russell, 1926'da bir müzik gamı gibi dokuz oktav hâlinde düzenlenmiş kendi periyodik element tablosunu yayımladı. Bu tablolara, kendi anlatımına göre o tarihte henüz hiçbir laboratuvarda keşfedilmemiş dört element yerleştirdi.",
+      "p3": "Russell'ın hayranları sık sık Sir Oliver Lodge'dan alıntı yapar: “Hiçbir bilim insanı en büyük keşfi yapamaz. Bu, ancak bir şairin, ressamın, filozofun ya da azizin en yüce ilhamı olabilir.” Onlar Russell'ı, yani bir ressam ve filozofu, böyle bir figür olarak gördüler.",
+      "highlight": "Biyografi yazarlarına göre Russell, element öngörüleri nedeniyle American Academy of Sciences'tan fahri doktora unvanı aldı."
+    },
+    "nineOctaveStructure": {
+      "title": "Dokuz Oktavlı Yapı",
+      "p1": "Russell tüm elementleri, bir müzik gamındaki notalar gibi dokuz oktava yerleştirdi. Onun şemasında her oktavın bir üretim (yüklenme/sıkışma) tarafı ve bir ışınım (boşalma/genleşme) tarafı vardır; dayanak noktasında, yani her oktavın denge noktasında ise bir soy gaz bulunur.",
+      "p2": "Russell karbonu, maksimum sıkışma ve mükemmel kararlılık noktası olarak tanımladığı dördüncü oktavın genliğine yerleştirdi. Hidrojenin dik girdap konisinden karbonun düz sarmalına kadar element konumlarını, yoğunluğu giderek artan sürekli bir dalga üzerine eşledi; bu desen ışınım tarafında tersine dönüyordu.",
+      "p3": "Standart periyodik tablo elementlerin NE olduğunu (atom numarası, elektron dizilimi) tanımlar. Russell ise dokuz oktavlı tablosunun elementlerin NEDEN var olduğunu açıkladığını iddia etti: ayrı ve birbirinden kopuk şeyler olarak değil, sürekli bir spektrum boyunca sıkışma durumları olarak. Bu, yerleşik fiziğin bir parçası değildir."
+    },
+    "westinghouse": {
+      "title": "Westinghouse Dönüşüm Deneyi (1927)",
+      "p1": "Aktarılanlara göre Russell, 1927'de New Jersey, Bloomfield'daki Westinghouse Lampblack Laboratuvarı'nda dönüşümü (transmutasyon) gösterdi. Düzenek, azotla doldurulmuş, havası boşaltılmış bir kuvars tüpün içine ayarlanabilir açılarla yerleştirilmiş iki asimetrik solenoid bobinden oluşuyordu.",
+      "p2": "Deneye ilişkin anlatımlara göre bobinlerin açısal kaymasının ayarlanması (Russell'ın üç kırık simetri olarak adlandırdığı açısal, polarite ve zamansal simetrilerin kontrolü) su buharını azot ve hidrojene dönüştürdü, azotu da başka elementlere doğru kaydırdı. Russell'ın destekçileri, sonuçların Westinghouse kimya laboratuvarı tarafından doğrulandığını belirtir.",
+      "p3": "Russell'ın temel fikri, elementi geometrinin seçtiğiydi: Manyetik alanın açısını, elementin oktav tablosundaki konumuna karşılık gelen girdap konisi açısıyla eşleştirerek hangi elementel durumun ortaya çıkacağını seçebileceğine inanıyordu. Buna çift polarite kontrolü adını verdi; dokuz oktavlı tablosu da aynı ilkeye dayanır.",
+      "highlight": "Russell'ın destekçilerine göre Westinghouse kimyacısı M. Hoyt, birkaç Westinghouse çalışanının tanıklığında başlangıçtaki azotun %69,1'inin dönüştüğünü ölçtü. Deneye ait bağımsız, hakemli bir kayıt bilinmemektedir."
+    },
+    "modernReplication": {
+      "title": "Modern Tekrarlama Girişimleri ve LENR Bağlantısı (1992–1994)",
+      "p1": "1992'de Toby Grotz (Tesla Engineering Laboratories) ve University of Science and Philosophy'den Tim Binder, Russell dönüşümünü modern ekipmanla tekrarlamaya çalıştı. 44°'lik bir solenoid açısında, yani Russell'ın tablosunun onu yerleştirdiği yerde, flor tespit ettiklerini (7311/7398 Angström'de spektral çizgiler) bildirdiler.",
+      "p2": "1994'te Ron Kovac daha çarpıcı bir sonuç bildirdi: Azotla başlanan deneyde kütle spektrometresi ölçümleri %3,75 helyum-4 ve %2,50 lityum-5 olarak yorumlandı. Destekçiler bunu, soğuk füzyon için kendi kuramsal mekanizmalarını öneren Nobel ödüllü Julian Schwinger'e atıfta bulunarak LENR araştırmalarıyla ilişkilendirir.",
+      "p3": "Grotz'un 1992 sonuçları bir SAE International konferansında sunuldu (929470 numaralı bildiri). Destekçiler bu tekrarlama raporlarını, Russell'ın elementlerin alan geometrisi değiştirilerek kaydırılabilen sıkışma durumları olduğu yönündeki temel iddiasına destek olarak görür; ancak bu raporlar bağımsız ana akım laboratuvarlarca doğrulanmamıştır.",
+      "highlight": "Lityum-5'in ömrü son derece kısadır; bu nedenle bildirilen Li-5 tespiti tartışmalıdır. Destekçiler yine de Kovac'ın raporunu, Russell'ın 1920'lerdeki kozmogonisi ile modern LENR araştırmaları arasında bir köprü olarak görür."
+    },
+    "vortexCone": {
+      "title": "Girdap Konisi Modeli",
+      "p1": "Russell'ın modelinde her element, sarmal bir girdap konisi üzerindeki belirli bir açıya karşılık gelir. Hidrojen koninin dik ucunda (neredeyse dikey) yer alır. Sıkışma arttıkça sarmal düzleşir. Russell şöyle yazmıştı: “Koniyi bu çizgiler bir saat yayı kadar düzleşene dek yavaş yavaş kısaltın; o zaman karbon atomunu elde edersiniz.”",
+      "p2": "Russell'ın anlatımına göre dönüşüm düzeneğinde solenoid açısının önemli olmasının nedeni budur: Bobinleri belirli bir açıya ayarlamanın amacı, o elementin konumuna ait girdap konisi geometrisini yeniden oluşturmaktı. Destekçiler, Grotz'un 1992'de flor bildirdiği 44°'lik açının, açılmış oktav konisi üzerinde florun konumuna karşılık geldiğini belirtir.",
+      "p3": "Russell, girdap konisi modeliyle periyodik tabloyu alan geometrisiyle birleştirmeyi amaçladı. Model, sıkışma oranı değiştirilerek herhangi bir elementin başka herhangi bir elementten üretilebileceğini ima eder; destekçiler, dönüşüm deneylerinin bunu gösterdiğini savunur."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reaksiyon Ağı",
     "reactionNetworkDesc": "Element ilişkilerini gösteren kuvvet yönelimli grafik",

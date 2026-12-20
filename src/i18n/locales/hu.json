@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell 1926-ban megjósolta a 94-es elemet — 1941-ben plutóniumként fedezték fel"
     }
   },
+  "russellHistory": {
+    "title": "Történeti háttér",
+    "subtitle": "A kilencoktávos periódusos rendszer története – egy polihisztor festőtől az állítólagos transzmutációs kísérletekig.",
+    "expandAll": "Összes kibontása",
+    "collapseAll": "Összes összecsukása",
+    "whoWasRussell": {
+      "title": "Ki volt Walter Russell (1871–1963)?",
+      "p1": "Walter Russell portréfestő, szobrász, építész, zeneszerző, műkorcsolyázó és lótenyésztő volt, aki e területek közül többen is elismerést szerzett. Életrajzírói neki tulajdonítják a Mark Twain Hotel megtervezését, Edison, Roosevelt, Mark Twain és Gershwin mellszobrának elkészítését, a Society of Arts and Sciences elnöki tisztségét, valamint az IBM-nél tartott üzleti etikai előadásokat.",
+      "p2": "Szinte semmilyen formális természettudományos képzettség nélkül Russell 1926-ban saját periódusos rendszert adott ki, amelyet egy zenei skálához hasonlóan kilenc oktávba rendezett. Ezeken a táblázatokon négy olyan elemet helyezett el, amelyeket – saját beszámolója szerint – akkor még egyetlen laboratóriumban sem fedeztek fel.",
+      "p3": "Russell tisztelői gyakran idézik Sir Oliver Lodge-ot: „Egyetlen tudós sem tehetné meg a legnagyobb felfedezést. Annak valamely költő, festő, filozófus vagy szent legfőbb ihletéből kellene fakadnia.” Russellben – a festőben és filozófusban – egy ilyen alakot láttak.",
+      "highlight": "Életrajzírói szerint Russell az elemekre vonatkozó előrejelzéseiért tiszteletbeli doktori címet kapott az American Academy of Sciences-től."
+    },
+    "nineOctaveStructure": {
+      "title": "A kilencoktávos szerkezet",
+      "p1": "Russell az összes elemet kilenc oktávba rendezte, akár egy zenei skála hangjait. Rendszerében minden oktávnak van egy generáló (töltő/sűrítő) és egy sugárzó (kisülő/táguló) oldala, a forgáspontban pedig – minden oktáv egyensúlyi pontján – egy nemesgáz áll.",
+      "p2": "Russell a szenet a negyedik oktáv amplitúdójára helyezte, amelyet a maximális sűrítés és a tökéletes stabilitás pontjaként írt le. A hidrogén meredek örvénykúpjától a szén lapos spiráljáig az elemek helyét egy folyamatosan növekvő sűrűségű hullámra vetítette, amelynek mintázata a sugárzó oldalon megfordul.",
+      "p3": "A hagyományos periódusos rendszer azt írja le, MIK az elemek (rendszám, elektronkonfiguráció). Russell azt állította, hogy kilencoktávos táblázata azt magyarázza meg, MIÉRT léteznek – egy folytonos spektrum mentén fennálló sűrítési állapotokként, nem pedig különálló, egymástól független dolgokként. Ez nem része az elfogadott fizikának."
+    },
+    "westinghouse": {
+      "title": "A Westinghouse-féle transzmutációs kísérlet (1927)",
+      "p1": "A beszámolók szerint Russell 1927-ben transzmutációt mutatott be a Westinghouse Lampblack Laboratoryban, a New Jersey állambeli Bloomfieldben. A berendezés két aszimmetrikus szolenoidtekercsből állt, amelyeket állítható szögben szereltek egy nitrogénnel töltött, légritkított kvarccsőbe.",
+      "p2": "A kísérletről szóló beszámolók szerint a tekercsek szögeltolásának beállítása (amellyel Russell három, általa megtört szimmetriának nevezett tényezőt – a szöget, a polaritást és az időbeliséget – szabályozta) a vízgőzt nitrogénné és hidrogénné alakította, a nitrogént pedig más elemek felé tolta el. Russell támogatói szerint a Westinghouse kémiai laboratóriuma igazolta az eredményeket.",
+      "p3": "Russell központi gondolata az volt, hogy a geometria választja ki az elemet: úgy vélte, hogy ha a mágneses tér szögét az elem oktávtáblázatbeli helyének megfelelő örvénykúp-szögéhez igazítja, kiválaszthatja, melyik elemi állapot jelenjen meg. Ezt kettős polaritásvezérlésnek nevezte – ugyanazon az elven alapul, mint kilencoktávos táblázata.",
+      "highlight": "Russell támogatói szerint M. Hoyt, a Westinghouse vegyésze az eredeti nitrogén 69,1%-os átalakulását mérte, több Westinghouse-munkatárs jelenlétében. A kísérletről nem ismert független, lektorált dokumentáció."
+    },
+    "modernReplication": {
+      "title": "Modern megismétlési kísérletek és a LENR-kapcsolat (1992–1994)",
+      "p1": "1992-ben Toby Grotz (Tesla Engineering Laboratories) és Tim Binder, a University of Science and Philosophy munkatársa modern eszközökkel próbálta megismételni Russell transzmutációját. Beszámolójuk szerint fluort észleltek (7311/7398 angströmös spektrumvonalakkal) 44°-os szolenoidszögnél – ott, ahová Russell táblázata helyezi.",
+      "p2": "1994-ben Ron Kovac látványosabb eredményről számolt be: nitrogénből kiindulva tömegspektrometriás méréseit 3,75% hélium-4-ként és 2,50% lítium-5-ként értelmezték. A támogatók ezt a LENR-kutatással kapcsolják össze, hivatkozva a Nobel-díjas Julian Schwingerre, aki saját elméleti mechanizmusokat javasolt a hidegfúzióra.",
+      "p3": "Grotz 1992-es eredményeit az SAE International egyik konferenciáján mutatták be (929470-es számú tanulmány). A támogatók ezeket a megismétlési beszámolókat Russell központi állításának alátámasztásaként tekintik, mely szerint az elemek sűrítési állapotok, amelyek a téregeometria változtatásával eltolhatók; független, főáramú laboratóriumok azonban nem erősítették meg őket.",
+      "highlight": "A lítium-5 rendkívül rövid élettartamú, ezért a jelentett Li-5-észlelés vitatott. A támogatók ennek ellenére hídnak tekintik Kovac beszámolóját Russell 1920-as évekbeli kozmogóniája és a modern LENR-kutatás között."
+    },
+    "vortexCone": {
+      "title": "Az örvénykúp-modell",
+      "p1": "Russell modelljében minden elem egy spirális örvénykúp egy adott szögének felel meg. A hidrogén a kúp meredek végén helyezkedik el (közel függőlegesen). A sűrítés növekedésével a spirál ellaposodik. Russell így írt: „Rövidítsd a kúpot fokozatosan, amíg ezek a vonalak olyan laposak nem lesznek, mint egy óra rugója, és akkor megkapod a szénatomot.”",
+      "p2": "Russell magyarázata szerint ezért számít a szolenoid szöge a transzmutációs berendezésben: a tekercsek adott szögre állításának célja az volt, hogy visszaadja az adott elem helyének megfelelő örvénykúp-geometriát. A támogatók megjegyzik, hogy az a 44°-os szög, amelynél Grotz 1992-ben fluort jelentett, a fluor helyének felel meg a kiterített oktávkúpon.",
+      "p3": "Russell az örvénykúp-modellel a periódusos rendszert és a téregeometriát kívánta egyesíteni. A modellből az következik, hogy bármely elem előállítható bármely másikból a sűrítési arány megváltoztatásával – a támogatók szerint ezt bizonyították a transzmutációs kísérletek."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reakcióhálózat",
     "reactionNetworkDesc": "Erőalapú gráf az elemek közötti kapcsolatokról",

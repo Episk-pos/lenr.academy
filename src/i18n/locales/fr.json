@@ -585,6 +585,45 @@
       "plutoniumPrediction": "Russell a prédit l'élément 94 en 1926 — découvert comme Plutonium en 1941"
     }
   },
+  "russellHistory": {
+    "title": "Contexte historique",
+    "subtitle": "L’histoire du tableau périodique à neuf octaves : d’un peintre polymathe à de prétendues expériences de transmutation.",
+    "expandAll": "Tout déplier",
+    "collapseAll": "Tout replier",
+    "whoWasRussell": {
+      "title": "Qui était Walter Russell (1871–1963) ?",
+      "p1": "Walter Russell était portraitiste, sculpteur, architecte, compositeur, patineur artistique et éleveur de chevaux, et s’est distingué dans plusieurs de ces domaines. Ses biographes lui attribuent la conception du Mark Twain Hotel, les bustes d’Edison, de Roosevelt, de Mark Twain et de Gershwin, la présidence de la Society of Arts and Sciences et des conférences chez IBM sur l’éthique des affaires.",
+      "p2": "Presque sans formation scientifique, Russell publia en 1926 son propre tableau périodique des éléments, organisé en neuf octaves comme une gamme musicale. Il y plaça quatre éléments qui, selon ses dires, n’avaient encore été découverts dans aucun laboratoire.",
+      "p3": "Les admirateurs de Russell citent souvent Sir Oliver Lodge : « Aucun scientifique ne pourrait faire la découverte suprême. Elle devrait être l’inspiration suprême de quelque poète, peintre, philosophe ou saint. » Ils voyaient en Russell — peintre et philosophe — une telle figure.",
+      "highlight": "Selon ses biographes, Russell aurait reçu un doctorat honoris causa de l’American Academy of Sciences pour ses prédictions d’éléments."
+    },
+    "nineOctaveStructure": {
+      "title": "La structure à neuf octaves",
+      "p1": "Russell disposa tous les éléments en neuf octaves, comme les notes d’une gamme musicale. Dans son schéma, chaque octave comporte un côté de génération (charge/compression) et un côté de radiation (décharge/expansion), avec un gaz inerte au point d’appui — le point d’équilibre de chaque octave.",
+      "p2": "Russell plaça le carbone à l’amplitude de la quatrième octave, qu’il décrivait comme le point de compression maximale et de stabilité parfaite. Du cône de vortex abrupt de l’hydrogène à la spirale plate du carbone, il projeta les positions des éléments sur une onde continue de densité croissante, le motif s’inversant du côté de la radiation.",
+      "p3": "Le tableau périodique standard décrit CE QUE sont les éléments (numéro atomique, configuration électronique). Russell affirmait que son tableau à neuf octaves explique POURQUOI ils existent — comme des états de compression le long d’un spectre continu, et non comme des choses séparées et sans lien. Cela ne fait pas partie de la physique établie."
+    },
+    "westinghouse": {
+      "title": "L’expérience de transmutation de Westinghouse (1927)",
+      "p1": "En 1927, Russell aurait fait une démonstration de transmutation au Westinghouse Lampblack Laboratory de Bloomfield, dans le New Jersey. L’appareil comportait deux bobines solénoïdes asymétriques montées selon des angles réglables dans un tube de quartz sous vide rempli d’azote.",
+      "p2": "D’après les récits de l’expérience, le réglage du décalage angulaire des bobines (contrôlant ce que Russell appelait trois symétries brisées : angulaire, de polarité et temporelle) aurait converti la vapeur d’eau en azote et en hydrogène, et déplacé l’azote vers d’autres éléments. Les partisans de Russell affirment que le laboratoire de chimie de Westinghouse a vérifié les résultats.",
+      "p3": "L’idée centrale de Russell était que la géométrie sélectionne l’élément : en modifiant l’angle du champ magnétique pour qu’il corresponde à l’angle du cône de vortex de la position d’un élément sur le tableau des octaves, il pensait pouvoir choisir quel état élémentaire se manifesterait. Il appelait cela le contrôle de la double polarité — le principe même sur lequel repose son tableau à neuf octaves.",
+      "highlight": "Les partisans de Russell rapportent que le chimiste de Westinghouse M. Hoyt a mesuré une conversion de 69,1 % de l’azote initial, en présence de plusieurs membres du personnel de Westinghouse. On ne connaît aucun compte rendu indépendant et évalué par les pairs de cette expérience."
+    },
+    "modernReplication": {
+      "title": "Tentatives modernes de réplication et lien avec les LENR (1992–1994)",
+      "p1": "En 1992, Toby Grotz (Tesla Engineering Laboratories) et Tim Binder, de l’University of Science and Philosophy, ont tenté de reproduire la transmutation de Russell avec un équipement moderne. Ils ont déclaré avoir détecté du fluor (raies spectrales à 7311/7398 ångströms) pour un angle de solénoïde de 44° — là où le tableau de Russell le place.",
+      "p2": "En 1994, Ron Kovac a rapporté un résultat plus spectaculaire : à partir d’azote, ses mesures de spectrométrie de masse ont été interprétées comme de l’hélium 4 à 3,75 % et du lithium 5 à 2,50 %. Les partisans relient cela à la recherche LENR en citant Julian Schwinger (lauréat du prix Nobel), qui a proposé ses propres mécanismes théoriques pour la fusion froide.",
+      "p3": "Les résultats de Grotz de 1992 ont été présentés lors d’une conférence de SAE International (article 929470). Les partisans voient dans ces comptes rendus de réplication un appui à l’affirmation centrale de Russell selon laquelle les éléments sont des états de compression modifiables en changeant la géométrie du champ ; ils n’ont pas été confirmés par des laboratoires indépendants de la science dominante.",
+      "highlight": "Le lithium 5 a une durée de vie extrêmement courte ; la détection de Li-5 rapportée est donc contestée. Les partisans voient néanmoins dans le rapport de Kovac un pont entre la cosmogonie de Russell des années 1920 et la recherche LENR moderne."
+    },
+    "vortexCone": {
+      "title": "Le modèle du cône de vortex",
+      "p1": "Dans le modèle de Russell, chaque élément correspond à un angle précis sur un cône de vortex en spirale. L’hydrogène se trouve à l’extrémité abrupte du cône (presque verticale). À mesure que la compression augmente, la spirale s’aplatit. Russell écrivait : « Raccourcissez progressivement le cône jusqu’à ce que ces lignes soient aussi plates qu’un ressort de montre, et vous obtenez alors l’atome de carbone. »",
+      "p2": "Voilà pourquoi, selon Russell, l’angle du solénoïde compte dans l’appareil de transmutation : régler les bobines à un angle donné devait reproduire la géométrie du cône de vortex correspondant à la position de cet élément. Les partisans notent que l’angle de 44° auquel Grotz a signalé du fluor en 1992 correspond à la position du fluor sur le cône d’octaves déroulé.",
+      "p3": "Russell voulait que le modèle du cône de vortex unifie le tableau périodique et la géométrie du champ. Il implique que n’importe quel élément pourrait être produit à partir de n’importe quel autre en modifiant le taux de compression — ce que, selon ses partisans, les expériences de transmutation auraient démontré."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Réseau de Réactions",
     "reactionNetworkDesc": "Graphe de force montrant les relations entre éléments",

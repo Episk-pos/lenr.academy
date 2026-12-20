@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell forudsagde grundstof 94 i 1926 — opdaget som plutonium i 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historisk baggrund",
+    "subtitle": "Historien bag det periodiske system med ni oktaver — fra en alsidig maler til påståede transmutationsforsøg.",
+    "expandAll": "Udvid alle",
+    "collapseAll": "Skjul alle",
+    "whoWasRussell": {
+      "title": "Hvem var Walter Russell (1871–1963)?",
+      "p1": "Walter Russell var portrætmaler, billedhugger, arkitekt, komponist, kunstskøjteløber og hesteopdrætter, og han opnåede anerkendelse inden for flere af disse områder. Hans biografer tilskriver ham at have tegnet Mark Twain Hotel, skabt buster af Edison, Roosevelt, Mark Twain og Gershwin, været formand for Society of Arts and Sciences og holdt foredrag om forretningsetik hos IBM.",
+      "p2": "Næsten uden formel naturvidenskabelig uddannelse udgav Russell i 1926 sit eget periodiske system over grundstofferne, ordnet i ni oktaver som en musikalsk skala. På disse tavler placerede han fire grundstoffer, som efter hans egen fremstilling endnu ikke var blevet opdaget i noget laboratorium.",
+      "p3": "Russells beundrere citerer ofte Sir Oliver Lodge: »Ingen videnskabsmand kunne gøre den højeste opdagelse. Den måtte komme som den højeste inspiration hos en digter, maler, filosof eller helgen.« De så Russell — maler og filosof — som netop en sådan skikkelse.",
+      "highlight": "Ifølge hans biografer modtog Russell en æresdoktorgrad fra American Academy of Sciences for sine forudsigelser af grundstoffer."
+    },
+    "nineOctaveStructure": {
+      "title": "Strukturen med ni oktaver",
+      "p1": "Russell ordnede alle grundstoffer i ni oktaver, som toner på en musikalsk skala. I hans system har hver oktav en genererende side (opladende/komprimerende) og en udstrålende side (afladende/ekspanderende), med en ædelgas ved omdrejningspunktet — hver oktavs balancepunkt.",
+      "p2": "Russell placerede kulstof ved amplituden af fjerde oktav, som han beskrev som punktet for maksimal kompression og fuldkommen stabilitet. Fra brintens stejle hvirvelkegle til kulstoffets flade spiral kortlagde han grundstoffernes positioner på en sammenhængende bølge af tiltagende tæthed, hvor mønstret vender gennem den udstrålende side.",
+      "p3": "Det almindelige periodiske system beskriver, HVAD grundstofferne er (atomnummer, elektronkonfiguration). Russell hævdede, at hans system med ni oktaver forklarer, HVORFOR de findes — som kompressionstilstande langs et sammenhængende spektrum, ikke som adskilte, usammenhængende ting. Dette er ikke en del af etableret fysik."
+    },
+    "westinghouse": {
+      "title": "Westinghouse-transmutationsforsøget (1927)",
+      "p1": "I 1927 skal Russell efter sigende have demonstreret transmutation i Westinghouse Lampblack Laboratory i Bloomfield, New Jersey. Apparatet bestod af to asymmetriske solenoidespoler monteret i justerbare vinkler inde i et evakueret kvartsrør fyldt med kvælstof.",
+      "p2": "Ifølge beretninger om forsøget omdannede en justering af spolernes vinkelforskydning (som styrede det, Russell kaldte tre brudte symmetrier: vinkel, polaritet og tid) vanddamp til kvælstof og brint og forskød kvælstof mod andre grundstoffer. Russells tilhængere oplyser, at Westinghouses kemiske laboratorium bekræftede resultaterne.",
+      "p3": "Russells centrale idé var, at geometrien vælger grundstoffet: ved at ændre magnetfeltets vinkel, så den svarede til hvirvelkeglens vinkel for et grundstofs position på oktavtavlen, mente han at kunne vælge, hvilken grundstoftilstand der ville manifestere sig. Han kaldte dette dobbelt polaritetsstyring — det samme princip, som hans tavle med ni oktaver bygger på.",
+      "highlight": "Russells tilhængere beretter, at Westinghouse-kemikeren M. Hoyt målte en omdannelse på 69,1 % af det oprindelige kvælstof, overværet af flere Westinghouse-medarbejdere. Der kendes ingen uafhængig, fagfællebedømt dokumentation for forsøget."
+    },
+    "modernReplication": {
+      "title": "Moderne gentagelsesforsøg og forbindelsen til LENR (1992–1994)",
+      "p1": "I 1992 forsøgte Toby Grotz (Tesla Engineering Laboratories) og Tim Binder fra University of Science and Philosophy at gentage Russells transmutation med moderne udstyr. De rapporterede at have påvist fluor (spektrallinjer ved 7311/7398 ångstrøm) ved en solenoidevinkel på 44° — netop hvor Russells tavle placerer det.",
+      "p2": "I 1994 rapporterede Ron Kovac et mere opsigtsvækkende resultat: med kvælstof som udgangspunkt blev hans massespektrometriske målinger tolket som Helium-4 på 3,75 % og Lithium-5 på 2,50 %. Fortalere forbinder dette med LENR-forskning og henviser til Julian Schwinger (nobelpristager), der foreslog sine egne teoretiske mekanismer for kold fusion.",
+      "p3": "Grotz' resultater fra 1992 blev fremlagt på en konference hos SAE International (artikel 929470). Fortalere ser disse gentagelsesrapporter som støtte for Russells centrale påstand om, at grundstoffer er kompressionstilstande, der kan forskydes ved at ændre feltets geometri; de er ikke blevet bekræftet af uafhængige etablerede laboratorier.",
+      "highlight": "Lithium-5 er yderst kortlivet, så den rapporterede påvisning af Li-5 er omstridt. Fortalere ser alligevel Kovacs rapport som en bro mellem Russells kosmogoni fra 1920'erne og moderne LENR-forskning."
+    },
+    "vortexCone": {
+      "title": "Hvirvelkeglemodellen",
+      "p1": "I Russells model svarer hvert grundstof til en bestemt vinkel på en spiralformet hvirvelkegle. Brint sidder i keglens stejle ende (næsten lodret). Efterhånden som kompressionen øges, bliver spiralen fladere. Russell skrev: »Forkort keglen gradvist, indtil disse linjer er så flade som en urfjeder, og så har du kulstofatomet.«",
+      "p2": "Derfor har solenoidevinklen ifølge Russells fremstilling betydning i transmutationsapparatet: indstillingen af spolerne i en bestemt vinkel skulle genskabe hvirvelkeglens geometri for det pågældende grundstofs position. Fortalere påpeger, at den vinkel på 44°, hvor Grotz rapporterede fluor i 1992, svarer til fluors position på den udfoldede oktavkegle.",
+      "p3": "Russell ville med hvirvelkeglemodellen forene det periodiske system med feltgeometri. Modellen indebærer, at ethvert grundstof kunne fremstilles af ethvert andet ved at ændre kompressionsforholdet — hvilket fortalere mener, at transmutationsforsøgene viste."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reaktionsnetværk",
     "reactionNetworkDesc": "Kraftbaseret graf, der viser relationer mellem grundstoffer",
