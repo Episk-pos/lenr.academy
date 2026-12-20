@@ -42,6 +42,14 @@ function parseNuclide(nuclideId: string): { element: string; Z: number; A: numbe
   return { element, Z, A };
 }
 
+// SVG text-anchor for a node label: right-align on the left column,
+// left-align on the right column, centre for middle columns.
+function labelTextAnchor(isLeftSide: boolean, isRightSide: boolean): 'start' | 'middle' | 'end' {
+  if (isLeftSide) return 'end';
+  if (isRightSide) return 'start';
+  return 'middle';
+}
+
 /**
  * Helper to get frequency value (weighted or regular)
  */
@@ -714,11 +722,7 @@ export default function CascadeSankeyDiagram({ pathways, fuelNuclides = [], useW
               ? y + height / 2  // Left/Right: vertically centered
               : y - 12;  // Middle: above the box with more space
 
-            const textAnchor = isLeftSide
-              ? 'end'  // Right-align for left side
-              : isRightSide
-                ? 'start'  // Left-align for right side
-                : 'middle';  // Center for middle
+            const textAnchor = labelTextAnchor(isLeftSide, isRightSide);
 
             const nodeTypeLabel = node.type === 'fuel' ? t('cascades.sankey.fuelNuclide') :
                                   node.type === 'final' ? t('cascades.sankey.finalProduct') :

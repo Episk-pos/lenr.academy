@@ -25,6 +25,8 @@ const MAGIC_NUMBERS = [2, 8, 20, 28, 50, 82, 126]
 const CELL_SIZE = 6
 const AXIS_MARGIN = 40
 const LABEL_INTERVAL = 10
+// Mathematical notation, identical in every locale
+const LOG_HALF_LIFE_LABEL = 'log(t½) ='
 
 function getStabilityColor(stability: StabilityCategory, isDark: boolean): string {
   switch (stability) {
@@ -290,7 +292,7 @@ export default function SegreChartDiagram({ nuclides, onNuclideClick }: SegreCha
           </div>
           {hovered.logHalfLife !== undefined && hovered.logHalfLife !== null && hovered.stability !== 'stable' && (
             <div className="text-xs opacity-75">
-              log(t½) = {hovered.logHalfLife.toFixed(2)} {t('segreChart.years')}
+              {LOG_HALF_LIFE_LABEL} {hovered.logHalfLife.toFixed(2)} {t('segreChart.years')}
             </div>
           )}
         </div>

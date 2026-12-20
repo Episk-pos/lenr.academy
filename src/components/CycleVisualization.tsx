@@ -211,6 +211,8 @@ const LAYOUT = {
 // Sub-components
 // ---------------------------------------------------------------------------
 
+type NuclideBadgeVariant = 'default' | 'fuel' | 'catalyst' | 'feedback' | 'byproduct'
+
 function NuclideBadge({
   nuclide,
   variant = 'default',
@@ -220,7 +222,7 @@ function NuclideBadge({
   colorClass,
 }: {
   nuclide: { E: string; Z: number; A: number }
-  variant?: 'default' | 'fuel' | 'catalyst' | 'feedback' | 'byproduct'
+  variant?: NuclideBadgeVariant
   isHighlighted?: boolean
   isDimmed?: boolean
   onHover?: (key: NuclideKey | null) => void
@@ -254,6 +256,12 @@ function NuclideBadge({
       {nuclide.E}
     </span>
   )
+}
+
+// Badge variant for a step's input/output chip (byproduct wins over fuel)
+function badgeVariant(isFuel: boolean, isByproduct = false): NuclideBadgeVariant {
+  if (isByproduct) return 'byproduct'
+  return isFuel ? 'fuel' : 'default'
 }
 
 function MetricCard({
@@ -1156,7 +1164,7 @@ function EnhancedStepList({
                     const colorIdx = nuclideColorMap.get(key)
                     const flowColor = colorIdx !== undefined ? getFlowColor(colorIdx) : null
 
-                    const variant = isFuel ? 'fuel' as const : 'default' as const
+                    const variant = badgeVariant(isFuel)
                     const colorClass = (!isFuel && flowColor)
                       ? `${flowColor.bg} ${flowColor.text} ring-1 ${flowColor.ring}`
                       : undefined
@@ -1198,11 +1206,7 @@ function EnhancedStepList({
                     // Role/identity split:
                     //   chip color = nuclide identity (per-nuclide flow color)
                     //   ring thickness = role (catalyst = ring-2, intermediary = ring-1)
-                    const variant = isByproduct
-                      ? 'byproduct' as const
-                      : isFuel
-                        ? 'fuel' as const
-                        : 'default' as const
+                    const variant = badgeVariant(isFuel, isByproduct)
 
                     const colorClass = (!isFuel && !isByproduct && flowColor)
                       ? `${flowColor.bg} ${flowColor.text} ${isFeedbackNuclide ? 'ring-2' : 'ring-1'} ${flowColor.ring}`

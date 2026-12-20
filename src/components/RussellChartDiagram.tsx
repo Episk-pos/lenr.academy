@@ -26,49 +26,20 @@ const LEFT_MARGIN = OCTAVE_LABEL_W + 12
 const TOP_MARGIN = HEADER_H + 12
 const SERPENTINE_CURVE_W = 40
 
-function getElementColor(
-  el: RussellElement,
-  isDark: boolean,
-  variant: 'bg' | 'text' | 'border'
-) {
+/** Cell colours for an element: background plus a shared border/text colour */
+function getElementColors(el: RussellElement, isDark: boolean) {
   const mode = isDark ? 'dark' : 'light'
-  const bgMode = isDark ? 'dark' : 'light'
 
   // Carbon gets special gold treatment
-  if (el.modernSymbol === 'C') {
-    if (variant === 'bg') return RUSSELL_COLORS.carbon.bg[bgMode]
-    if (variant === 'border') return RUSSELL_COLORS.carbon[mode]
-    return RUSSELL_COLORS.carbon[mode]
-  }
+  const palette =
+    el.modernSymbol === 'C' ? RUSSELL_COLORS.carbon
+    : el.status === 'hypothetical' ? RUSSELL_COLORS.hypothetical
+    : el.status === 'predicted' ? RUSSELL_COLORS.predicted
+    : el.side === 'inertGas' ? RUSSELL_COLORS.inertGas
+    : el.side === 'generation' ? RUSSELL_COLORS.generation
+    : RUSSELL_COLORS.radiation
 
-  if (el.status === 'hypothetical') {
-    if (variant === 'bg') return RUSSELL_COLORS.hypothetical.bg[bgMode]
-    if (variant === 'border') return RUSSELL_COLORS.hypothetical[mode]
-    return RUSSELL_COLORS.hypothetical[mode]
-  }
-
-  if (el.status === 'predicted') {
-    if (variant === 'bg') return RUSSELL_COLORS.predicted.bg[bgMode]
-    if (variant === 'border') return RUSSELL_COLORS.predicted[mode]
-    return RUSSELL_COLORS.predicted[mode]
-  }
-
-  if (el.side === 'inertGas') {
-    if (variant === 'bg') return RUSSELL_COLORS.inertGas.bg[bgMode]
-    if (variant === 'border') return RUSSELL_COLORS.inertGas[mode]
-    return RUSSELL_COLORS.inertGas[mode]
-  }
-
-  if (el.side === 'generation') {
-    if (variant === 'bg') return RUSSELL_COLORS.generation.bg[bgMode]
-    if (variant === 'border') return RUSSELL_COLORS.generation[mode]
-    return RUSSELL_COLORS.generation[mode]
-  }
-
-  // radiation
-  if (variant === 'bg') return RUSSELL_COLORS.radiation.bg[bgMode]
-  if (variant === 'border') return RUSSELL_COLORS.radiation[mode]
-  return RUSSELL_COLORS.radiation[mode]
+  return { bg: palette.bg[mode], border: palette[mode], text: palette[mode] }
 }
 
 /** Map position (-4..+4) to column index (0..8) */
@@ -283,9 +254,7 @@ export default function RussellChartDiagram({ onElementClick }: RussellChartDiag
                         const x = LEFT_MARGIN + visualCol * (CELL_W + COL_GAP)
                         const y = rowY
 
-                        const bgColor = getElementColor(el, isDark, 'bg')
-                        const borderColor = getElementColor(el, isDark, 'border')
-                        const elTextColor = getElementColor(el, isDark, 'text')
+                        const { bg: bgColor, border: borderColor, text: elTextColor } = getElementColors(el, isDark)
                         const isClickable = !!el.Z
                         const isHypothetical = el.status === 'hypothetical'
                         const isPredicted = el.status === 'predicted'
