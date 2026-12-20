@@ -1175,7 +1175,7 @@
     "netLabelEnergy": "NETTO-ENERGIE",
     "netLabelByproducts": "NEBENPRODUKTE",
     "netLabelNoByproducts": "(keine)",
-    "cycleClosesLabel": "Cycle closes — fuel returned to start",
+    "cycleClosesLabel": "Zyklus schließt sich — Katalysator regeneriert",
     "catalystCenterLabel": "Katalysator (rückgeführt)",
     "byproductLabel": "Nebenprodukt",
     "cycleAroundCatalyst": "← Reaktionen kreisen um den Katalysator →",
@@ -1552,9 +1552,9 @@
   },
   "transmutations": {
     "title": "Transmutationspfad-Explorer",
-    "subtitle": "Dokumentierte LENR-Transmutationsbehauptungen aus Primärquellen, gepaart mit kandidaten zweistufigen Pfaden aus der Parkhomov-Reaktionsdatenbank.",
+    "subtitle": "Dokumentierte LENR-Transmutationsbehauptungen aus Primärquellen, gepaart mit möglichen zweistufigen Pfaden aus der Parkhomov-Reaktionsdatenbank.",
     "disclaimerTitle": "Dokumentierte Behauptungen, keine verifizierten Mechanismen.",
-    "disclaimerText": "Die unten aufgeführten Transmutationen wurden in der Primärliteratur berichtet. Die Parkhomov-Datenbank kann A+B → C+D Pfade aufzeigen, die diese Nettoumwandlungen erlauben; dies <0>beweist nicht</0>, dass der ursprünglich angenommene Mechanismus korrekt ist. Pfade sind kandidaten Routen durch erlaubte Elementarreaktionen, nicht experimentelle Belege.",
+    "disclaimerText": "Die unten aufgeführten Transmutationen wurden in der Primärliteratur berichtet. Die Parkhomov-Datenbank kann A+B → C+D Pfade aufzeigen, die diese Nettoumwandlungen erlauben; dies <0>beweist nicht</0>, dass der ursprünglich angenommene Mechanismus korrekt ist. Pfade sind mögliche Routen durch erlaubte Elementarreaktionen, nicht experimentelle Belege.",
     "filterAllCategories": "Alle Kategorien",
     "filterAllSources": "Alle Quellen",
     "filterByLab": "Nach Quelllabor filtern",
@@ -1584,7 +1584,7 @@
     },
     "pathwayResults": {
       "notFound": "In der Parkhomov-Datenbank wurde für die aufgeführten Isotope kein 1- oder 2-Schritt-Pfad gefunden.",
-      "explanation": "Eine berichtete Transmutation kann auch über Wege außerhalb der Parkhomov-Tabellen gültig sein (mehrstufig jenseits von Tiefe 2, Neutronen-Einfangketten, Beta-Zerfallszweige). Für mehrstufige Pfade mit zyklischen Zwischenprodukten probieren Sie das <1>Zyklusermittlung</1>-Werkzeug.",
+      "explanation": "Eine berichtete Transmutation kann auch über Wege außerhalb der Parkhomov-Tabellen gültig sein (mehrstufig jenseits von Tiefe 2, Neutronen-Einfangketten, Beta-Zerfallszweige). Für mehrstufige Pfade mit zyklischen Zwischenprodukten probieren Sie das Werkzeug <1>Zyklusentdeckung</1>.",
       "header": "Kandidaten-Pfade ({{count}})"
     },
     "errors": {
