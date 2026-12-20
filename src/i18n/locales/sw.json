@@ -1180,7 +1180,18 @@
     "byproductLabel": "bidhaa ya ziada",
     "cycleAroundCatalyst": "← miitikio huzunguka kichocheo →",
     "cycleIconLabel_one": "Mzunguko wenye hatua {{count}}",
-    "cycleIconLabel_other": "Mzunguko wenye hatua {{count}}"
+    "cycleIconLabel_other": "Mzunguko wenye hatua {{count}}",
+    "columnClosure": "Ufungaji",
+    "closurePartial": "Sehemu",
+    "closureHasFullyFedLeg": "Ina hatua inayolishwa kikamilifu",
+    "closureFullyClosed": "Imefungwa kikamilifu",
+    "closurePartialDesc": "Kila hatua inahitaji angalau ingizo moja kutoka nje ya mzunguko (mafuta).",
+    "closureHasFullyFedLegDesc": "Angalau hatua moja inalishwa kikamilifu kutoka ndani ya mzunguko na haihitaji ingizo la nje.",
+    "closureFullyClosedDesc": "Kila hatua inalishwa kutoka ndani ya mzunguko; hakuna ingizo la nje linalohitajika.",
+    "stepExternallyFed": "Inalishwa kutoka nje: angalau ingizo moja lazima litoke nje ya mzunguko.",
+    "stepFullyFed": "Inalishwa kikamilifu: kila ingizo huzalishwa ndani ya mzunguko.",
+    "stepCatalyticallyClosed": "Imefungwa kikatalitiki: kila ingizo huzalishwa upya na hatua ya baadaye.",
+    "legendFullyFedStep": "Hatua inayolishwa kikamilifu (bila ingizo la nje)"
   },
   "help": {
     "title": "Msaada na Faharasa",

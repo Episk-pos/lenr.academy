@@ -1188,7 +1188,18 @@
     "cycleIconLabel_one": "Cykl: {{count}} krok",
     "cycleIconLabel_few": "Cykl: {{count}} kroki",
     "cycleIconLabel_many": "Cykl: {{count}} kroków",
-    "cycleIconLabel_other": "Cykl: {{count}} kroku"
+    "cycleIconLabel_other": "Cykl: {{count}} kroku",
+    "columnClosure": "Domknięcie",
+    "closurePartial": "Częściowo zamknięty",
+    "closureHasFullyFedLeg": "Z krokiem w pełni zasilanym",
+    "closureFullyClosed": "W pełni zamknięty",
+    "closurePartialDesc": "Każdy krok wymaga co najmniej jednego wejścia spoza cyklu (paliwa).",
+    "closureHasFullyFedLegDesc": "Co najmniej jeden krok jest w pełni zasilany z wnętrza cyklu i nie wymaga zewnętrznego wejścia.",
+    "closureFullyClosedDesc": "Każdy krok jest zasilany z wnętrza cyklu; zewnętrzne wejście nie jest potrzebne.",
+    "stepExternallyFed": "Zasilany z zewnątrz: co najmniej jedno wejście musi pochodzić spoza cyklu.",
+    "stepFullyFed": "W pełni zasilany: każde wejście powstaje wewnątrz cyklu.",
+    "stepCatalyticallyClosed": "Zamknięty katalitycznie: każde wejście jest odtwarzane w późniejszym kroku.",
+    "legendFullyFedStep": "Krok w pełni zasilany (bez zewnętrznego wejścia)"
   },
   "help": {
     "title": "Pomoc i słowniczek",

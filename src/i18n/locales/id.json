@@ -1180,7 +1180,18 @@
     "byproductLabel": "produk samping",
     "cycleAroundCatalyst": "← reaksi bersiklus di sekitar katalis →",
     "cycleIconLabel_one": "Siklus dengan {{count}} langkah",
-    "cycleIconLabel_other": "Siklus dengan {{count}} langkah"
+    "cycleIconLabel_other": "Siklus dengan {{count}} langkah",
+    "columnClosure": "Ketertutupan",
+    "closurePartial": "Sebagian",
+    "closureHasFullyFedLeg": "Ada langkah terpasok penuh",
+    "closureFullyClosed": "Tertutup penuh",
+    "closurePartialDesc": "Setiap langkah memerlukan setidaknya satu masukan dari luar siklus (bahan bakar).",
+    "closureHasFullyFedLegDesc": "Setidaknya satu langkah sepenuhnya dipasok dari dalam siklus dan tidak memerlukan masukan eksternal.",
+    "closureFullyClosedDesc": "Setiap langkah dipasok dari dalam siklus; tidak perlu masukan eksternal.",
+    "stepExternallyFed": "Dipasok dari luar: setidaknya satu masukan harus berasal dari luar siklus.",
+    "stepFullyFed": "Terpasok penuh: setiap masukan dihasilkan di dalam siklus.",
+    "stepCatalyticallyClosed": "Tertutup secara katalitik: setiap masukan diregenerasi oleh langkah berikutnya.",
+    "legendFullyFedStep": "Langkah terpasok penuh (tanpa masukan eksternal)"
   },
   "help": {
     "title": "Bantuan & Glosarium",

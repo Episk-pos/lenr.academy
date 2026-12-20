@@ -1188,7 +1188,18 @@
     "cycleIconLabel_one": "Цикл из {{count}} шага",
     "cycleIconLabel_few": "Цикл из {{count}} шагов",
     "cycleIconLabel_many": "Цикл из {{count}} шагов",
-    "cycleIconLabel_other": "Цикл из {{count}} шага"
+    "cycleIconLabel_other": "Цикл из {{count}} шага",
+    "columnClosure": "Замкнутость",
+    "closurePartial": "Частично замкнут",
+    "closureHasFullyFedLeg": "Есть полностью питаемый шаг",
+    "closureFullyClosed": "Полностью замкнут",
+    "closurePartialDesc": "Каждому шагу нужен хотя бы один вход извне цикла (топливо).",
+    "closureHasFullyFedLegDesc": "Хотя бы один шаг полностью питается изнутри цикла и не требует внешнего входа.",
+    "closureFullyClosedDesc": "Каждый шаг питается изнутри цикла; внешний вход не нужен.",
+    "stepExternallyFed": "Внешнее питание: хотя бы один вход должен поступать извне цикла.",
+    "stepFullyFed": "Полное питание: каждый вход производится внутри цикла.",
+    "stepCatalyticallyClosed": "Каталитически замкнут: каждый вход восстанавливается на более позднем шаге.",
+    "legendFullyFedStep": "Полностью питаемый шаг (без внешнего входа)"
   },
   "help": {
     "title": "Справка и глоссарий",

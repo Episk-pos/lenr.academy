@@ -1182,7 +1182,18 @@
     "cycleAroundCatalyst": "← las reacciones giran en torno al catalizador →",
     "cycleIconLabel_one": "Ciclo de {{count}} paso",
     "cycleIconLabel_other": "Ciclo de {{count}} pasos",
-    "cycleIconLabel_many": "Ciclo de {{count}} pasos"
+    "cycleIconLabel_many": "Ciclo de {{count}} pasos",
+    "columnClosure": "Cierre",
+    "closurePartial": "Parcial",
+    "closureHasFullyFedLeg": "Con paso totalmente alimentado",
+    "closureFullyClosed": "Totalmente cerrado",
+    "closurePartialDesc": "Cada paso necesita al menos una entrada externa al ciclo (combustible).",
+    "closureHasFullyFedLegDesc": "Al menos un paso se alimenta por completo desde dentro del ciclo y no necesita aporte externo.",
+    "closureFullyClosedDesc": "Cada paso se alimenta desde dentro del ciclo; no se necesita aporte externo.",
+    "stepExternallyFed": "Alimentado externamente: al menos una entrada debe venir de fuera del ciclo.",
+    "stepFullyFed": "Totalmente alimentado: cada entrada se produce dentro del ciclo.",
+    "stepCatalyticallyClosed": "Cerrado catalíticamente: cada entrada se regenera en un paso posterior.",
+    "legendFullyFedStep": "Paso totalmente alimentado (sin aporte externo)"
   },
   "help": {
     "title": "Ayuda y glosario",

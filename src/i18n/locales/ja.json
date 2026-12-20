@@ -1180,7 +1180,18 @@
     "byproductLabel": "副産物",
     "cycleAroundCatalyst": "← 触媒を中心に反応が循環 →",
     "cycleIconLabel_one": "{{count}}ステップのサイクル",
-    "cycleIconLabel_other": "{{count}}ステップのサイクル"
+    "cycleIconLabel_other": "{{count}}ステップのサイクル",
+    "columnClosure": "閉鎖度",
+    "closurePartial": "部分的",
+    "closureHasFullyFedLeg": "完全供給ステップあり",
+    "closureFullyClosed": "完全に閉じている",
+    "closurePartialDesc": "すべてのステップがサイクル外からの入力（燃料）を少なくとも1つ必要とします。",
+    "closureHasFullyFedLegDesc": "少なくとも1つのステップがサイクル内部から完全に供給され、外部入力を必要としません。",
+    "closureFullyClosedDesc": "すべてのステップがサイクル内部から供給され、外部入力は不要です。",
+    "stepExternallyFed": "外部供給：少なくとも1つの入力がサイクル外から来る必要があります。",
+    "stepFullyFed": "完全供給：すべての入力がサイクル内で生成されます。",
+    "stepCatalyticallyClosed": "触媒的に閉じている：すべての入力が後のステップで再生されます。",
+    "legendFullyFedStep": "完全供給ステップ（外部入力なし）"
   },
   "help": {
     "title": "ヘルプ＆用語集",

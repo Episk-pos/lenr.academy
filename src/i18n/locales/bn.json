@@ -1180,7 +1180,18 @@
     "byproductLabel": "উপজাত",
     "cycleAroundCatalyst": "← বিক্রিয়াগুলি অনুঘটককে ঘিরে আবর্তিত হয় →",
     "cycleIconLabel_one": "{{count}}টি ধাপবিশিষ্ট চক্র",
-    "cycleIconLabel_other": "{{count}}টি ধাপবিশিষ্ট চক্র"
+    "cycleIconLabel_other": "{{count}}টি ধাপবিশিষ্ট চক্র",
+    "columnClosure": "বদ্ধতা",
+    "closurePartial": "আংশিক",
+    "closureHasFullyFedLeg": "সম্পূর্ণ পুষ্ট ধাপ আছে",
+    "closureFullyClosed": "সম্পূর্ণ বদ্ধ",
+    "closurePartialDesc": "প্রতিটি ধাপে চক্রের বাইরে থেকে অন্তত একটি ইনপুট (জ্বালানি) প্রয়োজন।",
+    "closureHasFullyFedLegDesc": "অন্তত একটি ধাপ সম্পূর্ণভাবে চক্রের ভেতর থেকে পুষ্ট এবং বাহ্যিক ইনপুট লাগে না।",
+    "closureFullyClosedDesc": "প্রতিটি ধাপ চক্রের ভেতর থেকে পুষ্ট; কোনো বাহ্যিক ইনপুট লাগে না।",
+    "stepExternallyFed": "বাহ্যিকভাবে পুষ্ট: অন্তত একটি ইনপুট চক্রের বাইরে থেকে আসতে হবে।",
+    "stepFullyFed": "সম্পূর্ণ পুষ্ট: প্রতিটি ইনপুট চক্রের ভেতরে উৎপন্ন হয়।",
+    "stepCatalyticallyClosed": "অনুঘটকীয়ভাবে বদ্ধ: প্রতিটি ইনপুট পরবর্তী কোনো ধাপে পুনরুৎপন্ন হয়।",
+    "legendFullyFedStep": "সম্পূর্ণ পুষ্ট ধাপ (কোনো বাহ্যিক ইনপুট নেই)"
   },
   "help": {
     "title": "সহায়তা ও পরিভাষা",

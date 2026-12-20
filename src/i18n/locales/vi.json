@@ -1180,7 +1180,18 @@
     "byproductLabel": "sản phẩm phụ",
     "cycleAroundCatalyst": "← các phản ứng xoay vòng quanh chất xúc tác →",
     "cycleIconLabel_one": "Chu trình gồm {{count}} bước",
-    "cycleIconLabel_other": "Chu trình gồm {{count}} bước"
+    "cycleIconLabel_other": "Chu trình gồm {{count}} bước",
+    "columnClosure": "Mức khép kín",
+    "closurePartial": "Một phần",
+    "closureHasFullyFedLeg": "Có bước được cấp đủ",
+    "closureFullyClosed": "Khép kín hoàn toàn",
+    "closurePartialDesc": "Mỗi bước cần ít nhất một đầu vào từ bên ngoài chu trình (nhiên liệu).",
+    "closureHasFullyFedLegDesc": "Ít nhất một bước được cấp hoàn toàn từ bên trong chu trình và không cần đầu vào bên ngoài.",
+    "closureFullyClosedDesc": "Mỗi bước được cấp từ bên trong chu trình; không cần đầu vào bên ngoài.",
+    "stepExternallyFed": "Cấp từ bên ngoài: ít nhất một đầu vào phải đến từ bên ngoài chu trình.",
+    "stepFullyFed": "Được cấp đủ: mọi đầu vào đều được tạo ra trong chu trình.",
+    "stepCatalyticallyClosed": "Khép kín xúc tác: mọi đầu vào đều được tái tạo ở một bước sau.",
+    "legendFullyFedStep": "Bước được cấp đủ (không có đầu vào bên ngoài)"
   },
   "help": {
     "title": "Trợ giúp & Thuật ngữ",

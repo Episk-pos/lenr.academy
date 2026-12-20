@@ -1180,7 +1180,18 @@
     "byproductLabel": "उप-उत्पाद",
     "cycleAroundCatalyst": "← अभिक्रियाएँ उत्प्रेरक के चारों ओर चक्रित होती हैं →",
     "cycleIconLabel_one": "{{count}} चरण वाला चक्र",
-    "cycleIconLabel_other": "{{count}} चरणों वाला चक्र"
+    "cycleIconLabel_other": "{{count}} चरणों वाला चक्र",
+    "columnClosure": "बंदपन",
+    "closurePartial": "आंशिक",
+    "closureHasFullyFedLeg": "पूर्णतः पोषित चरण सहित",
+    "closureFullyClosed": "पूर्णतः बंद",
+    "closurePartialDesc": "हर चरण को चक्र के बाहर से कम से कम एक इनपुट (ईंधन) चाहिए।",
+    "closureHasFullyFedLegDesc": "कम से कम एक चरण पूरी तरह चक्र के भीतर से पोषित है और उसे बाहरी इनपुट नहीं चाहिए।",
+    "closureFullyClosedDesc": "हर चरण चक्र के भीतर से पोषित है; कोई बाहरी इनपुट नहीं चाहिए।",
+    "stepExternallyFed": "बाहरी पोषित: कम से कम एक इनपुट चक्र के बाहर से आना चाहिए।",
+    "stepFullyFed": "पूर्णतः पोषित: हर इनपुट चक्र के भीतर बनता है।",
+    "stepCatalyticallyClosed": "उत्प्रेरक रूप से बंद: हर इनपुट किसी बाद के चरण में पुनर्जनित होता है।",
+    "legendFullyFedStep": "पूर्णतः पोषित चरण (कोई बाहरी इनपुट नहीं)"
   },
   "help": {
     "title": "सहायता और शब्दावली",

@@ -1196,7 +1196,18 @@
     "cycleIconLabel_two": "دورة من {{count}} خطوتين",
     "cycleIconLabel_few": "دورة من {{count}} خطوات",
     "cycleIconLabel_many": "دورة من {{count}} خطوة",
-    "cycleIconLabel_other": "دورة من {{count}} خطوة"
+    "cycleIconLabel_other": "دورة من {{count}} خطوة",
+    "columnClosure": "الانغلاق",
+    "closurePartial": "جزئي",
+    "closureHasFullyFedLeg": "يتضمن خطوة مغذّاة بالكامل",
+    "closureFullyClosed": "مغلق بالكامل",
+    "closurePartialDesc": "تحتاج كل خطوة إلى مُدخل واحد على الأقل من خارج الدورة (وقود).",
+    "closureHasFullyFedLegDesc": "خطوة واحدة على الأقل تُغذّى بالكامل من داخل الدورة ولا تحتاج إلى مُدخل خارجي.",
+    "closureFullyClosedDesc": "كل خطوة تُغذّى من داخل الدورة؛ لا حاجة إلى مُدخل خارجي.",
+    "stepExternallyFed": "مغذّاة خارجيًا: يجب أن يأتي مُدخل واحد على الأقل من خارج الدورة.",
+    "stepFullyFed": "مغذّاة بالكامل: كل مُدخل يُنتَج داخل الدورة.",
+    "stepCatalyticallyClosed": "مغلقة تحفيزيًا: كل مُدخل يُعاد توليده في خطوة لاحقة.",
+    "legendFullyFedStep": "خطوة مغذّاة بالكامل (بلا مُدخل خارجي)"
   },
   "help": {
     "title": "المساعدة والمسرد",

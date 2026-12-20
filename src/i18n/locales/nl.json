@@ -1180,7 +1180,18 @@
     "byproductLabel": "bijproduct",
     "cycleAroundCatalyst": "← reacties draaien rond de katalysator →",
     "cycleIconLabel_one": "Cyclus met {{count}} stap",
-    "cycleIconLabel_other": "Cyclus met {{count}} stappen"
+    "cycleIconLabel_other": "Cyclus met {{count}} stappen",
+    "columnClosure": "Sluiting",
+    "closurePartial": "Gedeeltelijk",
+    "closureHasFullyFedLeg": "Met volledig gevoede stap",
+    "closureFullyClosed": "Volledig gesloten",
+    "closurePartialDesc": "Elke stap heeft minstens één invoer van buiten de cyclus nodig (brandstof).",
+    "closureHasFullyFedLegDesc": "Minstens één stap wordt volledig vanuit de cyclus gevoed en heeft geen externe invoer nodig.",
+    "closureFullyClosedDesc": "Elke stap wordt vanuit de cyclus gevoed; geen externe invoer nodig.",
+    "stepExternallyFed": "Extern gevoed: minstens één invoer moet van buiten de cyclus komen.",
+    "stepFullyFed": "Volledig gevoed: elke invoer wordt binnen de cyclus geproduceerd.",
+    "stepCatalyticallyClosed": "Katalytisch gesloten: elke invoer wordt in een latere stap geregenereerd.",
+    "legendFullyFedStep": "Volledig gevoede stap (geen externe invoer)"
   },
   "help": {
     "title": "Help & woordenlijst",

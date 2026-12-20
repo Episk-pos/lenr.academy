@@ -9,6 +9,8 @@ import {
   Search,
 } from 'lucide-react'
 import type { DiscoveredCycle } from '../types'
+import { classifyCycleClosure, type CycleClosureType } from '../utils/cycleClosure'
+import CycleClosureBadge from './CycleClosureBadge'
 
 interface CycleResultsTableProps {
   cycles: DiscoveredCycle[]
@@ -23,8 +25,15 @@ type SortKey =
   | 'feedbackRatio'
   | 'abundanceScore'
   | 'stabilityScore'
+  | 'closure'
 
 type SortDirection = 'asc' | 'desc'
+
+const CLOSURE_RANK: Record<CycleClosureType, number> = {
+  partial: 0,
+  hasFullyFedLeg: 1,
+  fullyClosed: 2,
+}
 
 function NuclideBadge({ nuclide }: { nuclide: { E: string; A: number } }) {
   return (
@@ -128,6 +137,11 @@ export default function CycleResultsTable({
     }
   }
 
+  const closureById = useMemo(
+    () => new Map(cycles.map((c) => [c.id, classifyCycleClosure(c.reactions).type])),
+    [cycles]
+  )
+
   const sorted = useMemo(() => {
     const arr = [...cycles]
     arr.sort((a, b) => {
@@ -155,11 +169,16 @@ export default function CycleResultsTable({
         case 'stabilityScore':
           cmp = a.stabilityScore - b.stabilityScore
           break
+        case 'closure':
+          cmp =
+            CLOSURE_RANK[closureById.get(a.id) ?? 'partial'] -
+            CLOSURE_RANK[closureById.get(b.id) ?? 'partial']
+          break
       }
       return sortDirection === 'asc' ? cmp : -cmp
     })
     return arr
-  }, [cycles, sortKey, sortDirection])
+  }, [cycles, sortKey, sortDirection, closureById])
 
   const SortIcon = ({ column }: { column: SortKey }) => {
     if (sortKey !== column) {
@@ -193,6 +212,7 @@ export default function CycleResultsTable({
   }> = [
     { key: 'fuel', labelKey: 'cycleDiscovery.columnFuel', className: 'min-w-[140px]' },
     { key: 'cycleDepth', labelKey: 'cycleDiscovery.columnDepth' },
+    { key: 'closure', labelKey: 'cycleDiscovery.columnClosure' },
     { key: 'totalEnergy', labelKey: 'cycleDiscovery.columnEnergy' },
     { key: 'feedbackRatio', labelKey: 'cycleDiscovery.columnFeedback' },
     { key: 'abundanceScore', labelKey: 'cycleDiscovery.columnAbundance' },
@@ -265,6 +285,9 @@ export default function CycleResultsTable({
                   <span className="font-mono text-sm">
                     {cycle.cycleDepth}
                   </span>
+                </td>
+                <td>
+                  <CycleClosureBadge type={closureById.get(cycle.id) ?? 'partial'} />
                 </td>
                 <td>
                   <span className="font-mono text-sm font-medium text-green-700 dark:text-green-400">

@@ -16,6 +16,12 @@ import {
   ChevronRight,
 } from 'lucide-react'
 import type { DiscoveredCycle, CycleReaction } from '../types'
+import {
+  classifyCycleClosure,
+  type CycleClosureType,
+  type StepClosureState,
+} from '../utils/cycleClosure'
+import CycleClosureBadge from './CycleClosureBadge'
 
 interface CycleVisualizationProps {
   cycle: DiscoveredCycle
@@ -64,11 +70,19 @@ interface FlowEdge {
 /**
  * Analyze how nuclides flow between reaction steps.
  * For each reaction's inputs, check if that nuclide was an output of a previous step.
+ * Also classifies each step's closure (externally fed / fully fed /
+ * catalytically closed) and the cycle's overall closure type.
  */
 function analyzeFlow(
   reactions: CycleReaction[],
   fuelKeys: Set<NuclideKey>
-): { flows: FlowEdge[]; byproducts: Map<number, NuclideKey[]>; feedbackNuclides: Set<NuclideKey> } {
+): {
+  flows: FlowEdge[]
+  byproducts: Map<number, NuclideKey[]>
+  feedbackNuclides: Set<NuclideKey>
+  stepClosure: StepClosureState[]
+  closureType: CycleClosureType
+} {
   const flows: FlowEdge[] = []
   // Track which nuclides are produced at each step
   const producedAt = new Map<NuclideKey, number>()
@@ -126,7 +140,15 @@ function analyzeFlow(
     }
   }
 
-  return { flows, byproducts, feedbackNuclides }
+  const { steps: stepClosure, type: closureType } = classifyCycleClosure(reactions)
+
+  return { flows, byproducts, feedbackNuclides, stepClosure, closureType }
+}
+
+const STEP_CLOSURE_TITLE_KEYS: Record<StepClosureState, string> = {
+  externallyFed: 'cycleDiscovery.stepExternallyFed',
+  fullyFed: 'cycleDiscovery.stepFullyFed',
+  catalyticallyClosed: 'cycleDiscovery.stepCatalyticallyClosed',
 }
 
 // ---------------------------------------------------------------------------
@@ -307,6 +329,7 @@ function CycleLoopDiagram({
   feedbackNuclides,
   nuclideColorMap,
   byproducts,
+  stepClosure,
   hoveredNuclide,
   hoveredStep,
   catalysts,
@@ -318,6 +341,7 @@ function CycleLoopDiagram({
   feedbackNuclides: Set<NuclideKey>
   nuclideColorMap: Map<NuclideKey, number>
   byproducts: Map<number, NuclideKey[]>
+  stepClosure: StepClosureState[]
   hoveredNuclide: NuclideKey | null
   hoveredStep: number | null
   catalysts: Array<{ E: string; Z: number; A: number }>
@@ -783,11 +807,17 @@ function CycleLoopDiagram({
 
         const isFeedback = reaction.isFeedback
         const isStepHovered = hoveredStep === i
+        const closure = stepClosure[i]
+        // Fully-fed steps (no external input) get a green border; the amber
+        // step-number badge still marks feedback steps.
+        const isFullyFed = closure !== 'externallyFed'
         const borderColor = isStepHovered
           ? 'stroke-primary-500 dark:stroke-primary-400'
-          : isFeedback
-            ? 'stroke-amber-400 dark:stroke-amber-500'
-            : 'stroke-gray-300 dark:stroke-gray-600'
+          : isFullyFed
+            ? 'stroke-emerald-500 dark:stroke-emerald-400'
+            : isFeedback
+              ? 'stroke-amber-400 dark:stroke-amber-500'
+              : 'stroke-gray-300 dark:stroke-gray-600'
 
         return (
           <g
@@ -796,7 +826,9 @@ function CycleLoopDiagram({
             onMouseLeave={() => onStepHover(null)}
             style={{ cursor: 'pointer' }}
             className="transition-all duration-150"
+            data-closure={closure}
           >
+            <title>{t(STEP_CLOSURE_TITLE_KEYS[closure])}</title>
             <rect
               x={x}
               y={y}
@@ -804,7 +836,7 @@ function CycleLoopDiagram({
               height={nodeH}
               rx={10}
               className={`fill-white dark:fill-gray-800 ${borderColor}`}
-              strokeWidth={isStepHovered ? 2.5 : isFeedback ? 2.5 : 1.5}
+              strokeWidth={isStepHovered || isFeedback || isFullyFed ? 2.5 : 1.5}
             />
             {/* Step number badge */}
             <circle
@@ -1250,7 +1282,13 @@ function EnhancedStepList({
 // Legend
 // ---------------------------------------------------------------------------
 
-function FlowLegend({ feedbackNuclides }: { feedbackNuclides: Set<NuclideKey> }) {
+function FlowLegend({
+  feedbackNuclides,
+  hasFullyFedStep,
+}: {
+  feedbackNuclides: Set<NuclideKey>
+  hasFullyFedStep: boolean
+}) {
   const { t } = useTranslation()
   return (
     <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs text-gray-500 dark:text-gray-400">
@@ -1284,6 +1322,12 @@ function FlowLegend({ feedbackNuclides }: { feedbackNuclides: Set<NuclideKey> })
             <path d="M16,1 L21,4 L16,7 Z" fill="#14b8a6" />
           </svg>
           {t('cycleDiscovery.legendFlowDashed')}
+        </span>
+      )}
+      {hasFullyFedStep && (
+        <span className="flex items-center gap-1.5">
+          <span className="w-4 h-3 rounded-sm bg-white dark:bg-gray-800 border-2 border-emerald-500 dark:border-emerald-400" />
+          {t('cycleDiscovery.legendFullyFedStep')}
         </span>
       )}
     </div>
@@ -1447,7 +1491,7 @@ export default function CycleVisualization({
     [cycle.fuelNuclides]
   )
 
-  const { flows, byproducts, feedbackNuclides } = useMemo(
+  const { flows, byproducts, feedbackNuclides, stepClosure, closureType } = useMemo(
     () => analyzeFlow(cycle.reactions, fuelKeys),
     [cycle.reactions, fuelKeys]
   )
@@ -1511,6 +1555,7 @@ export default function CycleVisualization({
               <h2 className="text-xl font-semibold text-gray-900 dark:text-white">
                 {t('cycleDiscovery.cycleDetail')}
               </h2>
+              <CycleClosureBadge type={closureType} />
               {typeof totalCount === 'number' && totalCount > 1 && (
                 <div className="flex items-center gap-1 ms-2">
                   <button
@@ -1618,6 +1663,7 @@ export default function CycleVisualization({
             feedbackNuclides={feedbackNuclides}
             nuclideColorMap={nuclideColorMap}
             byproducts={byproducts}
+            stepClosure={stepClosure}
             hoveredNuclide={hoveredNuclide}
             hoveredStep={hoveredStep}
             catalysts={catalysts}
@@ -1625,7 +1671,10 @@ export default function CycleVisualization({
             onStepHover={onStepHover}
           />
           <div className="mt-4">
-            <FlowLegend feedbackNuclides={feedbackNuclides} />
+            <FlowLegend
+              feedbackNuclides={feedbackNuclides}
+              hasFullyFedStep={stepClosure.some((s) => s !== 'externallyFed')}
+            />
           </div>
         </div>
       )}
