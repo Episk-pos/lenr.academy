@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell memprediksi unsur 94 pada 1926 — ditemukan sebagai Plutonium pada 1941"
     }
   },
+  "russellHistory": {
+    "title": "Latar Belakang Sejarah",
+    "subtitle": "Kisah di balik tabel periodik sembilan oktaf — dari seorang pelukis polimatik hingga eksperimen transmutasi yang diklaim.",
+    "expandAll": "Bentangkan semua",
+    "collapseAll": "Ciutkan semua",
+    "whoWasRussell": {
+      "title": "Siapakah Walter Russell (1871–1963)?",
+      "p1": "Walter Russell adalah pelukis potret, pematung, arsitek, komponis, atlet seluncur indah, dan peternak kuda yang meraih pengakuan di beberapa bidang tersebut. Para penulis biografinya menyebut ia merancang Mark Twain Hotel, memahat patung dada Edison, Roosevelt, Mark Twain, dan Gershwin, menjabat Presiden Society of Arts and Sciences, serta memberi kuliah tentang etika bisnis di IBM.",
+      "p2": "Nyaris tanpa pendidikan sains formal, Russell menerbitkan tabel periodik unsurnya sendiri pada tahun 1926, yang disusun dalam sembilan oktaf seperti tangga nada. Pada bagan tersebut ia menempatkan empat unsur yang, menurut penuturannya sendiri, belum pernah ditemukan di laboratorium mana pun.",
+      "p3": "Para pengagum Russell kerap mengutip Sir Oliver Lodge: “Tidak ada ilmuwan yang dapat membuat penemuan tertinggi. Penemuan itu haruslah berupa ilham tertinggi seorang penyair, pelukis, filsuf, atau orang suci.” Mereka memandang Russell — seorang pelukis dan filsuf — sebagai sosok semacam itu.",
+      "highlight": "Menurut para penulis biografinya, Russell menerima gelar doktor kehormatan dari American Academy of Sciences atas prediksi unsur-unsurnya."
+    },
+    "nineOctaveStructure": {
+      "title": "Struktur Sembilan Oktaf",
+      "p1": "Russell menyusun semua unsur ke dalam sembilan oktaf, seperti not-not dalam tangga nada. Dalam skemanya, setiap oktaf memiliki sisi generasi (pengisian/pemampatan) dan sisi radiasi (pelepasan/pengembangan), dengan gas mulia di titik tumpu — titik keseimbangan setiap oktaf.",
+      "p2": "Russell menempatkan karbon pada amplitudo oktaf keempat, yang ia gambarkan sebagai titik pemampatan maksimum dan stabilitas sempurna. Dari kerucut vorteks hidrogen yang curam hingga spiral karbon yang datar, ia memetakan posisi unsur pada gelombang kontinu dengan kerapatan yang terus meningkat, dengan pola yang berbalik di sepanjang sisi radiasi.",
+      "p3": "Tabel periodik standar menjelaskan APA unsur itu (nomor atom, konfigurasi elektron). Russell mengklaim bahwa tabel sembilan oktafnya menjelaskan MENGAPA unsur-unsur itu ada — sebagai keadaan pemampatan di sepanjang spektrum kontinu, bukan sebagai benda-benda yang terpisah dan tidak saling terhubung. Ini bukan bagian dari fisika yang mapan."
+    },
+    "westinghouse": {
+      "title": "Eksperimen Transmutasi Westinghouse (1927)",
+      "p1": "Pada tahun 1927, Russell dilaporkan memperagakan transmutasi di Westinghouse Lampblack Laboratory di Bloomfield, New Jersey. Peralatannya menggunakan dua kumparan solenoid asimetris yang dipasang pada sudut yang dapat diatur di dalam tabung kuarsa hampa yang diisi nitrogen.",
+      "p2": "Menurut catatan tentang eksperimen tersebut, pengaturan pergeseran sudut kumparan (yang mengendalikan apa yang disebut Russell sebagai tiga simetri yang patah: sudut, polaritas, dan waktu) mengubah uap air menjadi nitrogen dan hidrogen, serta menggeser nitrogen ke arah unsur-unsur lain. Para pendukung Russell menyatakan bahwa laboratorium kimia Westinghouse memverifikasi hasilnya.",
+      "p3": "Gagasan utama Russell adalah bahwa geometri menentukan unsur: dengan mengubah sudut medan magnet agar sesuai dengan sudut kerucut vorteks posisi suatu unsur pada bagan oktaf, ia meyakini dapat memilih keadaan unsur mana yang akan terwujud. Ia menyebutnya kendali polaritas ganda — prinsip yang sama yang mendasari bagan sembilan oktafnya.",
+      "highlight": "Para pendukung Russell melaporkan bahwa kimiawan Westinghouse, M. Hoyt, mengukur konversi sebesar 69,1% dari nitrogen awal, disaksikan oleh beberapa staf Westinghouse. Tidak ada catatan independen hasil tinjauan sejawat tentang eksperimen ini yang diketahui."
+    },
+    "modernReplication": {
+      "title": "Upaya Replikasi Modern & Kaitannya dengan LENR (1992–1994)",
+      "p1": "Pada tahun 1992, Toby Grotz (Tesla Engineering Laboratories) dan Tim Binder dari University of Science and Philosophy mencoba mereplikasi transmutasi Russell menggunakan peralatan modern. Mereka melaporkan mendeteksi fluorin (garis spektrum pada 7311/7398 Angstrom) pada sudut solenoid 44° — tempat bagan Russell menempatkannya.",
+      "p2": "Pada tahun 1994, Ron Kovac melaporkan hasil yang lebih dramatis: berawal dari nitrogen, hasil pembacaan spektrometri massanya ditafsirkan sebagai Helium-4 sebesar 3,75% dan Litium-5 sebesar 2,50%. Para pendukung mengaitkan hal ini dengan riset LENR, merujuk Julian Schwinger (peraih Nobel), yang mengajukan mekanisme teoretisnya sendiri untuk fusi dingin.",
+      "p3": "Hasil Grotz tahun 1992 dipresentasikan dalam sebuah konferensi SAE International (makalah 929470). Para pendukung menganggap laporan replikasi ini sebagai dukungan bagi klaim inti Russell bahwa unsur adalah keadaan pemampatan yang dapat digeser dengan mengubah geometri medan; laporan tersebut belum dikonfirmasi oleh laboratorium arus utama yang independen.",
+      "highlight": "Litium-5 berumur sangat pendek, sehingga deteksi Li-5 yang dilaporkan masih diperdebatkan. Meski demikian, para pendukung memandang laporan Kovac sebagai jembatan antara kosmogoni Russell tahun 1920-an dan riset LENR modern."
+    },
+    "vortexCone": {
+      "title": "Model Kerucut Vorteks",
+      "p1": "Dalam model Russell, setiap unsur berkaitan dengan sudut tertentu pada kerucut vorteks spiral. Hidrogen berada di ujung kerucut yang curam (hampir vertikal). Seiring meningkatnya pemampatan, spiral menjadi semakin datar. Russell menulis: “Pendekkan kerucut itu sedikit demi sedikit hingga garis-garis ini sedatar pegas jam, maka Anda akan memperoleh atom karbon.”",
+      "p2": "Inilah sebabnya, menurut penjelasan Russell, sudut solenoid penting dalam peralatan transmutasi: pengaturan kumparan pada sudut tertentu dimaksudkan untuk meniru geometri kerucut vorteks bagi posisi unsur tersebut. Para pendukung mencatat bahwa sudut 44° tempat Grotz melaporkan fluorin pada tahun 1992 bersesuaian dengan posisi fluorin pada kerucut oktaf yang dibentangkan.",
+      "p3": "Russell bermaksud menyatukan tabel periodik dengan geometri medan melalui model kerucut vorteks. Model ini menyiratkan bahwa unsur apa pun dapat dihasilkan dari unsur lain mana pun dengan mengubah rasio pemampatan — yang menurut para pendukung telah dibuktikan oleh eksperimen transmutasi."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Jaringan Reaksi",
     "reactionNetworkDesc": "Graf berarah gaya yang menunjukkan hubungan antarunsur",

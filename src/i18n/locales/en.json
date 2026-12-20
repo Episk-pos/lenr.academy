@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell predicted element 94 in 1926 — discovered as Plutonium in 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historical Background",
+    "subtitle": "The story behind the nine-octave periodic table — from a polymath painter to claimed transmutation experiments.",
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all",
+    "whoWasRussell": {
+      "title": "Who Was Walter Russell (1871–1963)?",
+      "p1": "Walter Russell was a portrait painter, sculptor, architect, composer, figure skater, and horse breeder who achieved recognition in several of these fields. His biographers credit him with designing the Mark Twain Hotel, sculpting busts of Edison, Roosevelt, Mark Twain, and Gershwin, serving as President of the Society of Arts and Sciences, and lecturing at IBM on business ethics.",
+      "p2": "With almost no formal scientific education, Russell published his own periodic table of elements in 1926, organized in nine octaves like a musical scale. On those charts he placed four elements that, by his account, had not yet been discovered in any laboratory.",
+      "p3": "Russell's admirers often cite Sir Oliver Lodge: \"No scientist could make the supreme discovery. It would have to be the supreme inspiration of some poet, painter, philosopher or saint.\" They saw Russell — a painter and philosopher — as such a figure.",
+      "highlight": "According to his biographers, Russell received an honorary doctorate from the American Academy of Sciences for his element predictions."
+    },
+    "nineOctaveStructure": {
+      "title": "The Nine-Octave Structure",
+      "p1": "Russell arranged all elements into nine octaves, like notes on a musical scale. In his scheme, each octave has a generation (charging/compressing) side and a radiation (discharging/expanding) side, with an inert gas at the fulcrum — the balance point of each octave.",
+      "p2": "Russell placed carbon at the amplitude of the fourth octave, which he described as the point of maximum compression and perfect stability. From hydrogen's steep vortex cone to carbon's flat spiral, he mapped element positions onto a continuous wave of increasing density, with the pattern reversing through the radiation side.",
+      "p3": "The standard periodic table describes WHAT elements are (atomic number, electron configuration). Russell claimed his nine-octave table explains WHY they exist — as conditions of compression along a continuous spectrum, not as separate, disconnected things. This is not part of established physics."
+    },
+    "westinghouse": {
+      "title": "The Westinghouse Transmutation Experiment (1927)",
+      "p1": "In 1927, Russell is reported to have demonstrated transmutation at the Westinghouse Lampblack Laboratory in Bloomfield, New Jersey. The apparatus used two asymmetric solenoid coils mounted at adjustable angles inside an evacuated quartz tube filled with nitrogen.",
+      "p2": "According to accounts of the experiment, adjusting the angular offset of the coils (controlling what Russell called three broken symmetries: angular, polarity, and temporal) converted water vapor into nitrogen and hydrogen, and shifted nitrogen toward other elements. Russell's supporters state that the Westinghouse chemical laboratory verified the results.",
+      "p3": "Russell's central idea was that geometry selects the element: by changing the angle of the magnetic field to match the vortex cone angle of an element's position on the octave chart, he believed he could select which elemental condition would manifest. He called this dual polarity control — the same principle his nine-octave chart is built on.",
+      "highlight": "Russell's supporters report that Westinghouse chemist M. Hoyt measured a 69.1% conversion of the original nitrogen, witnessed by several Westinghouse staff. No independent peer-reviewed record of the experiment is known."
+    },
+    "modernReplication": {
+      "title": "Modern Replication Attempts & LENR Connection (1992–1994)",
+      "p1": "In 1992, Toby Grotz (Tesla Engineering Laboratories) and Tim Binder of the University of Science and Philosophy attempted to replicate the Russell transmutation using modern equipment. They reported detecting fluorine (spectral lines at 7311/7398 Angstroms) at a 44° solenoid angle — where Russell's chart places it.",
+      "p2": "In 1994, Ron Kovac reported a more dramatic result: starting from nitrogen, his mass spectrometry readings were interpreted as Helium-4 at 3.75% and Lithium-5 at 2.50%. Proponents link this to LENR research, citing Julian Schwinger (Nobel laureate), who proposed his own theoretical mechanisms for cold fusion.",
+      "p3": "Grotz's 1992 results were presented at an SAE International conference (paper 929470). Proponents regard these replication reports as support for Russell's core claim that elements are conditions of compression that can be shifted by changing field geometry; they have not been confirmed by independent mainstream laboratories.",
+      "highlight": "Lithium-5 is extremely short-lived, so the reported Li-5 detection is contested. Proponents nonetheless see Kovac's report as a bridge between Russell's 1920s cosmogony and modern LENR research."
+    },
+    "vortexCone": {
+      "title": "The Vortex Cone Model",
+      "p1": "In Russell's model, each element corresponds to a specific angle on a spiral vortex cone. Hydrogen sits at the steep end of the cone (nearly vertical). As compression increases, the spiral flattens. Russell wrote: \"Shorten the cone gradually until these lines are as flat as a watch spring and you then have the carbon atom.\"",
+      "p2": "This is why, in Russell's account, the solenoid angle matters in the transmutation apparatus: setting the coils to a specific angle was meant to replicate the vortex cone geometry for that element's position. Proponents note that the 44° angle at which Grotz reported fluorine in 1992 corresponds to fluorine's position on the unwound octave cone.",
+      "p3": "Russell intended the vortex cone model to unify the periodic table with field geometry. It implies that any element could be produced from any other by changing the compression ratio — which proponents argue the transmutation experiments demonstrated."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reaction Network",
     "reactionNetworkDesc": "Force-directed graph showing element relationships",

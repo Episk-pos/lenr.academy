@@ -590,6 +590,45 @@
       "plutoniumPrediction": "Russell przewidział pierwiastek 94 w 1926 roku — odkryty jako pluton w 1941 roku"
     }
   },
+  "russellHistory": {
+    "title": "Tło historyczne",
+    "subtitle": "Historia dziewięciooktawowego układu okresowego — od malarza-erudyty po deklarowane eksperymenty z transmutacją.",
+    "expandAll": "Rozwiń wszystko",
+    "collapseAll": "Zwiń wszystko",
+    "whoWasRussell": {
+      "title": "Kim był Walter Russell (1871–1963)?",
+      "p1": "Walter Russell był portrecistą, rzeźbiarzem, architektem, kompozytorem, łyżwiarzem figurowym i hodowcą koni, który zdobył uznanie w kilku z tych dziedzin. Biografowie przypisują mu zaprojektowanie hotelu Mark Twain, wyrzeźbienie popiersi Edisona, Roosevelta, Marka Twaina i Gershwina, pełnienie funkcji prezesa Towarzystwa Sztuk i Nauk oraz wygłaszanie w IBM wykładów o etyce biznesu.",
+      "p2": "Niemal bez formalnego wykształcenia naukowego Russell opublikował w 1926 roku własny układ okresowy pierwiastków, uporządkowany w dziewięć oktaw niczym skala muzyczna. Na tych wykresach umieścił cztery pierwiastki, które — według jego relacji — nie zostały jeszcze odkryte w żadnym laboratorium.",
+      "p3": "Wielbiciele Russella często przytaczają słowa sir Olivera Lodge'a: „Żaden naukowiec nie mógłby dokonać najwyższego odkrycia. Musiałoby ono być najwyższym natchnieniem jakiegoś poety, malarza, filozofa lub świętego”. Widzieli w Russellu — malarzu i filozofie — właśnie taką postać.",
+      "highlight": "Według jego biografów Russell otrzymał doktorat honorowy Amerykańskiej Akademii Nauk za swoje przewidywania dotyczące pierwiastków."
+    },
+    "nineOctaveStructure": {
+      "title": "Struktura dziewięciu oktaw",
+      "p1": "Russell uporządkował wszystkie pierwiastki w dziewięć oktaw, jak nuty w skali muzycznej. W jego schemacie każda oktawa ma stronę generacji (ładowania/sprężania) i stronę promieniowania (rozładowania/rozprężania), a w punkcie podparcia — punkcie równowagi każdej oktawy — znajduje się gaz obojętny.",
+      "p2": "Russell umieścił węgiel w amplitudzie czwartej oktawy, którą opisywał jako punkt maksymalnej kompresji i doskonałej stabilności. Od stromego stożka wirowego wodoru po płaską spiralę węgla odwzorował położenia pierwiastków na ciągłą falę rosnącej gęstości, przy czym po stronie promieniowania wzór przebiega w odwrotnym kierunku.",
+      "p3": "Standardowy układ okresowy opisuje, CZYM są pierwiastki (liczba atomowa, konfiguracja elektronowa). Russell twierdził, że jego dziewięciooktawowa tablica wyjaśnia, DLACZEGO istnieją — jako stany kompresji wzdłuż ciągłego widma, a nie jako odrębne, niepowiązane ze sobą byty. Nie jest to część uznanej fizyki."
+    },
+    "westinghouse": {
+      "title": "Eksperyment transmutacyjny w Westinghouse (1927)",
+      "p1": "Według doniesień w 1927 roku Russell zademonstrował transmutację w laboratorium Lampblack firmy Westinghouse w Bloomfield w stanie New Jersey. Aparatura składała się z dwóch asymetrycznych cewek solenoidowych zamontowanych pod regulowanymi kątami wewnątrz odpompowanej rury kwarcowej wypełnionej azotem.",
+      "p2": "Według relacji z eksperymentu regulacja przesunięcia kątowego cewek (sterowanie tym, co Russell nazywał trzema złamanymi symetriami: kątową, biegunowości i czasową) przekształcała parę wodną w azot i wodór oraz przesuwała azot w kierunku innych pierwiastków. Zwolennicy Russella twierdzą, że laboratorium chemiczne Westinghouse zweryfikowało te wyniki.",
+      "p3": "Główna idea Russella głosiła, że to geometria wybiera pierwiastek: wierzył, że zmieniając kąt pola magnetycznego tak, by odpowiadał kątowi stożka wirowego dla położenia pierwiastka na wykresie oktaw, może wybrać, który stan pierwiastka się ujawni. Nazywał to sterowaniem podwójną polarnością — tą samą zasadą, na której opiera się jego dziewięciooktawowy wykres.",
+      "highlight": "Zwolennicy Russella podają, że chemik Westinghouse M. Hoyt zmierzył konwersję 69,1% pierwotnego azotu w obecności kilku pracowników Westinghouse. Nie jest znany żaden niezależny, recenzowany zapis tego eksperymentu."
+    },
+    "modernReplication": {
+      "title": "Współczesne próby replikacji i związek z LENR (1992–1994)",
+      "p1": "W 1992 roku Toby Grotz (Tesla Engineering Laboratories) i Tim Binder z University of Science and Philosophy podjęli próbę odtworzenia transmutacji Russella przy użyciu nowoczesnego sprzętu. Poinformowali o wykryciu fluoru (linie widmowe przy 7311/7398 angstremów) przy kącie solenoidu 44° — tam, gdzie umieszcza go wykres Russella.",
+      "p2": "W 1994 roku Ron Kovac poinformował o jeszcze bardziej spektakularnym wyniku: w próbie wychodzącej od azotu odczyty jego spektrometru masowego zinterpretowano jako hel-4 na poziomie 3,75% i lit-5 na poziomie 2,50%. Zwolennicy łączą to z badaniami LENR, powołując się na Juliana Schwingera (laureata Nagrody Nobla), który zaproponował własne teoretyczne mechanizmy zimnej fuzji.",
+      "p3": "Wyniki Grotza z 1992 roku przedstawiono na konferencji SAE International (referat 929470). Zwolennicy uważają te doniesienia o replikacji za poparcie głównej tezy Russella, że pierwiastki są stanami kompresji, które można przesuwać, zmieniając geometrię pola; nie zostały one potwierdzone przez niezależne laboratoria głównego nurtu.",
+      "highlight": "Lit-5 jest niezwykle krótkożyjący, dlatego doniesienie o wykryciu Li-5 jest kwestionowane. Mimo to zwolennicy widzą w raporcie Kovaca pomost między kosmogonią Russella z lat 20. XX wieku a współczesnymi badaniami LENR."
+    },
+    "vortexCone": {
+      "title": "Model stożka wirowego",
+      "p1": "W modelu Russella każdy pierwiastek odpowiada określonemu kątowi na spiralnym stożku wirowym. Wodór znajduje się na stromym końcu stożka (niemal pionowo). Wraz ze wzrostem kompresji spirala się spłaszcza. Russell pisał: „Skracaj stożek stopniowo, aż te linie staną się płaskie jak sprężyna zegarka, a wtedy otrzymasz atom węgla”.",
+      "p2": "Dlatego, według Russella, kąt solenoidu ma znaczenie w aparaturze transmutacyjnej: ustawienie cewek pod określonym kątem miało odtwarzać geometrię stożka wirowego dla położenia danego pierwiastka. Zwolennicy zauważają, że kąt 44°, przy którym Grotz w 1992 roku zgłosił wykrycie fluoru, odpowiada położeniu fluoru na rozwiniętym stożku oktaw.",
+      "p3": "Russell zamierzał, by model stożka wirowego połączył układ okresowy z geometrią pola. Wynika z niego, że dowolny pierwiastek można wytworzyć z dowolnego innego, zmieniając stopień kompresji — co według zwolenników wykazały eksperymenty transmutacyjne."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Sieć reakcji",
     "reactionNetworkDesc": "Graf siłowy przedstawiający powiązania między pierwiastkami",

@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell sagte Element 94 im Jahr 1926 voraus — entdeckt als Plutonium 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historischer Hintergrund",
+    "subtitle": "Die Geschichte hinter dem Neun-Oktaven-Periodensystem – von einem vielseitigen Maler bis zu angeblichen Transmutationsexperimenten.",
+    "expandAll": "Alle aufklappen",
+    "collapseAll": "Alle zuklappen",
+    "whoWasRussell": {
+      "title": "Wer war Walter Russell (1871–1963)?",
+      "p1": "Walter Russell war Porträtmaler, Bildhauer, Architekt, Komponist, Eiskunstläufer und Pferdezüchter und erlangte in mehreren dieser Bereiche Anerkennung. Seine Biografen schreiben ihm zu, das Mark Twain Hotel entworfen, Büsten von Edison, Roosevelt, Mark Twain und Gershwin geschaffen, das Amt des Präsidenten der Society of Arts and Sciences bekleidet und bei IBM Vorträge über Unternehmensethik gehalten zu haben.",
+      "p2": "Fast ohne formale naturwissenschaftliche Ausbildung veröffentlichte Russell 1926 sein eigenes Periodensystem der Elemente, gegliedert in neun Oktaven wie eine Tonleiter. In diese Tafeln setzte er vier Elemente, die nach seiner Darstellung noch in keinem Labor entdeckt worden waren.",
+      "p3": "Russells Bewunderer zitieren häufig Sir Oliver Lodge: „Kein Wissenschaftler könnte die höchste Entdeckung machen. Sie müsste die höchste Eingebung eines Dichters, Malers, Philosophen oder Heiligen sein.“ Sie sahen in Russell – einem Maler und Philosophen – eine solche Gestalt.",
+      "highlight": "Laut seinen Biografen erhielt Russell für seine Elementvorhersagen von der American Academy of Sciences die Ehrendoktorwürde."
+    },
+    "nineOctaveStructure": {
+      "title": "Die Neun-Oktaven-Struktur",
+      "p1": "Russell ordnete alle Elemente in neun Oktaven an, wie Töne einer Tonleiter. In seinem Schema hat jede Oktave eine Generationsseite (aufladend/komprimierend) und eine Radiationsseite (entladend/expandierend), mit einem Edelgas am Drehpunkt – dem Gleichgewichtspunkt jeder Oktave.",
+      "p2": "Russell setzte Kohlenstoff an die Amplitude der vierten Oktave, die er als Punkt maximaler Kompression und vollkommener Stabilität beschrieb. Vom steilen Wirbelkegel des Wasserstoffs bis zur flachen Spirale des Kohlenstoffs bildete er die Positionen der Elemente auf eine kontinuierliche Welle zunehmender Dichte ab, wobei sich das Muster auf der Radiationsseite umkehrt.",
+      "p3": "Das herkömmliche Periodensystem beschreibt, WAS Elemente sind (Ordnungszahl, Elektronenkonfiguration). Russell behauptete, sein Neun-Oktaven-System erkläre, WARUM es sie gibt – als Kompressionszustände entlang eines kontinuierlichen Spektrums, nicht als getrennte, unverbundene Dinge. Dies ist nicht Teil der etablierten Physik."
+    },
+    "westinghouse": {
+      "title": "Das Westinghouse-Transmutationsexperiment (1927)",
+      "p1": "Berichten zufolge führte Russell 1927 im Westinghouse Lampblack Laboratory in Bloomfield, New Jersey, eine Transmutation vor. Die Apparatur bestand aus zwei asymmetrischen Solenoidspulen, die in verstellbaren Winkeln in einem evakuierten, mit Stickstoff gefüllten Quarzrohr montiert waren.",
+      "p2": "Laut Berichten über das Experiment wandelte die Verstellung des Winkelversatzes der Spulen (womit Russell drei sogenannte gebrochene Symmetrien steuerte: Winkel, Polarität und Zeit) Wasserdampf in Stickstoff und Wasserstoff um und verschob Stickstoff hin zu anderen Elementen. Russells Anhänger geben an, das chemische Labor von Westinghouse habe die Ergebnisse bestätigt.",
+      "p3": "Russells zentrale Idee war, dass die Geometrie das Element auswählt: Indem er den Winkel des Magnetfelds an den Wirbelkegelwinkel der Position eines Elements in der Oktaventafel anpasste, glaubte er bestimmen zu können, welcher elementare Zustand sich manifestiert. Er nannte dies duale Polaritätssteuerung – dasselbe Prinzip, auf dem seine Neun-Oktaven-Tafel beruht.",
+      "highlight": "Russells Anhänger berichten, der Westinghouse-Chemiker M. Hoyt habe im Beisein mehrerer Westinghouse-Mitarbeiter eine Umwandlung von 69,1 % des ursprünglichen Stickstoffs gemessen. Eine unabhängige, begutachtete Dokumentation des Experiments ist nicht bekannt."
+    },
+    "modernReplication": {
+      "title": "Moderne Replikationsversuche & Verbindung zu LENR (1992–1994)",
+      "p1": "1992 versuchten Toby Grotz (Tesla Engineering Laboratories) und Tim Binder von der University of Science and Philosophy, die Russell-Transmutation mit moderner Ausrüstung zu wiederholen. Sie berichteten, bei einem Solenoidwinkel von 44° Fluor nachgewiesen zu haben (Spektrallinien bei 7311/7398 Ångström) – dort, wo Russells Tafel es verortet.",
+      "p2": "1994 berichtete Ron Kovac von einem spektakuläreren Ergebnis: Ausgehend von Stickstoff wurden seine Massenspektrometrie-Messwerte als Helium-4 mit 3,75 % und Lithium-5 mit 2,50 % gedeutet. Befürworter verbinden dies mit der LENR-Forschung und verweisen auf Julian Schwinger (Nobelpreisträger), der eigene theoretische Mechanismen für die kalte Fusion vorschlug.",
+      "p3": "Grotz' Ergebnisse von 1992 wurden auf einer Konferenz von SAE International vorgestellt (Paper 929470). Befürworter sehen in diesen Replikationsberichten eine Stütze für Russells Kernbehauptung, dass Elemente Kompressionszustände sind, die sich durch Änderung der Feldgeometrie verschieben lassen; von unabhängigen etablierten Laboren wurden sie nicht bestätigt.",
+      "highlight": "Lithium-5 ist extrem kurzlebig, daher ist der berichtete Li-5-Nachweis umstritten. Befürworter sehen Kovacs Bericht dennoch als Brücke zwischen Russells Kosmogonie der 1920er-Jahre und der modernen LENR-Forschung."
+    },
+    "vortexCone": {
+      "title": "Das Wirbelkegelmodell",
+      "p1": "In Russells Modell entspricht jedes Element einem bestimmten Winkel auf einem spiralförmigen Wirbelkegel. Wasserstoff liegt am steilen Ende des Kegels (nahezu senkrecht). Mit zunehmender Kompression flacht die Spirale ab. Russell schrieb: „Verkürze den Kegel allmählich, bis diese Linien so flach sind wie eine Uhrfeder, und du hast das Kohlenstoffatom.“",
+      "p2": "Deshalb kommt es nach Russells Darstellung in der Transmutationsapparatur auf den Solenoidwinkel an: Das Einstellen der Spulen auf einen bestimmten Winkel sollte die Wirbelkegelgeometrie für die Position dieses Elements nachbilden. Befürworter merken an, dass der 44°-Winkel, bei dem Grotz 1992 Fluor meldete, der Position von Fluor auf dem abgewickelten Oktavenkegel entspricht.",
+      "p3": "Russell wollte mit dem Wirbelkegelmodell das Periodensystem mit der Feldgeometrie vereinen. Daraus folgt, dass sich jedes Element durch Änderung des Kompressionsverhältnisses aus jedem anderen erzeugen ließe – was nach Ansicht der Befürworter die Transmutationsexperimente gezeigt haben."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reaktionsnetzwerk",
     "reactionNetworkDesc": "Kraftgerichteter Graph der Elementbeziehungen",

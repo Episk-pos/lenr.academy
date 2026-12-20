@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell ennusti alkuaineen 94 vuonna 1926 – löydettiin plutoniumina vuonna 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historiallinen tausta",
+    "subtitle": "Tarina yhdeksän oktaavin jaksollisen järjestelmän takana — monitaiteisesta maalarista väitettyihin transmutaatiokokeisiin.",
+    "expandAll": "Laajenna kaikki",
+    "collapseAll": "Supista kaikki",
+    "whoWasRussell": {
+      "title": "Kuka oli Walter Russell (1871–1963)?",
+      "p1": "Walter Russell oli muotokuvamaalari, kuvanveistäjä, arkkitehti, säveltäjä, taitoluistelija ja hevoskasvattaja, joka saavutti tunnustusta useilla näistä aloista. Hänen elämäkertojensa kirjoittajat lukevat hänen ansiokseen Mark Twain -hotellin suunnittelun, Edisonin, Rooseveltin, Mark Twainin ja Gershwinin rintakuvat, Society of Arts and Sciences -järjestön puheenjohtajuuden sekä IBM:llä pidetyt luennot liike-elämän etiikasta.",
+      "p2": "Lähes ilman muodollista tieteellistä koulutusta Russell julkaisi vuonna 1926 oman alkuaineiden jaksollisen järjestelmänsä, joka oli jäsennetty yhdeksään oktaaviin kuin musiikillinen asteikko. Näihin taulukoihin hän sijoitti neljä alkuainetta, joita hänen oman kertomuksensa mukaan ei ollut vielä löydetty yhdessäkään laboratoriossa.",
+      "p3": "Russellin ihailijat lainaavat usein Sir Oliver Lodgea: ”Yksikään tiedemies ei voisi tehdä korkeinta löytöä. Sen täytyisi olla jonkun runoilijan, maalarin, filosofin tai pyhimyksen korkein inspiraatio.” He näkivät Russellin — maalarin ja filosofin — juuri tällaisena hahmona.",
+      "highlight": "Elämäkerturiensa mukaan Russell sai American Academy of Sciencesilta kunniatohtorin arvon alkuaineita koskevista ennustuksistaan."
+    },
+    "nineOctaveStructure": {
+      "title": "Yhdeksän oktaavin rakenne",
+      "p1": "Russell järjesti kaikki alkuaineet yhdeksään oktaaviin kuin sävelet musiikillisella asteikolla. Hänen järjestelmässään jokaisella oktaavilla on generoiva (latautuva/tiivistyvä) puoli ja säteilevä (purkautuva/laajeneva) puoli, ja tukipisteessä — kunkin oktaavin tasapainopisteessä — on jalokaasu.",
+      "p2": "Russell sijoitti hiilen neljännen oktaavin amplitudiin, jota hän kuvasi suurimman tiivistymisen ja täydellisen vakauden pisteeksi. Vedyn jyrkästä pyörrekartiosta hiilen litteään spiraaliin hän kuvasi alkuaineiden sijainnit jatkuvalle, tiheydeltään kasvavalle aallolle, jonka kuvio kääntyy säteilevän puolen kautta.",
+      "p3": "Tavallinen jaksollinen järjestelmä kuvaa, MITÄ alkuaineet ovat (järjestysluku, elektronikonfiguraatio). Russell väitti, että hänen yhdeksän oktaavin taulukkonsa selittää, MIKSI ne ovat olemassa — tiivistymisen tiloina jatkuvalla spektrillä eikä erillisinä, toisistaan irrallisina asioina. Tämä ei kuulu vakiintuneeseen fysiikkaan."
+    },
+    "westinghouse": {
+      "title": "Westinghousen transmutaatiokoe (1927)",
+      "p1": "Vuonna 1927 Russellin kerrotaan demonstroineen transmutaatiota Westinghouse Lampblack Laboratoryssa Bloomfieldissä, New Jerseyssä. Laitteistossa oli kaksi epäsymmetristä solenoidikelaa, jotka oli asennettu säädettäviin kulmiin typellä täytetyn, tyhjiöidyn kvartsiputken sisään.",
+      "p2": "Kokeesta kertovien selostusten mukaan kelojen kulmapoikkeaman säätäminen (jolla ohjattiin sitä, mitä Russell kutsui kolmeksi rikkoutuneeksi symmetriaksi: kulma, polariteetti ja aika) muutti vesihöyryn typeksi ja vedyksi sekä siirsi typpeä kohti muita alkuaineita. Russellin kannattajat ilmoittavat, että Westinghousen kemian laboratorio vahvisti tulokset.",
+      "p3": "Russellin keskeinen ajatus oli, että geometria valitsee alkuaineen: muuttamalla magneettikentän kulman vastaamaan alkuaineen oktaavitaulukon sijaintia vastaavaa pyörrekartion kulmaa hän uskoi voivansa valita, mikä alkuaineen tila ilmenisi. Hän kutsui tätä kaksoispolariteetin hallinnaksi — samaksi periaatteeksi, jolle hänen yhdeksän oktaavin taulukkonsa rakentuu.",
+      "highlight": "Russellin kannattajien mukaan Westinghousen kemisti M. Hoyt mittasi alkuperäisestä typestä 69,1 %:n muuntumisen useiden Westinghousen työntekijöiden todistamana. Kokeesta ei tunneta riippumatonta, vertaisarvioitua dokumentaatiota."
+    },
+    "modernReplication": {
+      "title": "Nykyaikaiset toistoyritykset ja yhteys LENR:ään (1992–1994)",
+      "p1": "Vuonna 1992 Toby Grotz (Tesla Engineering Laboratories) ja Tim Binder University of Science and Philosophysta yrittivät toistaa Russellin transmutaation nykyaikaisella laitteistolla. He raportoivat havainneensa fluoria (spektriviivat 7311/7398 ångströmin kohdalla) 44°:n solenoidikulmassa — juuri siinä, mihin Russellin taulukko sen sijoittaa.",
+      "p2": "Vuonna 1994 Ron Kovac raportoi dramaattisemman tuloksen: typestä lähtien hänen massaspektrometrialukemansa tulkittiin Helium-4:ksi (3,75 %) ja Litium-5:ksi (2,50 %). Kannattajat liittävät tämän LENR-tutkimukseen ja viittaavat Nobel-palkittuun Julian Schwingeriin, joka esitti omia teoreettisia mekanismejaan kylmäfuusiolle.",
+      "p3": "Grotzin vuoden 1992 tulokset esiteltiin SAE Internationalin konferenssissa (julkaisu 929470). Kannattajat pitävät näitä toistoraportteja tukena Russellin keskeiselle väitteelle, jonka mukaan alkuaineet ovat tiivistymisen tiloja, joita voidaan siirtää muuttamalla kentän geometriaa; riippumattomat valtavirran laboratoriot eivät ole vahvistaneet niitä.",
+      "highlight": "Litium-5 on erittäin lyhytikäinen, joten raportoitu Li-5-havainto on kiistanalainen. Kannattajat pitävät Kovacin raporttia silti siltana Russellin 1920-luvun kosmogonian ja nykyaikaisen LENR-tutkimuksen välillä."
+    },
+    "vortexCone": {
+      "title": "Pyörrekartiomalli",
+      "p1": "Russellin mallissa jokainen alkuaine vastaa tiettyä kulmaa spiraalimaisessa pyörrekartiossa. Vety sijaitsee kartion jyrkässä päässä (lähes pystysuorassa). Tiivistymisen kasvaessa spiraali litistyy. Russell kirjoitti: ”Lyhennä kartiota vähitellen, kunnes nämä viivat ovat yhtä litteitä kuin kellon jousi, ja silloin sinulla on hiiliatomi.”",
+      "p2": "Tästä syystä solenoidikulmalla on Russellin kertomuksen mukaan merkitystä transmutaatiolaitteistossa: kelojen asettamisen tiettyyn kulmaan oli tarkoitus jäljitellä pyörrekartion geometriaa kyseisen alkuaineen sijainnille. Kannattajat huomauttavat, että 44°:n kulma, jossa Grotz raportoi fluoria vuonna 1992, vastaa fluorin sijaintia avatussa oktaavikartiossa.",
+      "p3": "Russell tarkoitti pyörrekartiomallin yhdistämään jaksollisen järjestelmän ja kenttägeometrian. Mallista seuraa, että mikä tahansa alkuaine voitaisiin tuottaa mistä tahansa toisesta muuttamalla tiivistymissuhdetta — minkä kannattajat katsovat transmutaatiokokeiden osoittaneen."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reaktioverkko",
     "reactionNetworkDesc": "Voimaohjattu graafi alkuaineiden välisistä suhteista",

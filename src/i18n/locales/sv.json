@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell förutsade grundämne 94 år 1926 — upptäckt som plutonium 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historisk bakgrund",
+    "subtitle": "Berättelsen bakom det periodiska systemet med nio oktaver – från en mångsidig målare till påstådda transmutationsexperiment.",
+    "expandAll": "Expandera alla",
+    "collapseAll": "Fäll ihop alla",
+    "whoWasRussell": {
+      "title": "Vem var Walter Russell (1871–1963)?",
+      "p1": "Walter Russell var porträttmålare, skulptör, arkitekt, kompositör, konståkare och hästuppfödare, och nådde erkännande inom flera av dessa områden. Hans biografer tillskriver honom att ha ritat Mark Twain Hotel, skulpterat byster av Edison, Roosevelt, Mark Twain och Gershwin, varit ordförande för Society of Arts and Sciences och föreläst om affärsetik hos IBM.",
+      "p2": "Nästan helt utan formell naturvetenskaplig utbildning publicerade Russell 1926 sitt eget periodiska system, ordnat i nio oktaver likt en musikalisk skala. På dessa tabeller placerade han fyra grundämnen som enligt hans egen utsago ännu inte hade upptäckts i något laboratorium.",
+      "p3": "Russells beundrare citerar ofta Sir Oliver Lodge: ”Ingen vetenskapsman skulle kunna göra den yttersta upptäckten. Den skulle behöva vara den yttersta inspirationen hos någon poet, målare, filosof eller helgon.” De såg Russell – målare och filosof – som en sådan gestalt.",
+      "highlight": "Enligt hans biografer fick Russell en hedersdoktorstitel av American Academy of Sciences för sina förutsägelser av grundämnen."
+    },
+    "nineOctaveStructure": {
+      "title": "Strukturen med nio oktaver",
+      "p1": "Russell ordnade alla grundämnen i nio oktaver, som tonerna i en musikalisk skala. I hans schema har varje oktav en genereringssida (laddning/komprimering) och en strålningssida (urladdning/expansion), med en ädelgas vid stödpunkten – varje oktavs jämviktspunkt.",
+      "p2": "Russell placerade kol vid amplituden i den fjärde oktaven, som han beskrev som punkten för maximal kompression och fullkomlig stabilitet. Från vätets branta virvelkon till kolets platta spiral kartlade han grundämnenas positioner på en sammanhängande våg av ökande densitet, där mönstret vänder genom strålningssidan.",
+      "p3": "Det vanliga periodiska systemet beskriver VAD grundämnena är (atomnummer, elektronkonfiguration). Russell hävdade att hans tabell med nio oktaver förklarar VARFÖR de finns – som kompressionstillstånd längs ett sammanhängande spektrum, inte som separata, frikopplade ting. Detta ingår inte i etablerad fysik."
+    },
+    "westinghouse": {
+      "title": "Transmutationsexperimentet hos Westinghouse (1927)",
+      "p1": "År 1927 ska Russell ha demonstrerat transmutation vid Westinghouse Lampblack Laboratory i Bloomfield, New Jersey. Apparaten bestod av två asymmetriska solenoidspolar monterade i justerbara vinklar inuti ett evakuerat kvartsrör fyllt med kväve.",
+      "p2": "Enligt redogörelser för experimentet omvandlades vattenånga till kväve och väte, och kväve försköts mot andra grundämnen, när spolarnas vinkelförskjutning justerades (vilket styrde det Russell kallade tre brutna symmetrier: vinkel, polaritet och tid). Russells anhängare uppger att Westinghouses kemiska laboratorium verifierade resultaten.",
+      "p3": "Russells centrala idé var att geometrin väljer grundämnet: genom att ändra magnetfältets vinkel så att den motsvarade virvelkonens vinkel för ett grundämnes position i oktavtabellen trodde han sig kunna välja vilket grundämnestillstånd som skulle uppträda. Han kallade detta dubbel polaritetsstyrning – samma princip som hans tabell med nio oktaver bygger på.",
+      "highlight": "Russells anhängare uppger att Westinghouse-kemisten M. Hoyt mätte en omvandling på 69,1 % av det ursprungliga kvävet, bevittnad av flera anställda vid Westinghouse. Ingen oberoende, referentgranskad dokumentation av experimentet är känd."
+    },
+    "modernReplication": {
+      "title": "Moderna replikeringsförsök och kopplingen till LENR (1992–1994)",
+      "p1": "År 1992 försökte Toby Grotz (Tesla Engineering Laboratories) och Tim Binder från University of Science and Philosophy att upprepa Russells transmutation med modern utrustning. De rapporterade att de detekterat fluor (spektrallinjer vid 7311/7398 ångström) vid en solenoidvinkel på 44° – där Russells tabell placerar det.",
+      "p2": "År 1994 rapporterade Ron Kovac ett mer uppseendeväckande resultat: med kväve som utgångspunkt tolkades hans masspektrometriavläsningar som helium-4 vid 3,75 % och litium-5 vid 2,50 %. Förespråkare kopplar detta till LENR-forskning och hänvisar till Julian Schwinger (nobelpristagare), som föreslog egna teoretiska mekanismer för kall fusion.",
+      "p3": "Grotz resultat från 1992 presenterades vid en konferens hos SAE International (artikel 929470). Förespråkare ser dessa replikeringsrapporter som stöd för Russells centrala påstående att grundämnen är kompressionstillstånd som kan förskjutas genom att fältgeometrin ändras; de har inte bekräftats av oberoende etablerade laboratorier.",
+      "highlight": "Litium-5 är extremt kortlivat, så den rapporterade detektionen av Li-5 är omstridd. Förespråkare ser ändå Kovacs rapport som en brygga mellan Russells kosmogoni från 1920-talet och modern LENR-forskning."
+    },
+    "vortexCone": {
+      "title": "Virvelkonmodellen",
+      "p1": "I Russells modell motsvarar varje grundämne en bestämd vinkel på en spiralformad virvelkon. Väte ligger vid konens branta ände (nästan lodrät). När kompressionen ökar plattas spiralen ut. Russell skrev: ”Förkorta konen gradvis tills dessa linjer är lika platta som en urfjäder, och då har du kolatomen.”",
+      "p2": "Därför spelar solenoidvinkeln enligt Russell roll i transmutationsapparaten: att ställa in spolarna i en bestämd vinkel var tänkt att återskapa virvelkonens geometri för det grundämnets position. Förespråkare påpekar att vinkeln 44°, vid vilken Grotz rapporterade fluor 1992, motsvarar fluors position på den utrullade oktavkonen.",
+      "p3": "Russell avsåg att virvelkonmodellen skulle förena det periodiska systemet med fältgeometri. Den innebär att vilket grundämne som helst skulle kunna framställas ur vilket annat som helst genom att kompressionsförhållandet ändras – något som förespråkare menar att transmutationsexperimenten visade."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reaktionsnätverk",
     "reactionNetworkDesc": "Kraftstyrd graf som visar samband mellan grundämnen",

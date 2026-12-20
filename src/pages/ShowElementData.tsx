@@ -41,6 +41,7 @@ import { traceDecayChain } from '../services/decayChainService'
 import RussellChartDiagram from '../components/RussellChartDiagram'
 import RussellWaveDiagram from '../components/RussellWaveDiagram'
 import RussellChart3D from '../components/RussellChart3D'
+import RussellHistoricalContext from '../components/RussellHistoricalContext'
 import { RUSSELL_COLORS, getPredictedElements } from '../constants/russellElements'
 import { expandHalfLifeUnit, normalizeElementSymbol, formatDensity, formatSpecificHeat, densityToGPerCm3 } from '../utils/formatUtils'
 import { filterDataBySearch, SearchMetadata } from '../utils/searchUtils'
@@ -2323,6 +2324,9 @@ export default function ShowElementData() {
               ))}
             </div>
           </div>
+
+          {/* Historical context - collapsible deep dive */}
+          <RussellHistoricalContext />
 
           {/* About card */}
           <div className="card p-6">

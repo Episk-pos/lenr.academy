@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell voorspelde element 94 in 1926 — ontdekt als plutonium in 1941"
     }
   },
+  "russellHistory": {
+    "title": "Historische achtergrond",
+    "subtitle": "Het verhaal achter het periodiek systeem met negen octaven: van een veelzijdige schilder tot vermeende transmutatie-experimenten.",
+    "expandAll": "Alles uitklappen",
+    "collapseAll": "Alles inklappen",
+    "whoWasRussell": {
+      "title": "Wie was Walter Russell (1871–1963)?",
+      "p1": "Walter Russell was portretschilder, beeldhouwer, architect, componist, kunstschaatser en paardenfokker, en verwierf op verschillende van deze gebieden erkenning. Zijn biografen schrijven hem toe dat hij het Mark Twain Hotel ontwierp, borstbeelden maakte van Edison, Roosevelt, Mark Twain en Gershwin, voorzitter was van de Society of Arts and Sciences en bij IBM lezingen gaf over bedrijfsethiek.",
+      "p2": "Vrijwel zonder formele wetenschappelijke opleiding publiceerde Russell in 1926 zijn eigen periodiek systeem der elementen, ingedeeld in negen octaven zoals een toonladder. Op die tabellen plaatste hij vier elementen die volgens hem zelf nog in geen enkel laboratorium waren ontdekt.",
+      "p3": "Bewonderaars van Russell citeren vaak Sir Oliver Lodge: ‘Geen wetenschapper zou de allerhoogste ontdekking kunnen doen. Die zou de allerhoogste inspiratie moeten zijn van een dichter, schilder, filosoof of heilige.’ Zij zagen Russell, schilder en filosoof, als zo’n figuur.",
+      "highlight": "Volgens zijn biografen ontving Russell een eredoctoraat van de American Academy of Sciences voor zijn voorspellingen van elementen."
+    },
+    "nineOctaveStructure": {
+      "title": "De structuur van negen octaven",
+      "p1": "Russell rangschikte alle elementen in negen octaven, zoals de noten van een toonladder. In zijn schema heeft elk octaaf een generatiezijde (laden/samendrukken) en een stralingszijde (ontladen/uitzetten), met een edelgas op het draaipunt: het evenwichtspunt van elk octaaf.",
+      "p2": "Russell plaatste koolstof op de amplitude van het vierde octaaf, dat hij beschreef als het punt van maximale compressie en volmaakte stabiliteit. Van de steile vortexkegel van waterstof tot de platte spiraal van koolstof bracht hij de posities van de elementen in kaart op een doorlopende golf van toenemende dichtheid, waarbij het patroon zich langs de stralingszijde omkeert.",
+      "p3": "Het standaard periodiek systeem beschrijft WAT elementen zijn (atoomnummer, elektronenconfiguratie). Russell beweerde dat zijn tabel met negen octaven verklaart WAAROM ze bestaan: als compressietoestanden langs een doorlopend spectrum, niet als afzonderlijke, losstaande dingen. Dit maakt geen deel uit van de gevestigde natuurkunde."
+    },
+    "westinghouse": {
+      "title": "Het transmutatie-experiment bij Westinghouse (1927)",
+      "p1": "In 1927 zou Russell transmutatie hebben gedemonstreerd in het Westinghouse Lampblack Laboratory in Bloomfield, New Jersey. De opstelling gebruikte twee asymmetrische solenoïdespoelen, onder verstelbare hoeken gemonteerd in een vacuüm gezogen kwartsbuis gevuld met stikstof.",
+      "p2": "Volgens verslagen van het experiment werd door het aanpassen van de hoekverschuiving van de spoelen (waarmee werd gestuurd wat Russell drie gebroken symmetrieën noemde: hoek, polariteit en tijd) waterdamp omgezet in stikstof en waterstof, en verschoof stikstof richting andere elementen. Aanhangers van Russell stellen dat het chemisch laboratorium van Westinghouse de resultaten heeft geverifieerd.",
+      "p3": "Russells centrale idee was dat de geometrie het element bepaalt: door de hoek van het magnetisch veld af te stemmen op de vortexkegelhoek van de positie van een element op de octaaftabel, meende hij te kunnen kiezen welke elementaire toestand zich zou manifesteren. Hij noemde dit dubbele polariteitsbesturing, hetzelfde principe waarop zijn tabel met negen octaven is gebouwd.",
+      "highlight": "Aanhangers van Russell melden dat Westinghouse-chemicus M. Hoyt een omzetting van 69,1% van de oorspronkelijke stikstof mat, in aanwezigheid van meerdere medewerkers van Westinghouse. Er is geen onafhankelijk, door vakgenoten beoordeeld verslag van het experiment bekend."
+    },
+    "modernReplication": {
+      "title": "Moderne replicatiepogingen en het verband met LENR (1992–1994)",
+      "p1": "In 1992 probeerden Toby Grotz (Tesla Engineering Laboratories) en Tim Binder van de University of Science and Philosophy de transmutatie van Russell met moderne apparatuur te herhalen. Zij meldden fluor te hebben gedetecteerd (spectraallijnen bij 7311/7398 ångström) bij een solenoïdehoek van 44°, waar Russells tabel het plaatst.",
+      "p2": "In 1994 meldde Ron Kovac een spectaculairder resultaat: uitgaande van stikstof werden zijn massaspectrometriemetingen geïnterpreteerd als helium-4 bij 3,75% en lithium-5 bij 2,50%. Voorstanders verbinden dit met LENR-onderzoek en verwijzen naar Julian Schwinger (Nobelprijswinnaar), die zijn eigen theoretische mechanismen voor koude kernfusie voorstelde.",
+      "p3": "De resultaten van Grotz uit 1992 werden gepresenteerd op een conferentie van SAE International (paper 929470). Voorstanders zien deze replicatieverslagen als steun voor Russells kernbewering dat elementen compressietoestanden zijn die kunnen worden verschoven door de veldgeometrie te veranderen; ze zijn niet bevestigd door onafhankelijke reguliere laboratoria.",
+      "highlight": "Lithium-5 is extreem kortlevend, waardoor de gemelde detectie van Li-5 omstreden is. Voorstanders zien het verslag van Kovac niettemin als een brug tussen Russells kosmogonie uit de jaren 1920 en modern LENR-onderzoek."
+    },
+    "vortexCone": {
+      "title": "Het vortexkegelmodel",
+      "p1": "In het model van Russell komt elk element overeen met een specifieke hoek op een spiraalvormige vortexkegel. Waterstof bevindt zich aan het steile uiteinde van de kegel (bijna verticaal). Naarmate de compressie toeneemt, wordt de spiraal platter. Russell schreef: ‘Maak de kegel geleidelijk korter totdat deze lijnen zo plat zijn als een horlogeveer, en dan heb je het koolstofatoom.’",
+      "p2": "Daarom doet volgens Russell de solenoïdehoek ertoe in de transmutatieopstelling: door de spoelen op een specifieke hoek in te stellen moest de vortexkegelgeometrie voor de positie van dat element worden nagebootst. Voorstanders merken op dat de hoek van 44° waarbij Grotz in 1992 fluor meldde, overeenkomt met de positie van fluor op de afgewikkelde octaafkegel.",
+      "p3": "Russell bedoelde het vortexkegelmodel om het periodiek systeem te verenigen met veldgeometrie. Het impliceert dat elk element uit elk ander element zou kunnen worden gemaakt door de compressieverhouding te veranderen, wat volgens voorstanders door de transmutatie-experimenten werd aangetoond."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Reactienetwerk",
     "reactionNetworkDesc": "Krachtgestuurde graaf met de relaties tussen elementen",

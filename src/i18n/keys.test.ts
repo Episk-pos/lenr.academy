@@ -23,11 +23,7 @@ const ROOT = resolve(__dirname, '../..');
 const SRC = resolve(ROOT, 'src');
 
 // Explicitly skipped files. Keep each entry commented with its follow-up.
-const SKIP_FILES = new Set([
-  // Unmounted component (only its own test imports it); its 27 russellHistory.* keys
-  // were never added to en.json. Follow-up bead beads-h7m: translate or delete it.
-  'src/components/RussellHistoricalContext.tsx',
-]);
+const SKIP_FILES = new Set<string>([]);
 
 const KEY_LIKE = /^[a-zA-Z][\w-]*(\.[\w-]+)+$/;
 

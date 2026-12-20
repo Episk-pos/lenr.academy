@@ -584,6 +584,45 @@
       "plutoniumPrediction": "Russell alitabiri kipengele 94 mwaka 1926 — kiligunduliwa kama Plutoniamu mwaka 1941"
     }
   },
+  "russellHistory": {
+    "title": "Usuli wa Kihistoria",
+    "subtitle": "Hadithi nyuma ya jedwali la vipindi la oktavu tisa — kutoka kwa mchoraji mwenye vipaji vingi hadi majaribio yanayodaiwa ya ubadilishaji wa elementi.",
+    "expandAll": "Panua zote",
+    "collapseAll": "Kunja zote",
+    "whoWasRussell": {
+      "title": "Walter Russell (1871–1963) Alikuwa Nani?",
+      "p1": "Walter Russell alikuwa mchoraji wa picha za watu, mchongaji, msanifu majengo, mtunzi wa muziki, mtelezaji wa barafu wa kisanii, na mfugaji wa farasi aliyepata kutambuliwa katika nyanja kadhaa kati ya hizi. Waandishi wa wasifu wake wanamhusisha na kusanifu Hoteli ya Mark Twain, kuchonga sanamu za vichwa vya Edison, Roosevelt, Mark Twain, na Gershwin, kuhudumu kama Rais wa Jumuiya ya Sanaa na Sayansi, na kutoa mihadhara kuhusu maadili ya biashara katika IBM.",
+      "p2": "Akiwa karibu hana elimu rasmi ya kisayansi, Russell alichapisha jedwali lake mwenyewe la vipindi vya elementi mwaka 1926, lililopangwa katika oktavu tisa kama mizani ya muziki. Katika chati hizo aliweka elementi nne ambazo, kwa maelezo yake mwenyewe, zilikuwa bado hazijagunduliwa katika maabara yoyote.",
+      "p3": "Wapenzi wa Russell mara nyingi humnukuu Sir Oliver Lodge: “Hakuna mwanasayansi anayeweza kufanya ugunduzi mkuu kabisa. Itabidi uwe msukumo mkuu wa mshairi, mchoraji, mwanafalsafa au mtakatifu fulani.” Walimwona Russell — mchoraji na mwanafalsafa — kuwa mtu wa aina hiyo.",
+      "highlight": "Kwa mujibu wa waandishi wa wasifu wake, Russell alipokea shahada ya heshima ya udaktari kutoka American Academy of Sciences kwa utabiri wake wa elementi."
+    },
+    "nineOctaveStructure": {
+      "title": "Muundo wa Oktavu Tisa",
+      "p1": "Russell alipanga elementi zote katika oktavu tisa, kama noti kwenye mizani ya muziki. Katika mpango wake, kila oktavu ina upande wa uzalishaji (kuchaji/kubana) na upande wa mnururisho (kutoa chaji/kupanuka), huku gesi ajizi ikiwa kwenye egemeo — sehemu ya mizani ya kila oktavu.",
+      "p2": "Russell aliweka kaboni kwenye kilele cha amplitudo ya oktavu ya nne, ambacho alikieleza kama sehemu ya mbano wa juu kabisa na uthabiti kamili. Kutoka koni kali ya kivorteksi ya hidrojeni hadi ond bapa ya kaboni, alipanga nafasi za elementi kwenye wimbi endelevu la msongamano unaoongezeka, huku mpangilio huo ukigeuka upande wa mnururisho.",
+      "p3": "Jedwali la kawaida la vipindi linaeleza elementi ni NINI (namba atomiki, mpangilio wa elektroni). Russell alidai kuwa jedwali lake la oktavu tisa linaeleza KWA NINI zipo — kama hali za mbano kando ya wigo endelevu, si kama vitu tofauti visivyohusiana. Hili si sehemu ya fizikia inayokubalika."
+    },
+    "westinghouse": {
+      "title": "Jaribio la Ubadilishaji la Westinghouse (1927)",
+      "p1": "Mwaka 1927, inaripotiwa kuwa Russell alionyesha ubadilishaji wa elementi katika Maabara ya Lampblack ya Westinghouse huko Bloomfield, New Jersey. Kifaa hicho kilitumia koili mbili za solenoidi zisizolingana zilizowekwa kwenye pembe zinazoweza kurekebishwa ndani ya mrija wa kwatzi uliotolewa hewa na kujazwa nitrojeni.",
+      "p2": "Kwa mujibu wa simulizi za jaribio hilo, kurekebisha mkengeuko wa kipembe wa koili (kudhibiti kile Russell alichokiita ulinganifu uliovunjika mara tatu: wa kipembe, wa ncha, na wa kiwakati) kulibadilisha mvuke wa maji kuwa nitrojeni na hidrojeni, na kuisogeza nitrojeni kuelekea elementi nyingine. Wafuasi wa Russell wanasema kuwa maabara ya kemia ya Westinghouse ilithibitisha matokeo hayo.",
+      "p3": "Wazo kuu la Russell lilikuwa kwamba jiometri ndiyo inayochagua elementi: kwa kubadilisha pembe ya uga wa sumaku ili ilingane na pembe ya koni ya kivorteksi ya nafasi ya elementi kwenye chati ya oktavu, aliamini angeweza kuchagua hali ipi ya kielementi ingejitokeza. Aliuita udhibiti wa ncha mbili — kanuni ileile ambayo chati yake ya oktavu tisa imejengwa juu yake.",
+      "highlight": "Wafuasi wa Russell wanaripoti kuwa mwanakemia wa Westinghouse M. Hoyt alipima ubadilishaji wa asilimia 69.1 ya nitrojeni ya awali, ukishuhudiwa na wafanyakazi kadhaa wa Westinghouse. Hakuna rekodi huru iliyopitiwa na wataalamu wenzao ya jaribio hilo inayojulikana."
+    },
+    "modernReplication": {
+      "title": "Majaribio ya Kisasa ya Kurudia na Uhusiano na LENR (1992–1994)",
+      "p1": "Mwaka 1992, Toby Grotz (Tesla Engineering Laboratories) na Tim Binder wa Chuo Kikuu cha Sayansi na Falsafa walijaribu kurudia ubadilishaji wa Russell kwa kutumia vifaa vya kisasa. Waliripoti kugundua florini (mistari ya spektra katika Angstromu 7311/7398) kwenye pembe ya solenoidi ya 44° — mahali ambapo chati ya Russell inaiweka.",
+      "p2": "Mwaka 1994, Ron Kovac aliripoti matokeo ya kushangaza zaidi: akianzia na nitrojeni, vipimo vyake vya spektrometria ya uzito vilitafsiriwa kuwa Heliamu-4 kwa asilimia 3.75 na Lithiamu-5 kwa asilimia 2.50. Watetezi wanahusisha hili na utafiti wa LENR, wakimtaja Julian Schwinger (mshindi wa Tuzo ya Nobel), aliyependekeza mifumo yake mwenyewe ya kinadharia ya muunganiko baridi.",
+      "p3": "Matokeo ya Grotz ya mwaka 1992 yaliwasilishwa kwenye mkutano wa SAE International (makala 929470). Watetezi wanaziona ripoti hizi za urudiaji kama uungaji mkono wa dai kuu la Russell kwamba elementi ni hali za mbano zinazoweza kusogezwa kwa kubadilisha jiometri ya uga; hazijathibitishwa na maabara huru za mkondo mkuu wa sayansi.",
+      "highlight": "Lithiamu-5 ina maisha mafupi mno, kwa hiyo ugunduzi ulioripotiwa wa Li-5 unabishaniwa. Hata hivyo, watetezi wanaiona ripoti ya Kovac kama daraja kati ya nadharia ya Russell ya asili ya ulimwengu ya miaka ya 1920 na utafiti wa kisasa wa LENR."
+    },
+    "vortexCone": {
+      "title": "Kielelezo cha Koni ya Kivorteksi",
+      "p1": "Katika kielelezo cha Russell, kila elementi inalingana na pembe mahususi kwenye koni ya kivorteksi yenye umbo la ond. Hidrojeni iko kwenye ncha kali ya koni (karibu wima). Kadiri mbano unavyoongezeka, ond inakuwa bapa. Russell aliandika: “Fupisha koni hatua kwa hatua hadi mistari hii iwe bapa kama springi ya saa, na hapo utakuwa na atomi ya kaboni.”",
+      "p2": "Hii ndiyo sababu, kwa maelezo ya Russell, pembe ya solenoidi ni muhimu katika kifaa cha ubadilishaji: kuweka koili kwenye pembe mahususi kulikusudiwa kuiga jiometri ya koni ya kivorteksi kwa nafasi ya elementi hiyo. Watetezi wanabainisha kuwa pembe ya 44° ambapo Grotz aliripoti florini mwaka 1992 inalingana na nafasi ya florini kwenye koni ya oktavu iliyofunguliwa.",
+      "p3": "Russell alikusudia kielelezo cha koni ya kivorteksi kiunganishe jedwali la vipindi na jiometri ya uga. Kinamaanisha kwamba elementi yoyote ingeweza kuzalishwa kutoka nyingine yoyote kwa kubadilisha uwiano wa mbano — jambo ambalo watetezi wanadai kuwa majaribio ya ubadilishaji yalionyesha."
+    }
+  },
   "networkGraph": {
     "reactionNetwork": "Mtandao wa Miitikio",
     "reactionNetworkDesc": "Grafu ya nguvu inayoonyesha uhusiano wa vipengele",
