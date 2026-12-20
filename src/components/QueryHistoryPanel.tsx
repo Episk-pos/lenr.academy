@@ -33,6 +33,9 @@ function formatFilter(filter: QueryFilter, t: TFunction): string {
   return parts.join(' · ') || t('queryHistory.summary.noFilters');
 }
 
+// Locale for relative timestamps when i18n is not initialised
+const FALLBACK_LOCALE = 'en';
+
 type FilterType = 'all' | 'fusion' | 'fission' | 'twotwo';
 
 const TYPE_BADGE_STYLES: Record<'fusion' | 'fission' | 'twotwo', string> = {
@@ -210,7 +213,7 @@ function QueryHistoryItem({
           </div>
           <div className="flex items-center gap-2 mt-0.5">
             <span className="text-xs text-gray-400 dark:text-gray-500">
-              {formatTimeAgo(query.timestamp, i18n?.language ?? 'en')}
+              {formatTimeAgo(query.timestamp, i18n?.language ?? FALLBACK_LOCALE)}
             </span>
             {query.resultCount !== undefined && (
               <span className="text-xs text-gray-400 dark:text-gray-500">

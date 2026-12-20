@@ -19,6 +19,7 @@ const FORMAT_KEYS: Record<ProportionFormat, string> = {
   'atomic-ratio': 'atomicRatio',
   'mass-ratio': 'massRatio',
 };
+const FORMAT_OPTIONS = Object.keys(FORMAT_KEYS) as ProportionFormat[];
 
 interface ProportionInputProps {
   /** Selected nuclide IDs (e.g., ["Li-7", "Ni-58"]) */
@@ -239,9 +240,9 @@ export default function ProportionInput({
             className="text-sm px-2 py-1 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300"
             data-testid={`${testId}-format-selector`}
           >
-            <option value="percentage">{getFormatLabel('percentage')}</option>
-            <option value="atomic-ratio">{getFormatLabel('atomic-ratio')}</option>
-            <option value="mass-ratio">{getFormatLabel('mass-ratio')}</option>
+            {FORMAT_OPTIONS.map((fmt) => (
+              <option key={fmt} value={fmt}>{getFormatLabel(fmt)}</option>
+            ))}
           </select>
         )}
       </div>

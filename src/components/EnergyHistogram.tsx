@@ -23,6 +23,16 @@ interface Stats {
   count: number
 }
 
+// Statistic tiles: [translation key, Stats field]
+const STAT_TILES = [
+  ['histogram.mean', 'mean'],
+  ['histogram.median', 'median'],
+  ['histogram.min', 'min'],
+  ['histogram.max', 'max'],
+  ['histogram.stddev', 'stddev'],
+  ['histogram.count', 'count'],
+] as const satisfies ReadonlyArray<readonly [string, keyof Stats]>
+
 function calculateBins(reactions: Array<{ MeV: number }>): Bin[] {
   if (reactions.length === 0) return []
 
@@ -166,13 +176,9 @@ export default function EnergyHistogram({ reactions }: EnergyHistogramProps) {
           {/* Statistics */}
           {stats && (
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mt-4">
-              {([
-                ['histogram.mean', stats.mean.toFixed(3)],
-                ['histogram.median', stats.median.toFixed(3)],
-                ['histogram.min', stats.min.toFixed(3)],
-                ['histogram.max', stats.max.toFixed(3)],
-                ['histogram.stddev', stats.stddev.toFixed(3)],
-                ['histogram.count', stats.count.toLocaleString()],
+              {STAT_TILES.map(([key, field]) => [
+                key,
+                field === 'count' ? stats.count.toLocaleString() : stats[field].toFixed(3),
               ] as const).map(([key, value]) => (
                 <div key={key} className="bg-gray-50 dark:bg-gray-800 rounded-lg p-3 text-center">
                   <div className="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-wider">
