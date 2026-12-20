@@ -411,7 +411,7 @@
     "showBFTypes": "B/F-Typen anzeigen",
     "exportCsv": "CSV exportieren",
     "copyShareLink": "Link kopieren",
-    "copyShareLinkTitle": "Eine teilbare URL fuer diese Abfrage in die Zwischenablage kopieren",
+    "copyShareLinkTitle": "Eine teilbare URL für diese Abfrage in die Zwischenablage kopieren",
     "linkCopied": "Link kopiert!",
     "exportJson": "JSON exportieren",
     "exportPdf": "PDF exportieren",
@@ -1595,61 +1595,61 @@
     "entries": {
       "iwamura-cs-pr": {
         "source": "Iwamura et al., Mitsubishi Heavy Industries (2002)",
-        "setup": "Pd/CaO multilayer thin film with deuterium gas permeation",
-        "hypothesizedMechanism": "Sequential alpha-capture: $133Cs + 2 × 4He → 141Pr$",
+        "setup": "Pd/CaO-Mehrschicht-Dünnfilm mit Permeation von gasförmigem Deuterium",
+        "hypothesizedMechanism": "Sequenzieller Alpha-Einfang: $133Cs + 2 × 4He → 141Pr$",
         "sourceTag": "JJAP 2002",
-        "replicatedBy": "Toyota Central R&D (2013), Osaka University (2003)"
+        "replicatedBy": "Toyota Central R&D (2013), Universität Osaka (2003)"
       },
       "iwamura-sr-mo": {
         "source": "Iwamura et al., Mitsubishi Heavy Industries (2002)",
-        "setup": "Pd/CaO multilayer thin film with deuterium permeation",
-        "hypothesizedMechanism": "Sequential alpha-capture: $88Sr + 2 × 4He → 96Mo$",
+        "setup": "Pd/CaO-Mehrschicht-Dünnfilm mit Deuterium-Permeation",
+        "hypothesizedMechanism": "Sequenzieller Alpha-Einfang: $88Sr + 2 × 4He → 96Mo$",
         "sourceTag": "JJAP 2002",
         "replicatedBy": "Toyota Central R&D (2013)"
       },
       "iwamura-ba-sm": {
         "source": "Iwamura et al., Mitsubishi Heavy Industries (2006)",
-        "setup": "Pd/CaO multilayer thin film with deuterium permeation",
-        "hypothesizedMechanism": "Multi-step alpha-capture: $138Ba + 3 × 4He → 150Sm$"
+        "setup": "Pd/CaO-Mehrschicht-Dünnfilm mit Deuterium-Permeation",
+        "hypothesizedMechanism": "Mehrstufiger Alpha-Einfang: $138Ba + 3 × 4He → 150Sm$"
       },
       "iwamura-w-pt": {
         "source": "Iwamura et al., Mitsubishi Heavy Industries (2007)",
-        "setup": "Pd/CaO multilayer thin film with deuterium permeation",
-        "hypothesizedMechanism": "Sequential alpha-capture: $184W + 2 × 4He → 192Pt$"
+        "setup": "Pd/CaO-Mehrschicht-Dünnfilm mit Deuterium-Permeation",
+        "hypothesizedMechanism": "Sequenzieller Alpha-Einfang: $184W + 2 × 4He → 192Pt$"
       },
       "vysotskii-cs-ba": {
-        "source": "Vysotskii & Kornilova (Kiev State University, 2003)",
-        "setup": "Bacterial cultures (Deinococcus radiodurans, microbial syntrophic associations) exposed to Cs-137 contaminated growth media",
-        "hypothesizedMechanism": "Microbial-catalyzed beta-decay-like transmutation; biological coherent correlated states proposed",
-        "notes": "Reported reduction of Cs-137 activity correlated with Ba-138 appearance in growth medium."
+        "source": "Vysotskii & Kornilova (Staatliche Universität Kiew, 2003)",
+        "setup": "Bakterienkulturen (Deinococcus radiodurans, mikrobielle syntrophe Assoziationen) in mit Cs-137 kontaminierten Nährmedien",
+        "hypothesizedMechanism": "Mikrobiell katalysierte, dem Betazerfall ähnliche Transmutation; biologische kohärente korrelierte Zustände vorgeschlagen",
+        "notes": "Berichtet wurde eine Abnahme der Cs-137-Aktivität, korreliert mit dem Auftreten von Ba-138 im Nährmedium."
       },
       "vysotskii-mn-fe": {
-        "source": "Vysotskii & Kornilova (Kiev State University, 1996-2008)",
-        "setup": "Iron-deficient microbial cultures supplemented with Mn-55 and D2O; Mössbauer spectroscopy of Fe-57 product",
-        "hypothesizedMechanism": "Net reaction proposed as $55Mn + d → 57Fe$ via biologically-mediated low-energy fusion"
+        "source": "Vysotskii & Kornilova (Staatliche Universität Kiew, 1996-2008)",
+        "setup": "Eisenarme mikrobielle Kulturen unter Zusatz von Mn-55 und D2O; Mößbauer-Spektroskopie des Produkts Fe-57",
+        "hypothesizedMechanism": "Als Nettoreaktion vorgeschlagen: $55Mn + d → 57Fe$ durch biologisch vermittelte niederenergetische Fusion"
       },
       "miley-multi-element": {
         "source": "Miley & Patterson (UIUC / CETI, 1996)",
-        "setup": "Thin-film Ni cathodes electrolyzed in light-water solutions; ~50 product elements detected by SIMS/NAA",
-        "hypothesizedMechanism": "Broad transmutation product spectrum; no single mechanism proposed (fission of compound nucleus suggested)",
-        "notes": "Catch-all entry: Miley reported a wide product distribution. Ni→Cu used here as the most-cited single pair; ~50 elements were observed."
+        "setup": "Dünnschicht-Ni-Kathoden, elektrolysiert in Leichtwasserlösungen; ~50 Produktelemente mittels SIMS/NAA nachgewiesen",
+        "hypothesizedMechanism": "Breites Spektrum an Transmutationsprodukten; kein einzelner Mechanismus vorgeschlagen (Spaltung eines Compoundkerns vermutet)",
+        "notes": "Sammeleintrag: Miley berichtete eine breite Produktverteilung. Ni→Cu wird hier als das meistzitierte Einzelpaar verwendet; beobachtet wurden ~50 Elemente."
       },
       "savvatimova-pd-ag": {
-        "source": "Savvatimova et al. (Luch, Russia, 1990s-2000s)",
-        "setup": "Glow-discharge bombardment of Pd cathodes in deuterium plasma",
-        "hypothesizedMechanism": "Multiple pathways proposed including neutron-like processes and electron-screened weak interaction",
-        "notes": "Savvatimova reported Pd → Rh, Ru, Ag, Cd; Pd→Ag captured here."
+        "source": "Savvatimova et al. (Luch, Russland, 1990er–2000er Jahre)",
+        "setup": "Beschuss von Pd-Kathoden in einer Glimmentladung im Deuteriumplasma",
+        "hypothesizedMechanism": "Mehrere Pfade vorgeschlagen, darunter neutronenartige Prozesse und elektronenabgeschirmte schwache Wechselwirkung",
+        "notes": "Savvatimova berichtete Pd → Rh, Ru, Ag, Cd; hier ist Pd→Ag erfasst."
       },
       "savvatimova-pd-rh": {
-        "source": "Savvatimova et al. (Luch, Russia, 1990s-2000s)",
-        "setup": "Glow-discharge bombardment of Pd cathodes in deuterium plasma",
-        "hypothesizedMechanism": "Net loss of ($p + 2n$) reported; mechanism unresolved"
+        "source": "Savvatimova et al. (Luch, Russland, 1990er–2000er Jahre)",
+        "setup": "Beschuss von Pd-Kathoden in einer Glimmentladung im Deuteriumplasma",
+        "hypothesizedMechanism": "Nettoverlust von ($p + 2n$) berichtet; Mechanismus ungeklärt"
       },
       "spawar-tritium": {
         "source": "Mosier-Boss et al., SPAWAR Systems Center (2007-2009)",
-        "setup": "Pd/D co-deposition on Au or Ag substrate; CR-39 detectors record charged-particle tracks; tritium accumulation measured",
-        "hypothesizedMechanism": "$D + D → T + p$ reported; not strictly elemental transmutation but an anomalous nuclear process",
-        "notes": "Included as a reference anomalous-nuclear-process claim. Net transmutation is D → T (neutron capture-like)."
+        "setup": "Pd/D-Co-Abscheidung auf Au- oder Ag-Substrat; CR-39-Detektoren registrieren Spuren geladener Teilchen; Tritiumanreicherung gemessen",
+        "hypothesizedMechanism": "$D + D → T + p$ berichtet; streng genommen keine Elementumwandlung, sondern ein anomaler Kernprozess",
+        "notes": "Aufgenommen als Referenzbehauptung für einen anomalen Kernprozess. Die Nettotransmutation ist D → T (ähnlich einem Neutroneneinfang)."
       }
     }
   },
@@ -1663,105 +1663,105 @@
         "authors": "Fleischmann, M. & Pons, S.",
         "title": "Electrochemically induced nuclear fusion of deuterium",
         "journal": "J. Electroanal. Chem. 261, 301",
-        "excerpt": "Reported anomalous excess heat (up to ~26 MJ per mole Pd) in heavy-water electrolysis at Pd cathodes, kicking off the field."
+        "excerpt": "Berichteten anomale Überschusswärme (bis zu ~26 MJ pro Mol Pd) bei der Schwerwasser-Elektrolyse an Pd-Kathoden und lösten damit das Forschungsgebiet aus."
       },
       "fleischmann-1992-heat-after-death": {
         "authors": "Fleischmann, M.",
         "institution": "IMRA Europe",
-        "excerpt": "\"Heat-after-death\" — anomalous heat persists after electrolysis current is cut off, observed in Pd/D₂O cells (1992–1994)."
+        "excerpt": "„Heat-after-death“ – anomale Wärmeentwicklung hält nach Abschalten des Elektrolysestroms an, beobachtet in Pd/D₂O-Zellen (1992–1994)."
       },
       "mckubre-1990-loading-ratio": {
         "authors": "McKubre, M. C. H. et al.",
         "institution": "SRI International",
-        "excerpt": "Established that a deuterium loading ratio x = D/Pd > ~0.9 is a prerequisite for reproducible excess heat in Pd cathodes (1990–2002)."
+        "excerpt": "Zeigte, dass ein Deuterium-Beladungsgrad x = D/Pd > ~0,9 Voraussetzung für reproduzierbare Überschusswärme in Pd-Kathoden ist (1990–2002)."
       },
       "miles-1990-he4": {
         "authors": "Miles, M. et al.",
         "institution": "Naval Air Warfare Center, China Lake",
-        "excerpt": "Detected ⁴He in Pd/D₂O cell effluent gas correlated with excess heat at Q/N(⁴He) ≈ 23.8 MeV — the d+d → ⁴He fusion Q-value."
+        "excerpt": "Nachweis von ⁴He im Abgas von Pd/D₂O-Zellen, korreliert mit Überschusswärme bei Q/N(⁴He) ≈ 23,8 MeV – dem Q-Wert der Fusion d+d → ⁴He."
       },
       "hubler-violante-2014": {
         "authors": "Hubler, G. K. & Violante, V.",
         "title": "Anomalous effects in deuterium/metal systems",
         "journal": "Current Science 108, 494",
-        "excerpt": "Meta-analysis of ~20 independent groups reporting heat-correlated ⁴He production with consistent Q/N(⁴He) ≈ 24 MeV."
+        "excerpt": "Metaanalyse von ~20 unabhängigen Gruppen, die eine mit der Wärme korrelierte ⁴He-Produktion mit konsistentem Q/N(⁴He) ≈ 24 MeV berichten."
       },
       "mizuno-2000-plasma": {
         "authors": "Mizuno, T.",
-        "institution": "Hokkaido University, Japan",
-        "excerpt": "Reported COP ~5–10 in Ni-mesh hydrogen-gas-discharge variants of plasma electrolysis cells."
+        "institution": "Universität Hokkaido, Japan",
+        "excerpt": "Berichtete einen COP von ~5–10 in Varianten von Plasmaelektrolysezellen mit Ni-Netz und Wasserstoffgasentladung."
       },
       "cleanplanet-tohoku-2024": {
         "authors": "Iwamura, Y. et al. (Tohoku U. / Clean Planet)",
-        "institution": "Tohoku University & Clean Planet Inc.",
-        "excerpt": "Reproducible net-positive-energy runs in H₂-fueled nano-Pd multilayer thin films (2024 demonstration runs)."
+        "institution": "Universität Tohoku & Clean Planet Inc.",
+        "excerpt": "Reproduzierbare Versuchsläufe mit positiver Nettoenergiebilanz in mit H₂ betriebenen Nano-Pd-Mehrschicht-Dünnfilmen (Demonstrationsläufe 2024)."
       },
       "barc-1989-tritium": {
-        "authors": "Bhabha Atomic Research Centre teams",
-        "institution": "BARC, India",
-        "excerpt": "12 BARC research teams independently detected tritium production in deuterated cells between 1989 and 1994."
+        "authors": "Forschungsgruppen des Bhabha Atomic Research Centre",
+        "institution": "BARC, Indien",
+        "excerpt": "12 Forschungsgruppen des BARC wiesen zwischen 1989 und 1994 unabhängig voneinander Tritiumproduktion in deuterierten Zellen nach."
       },
       "spawar-2002-triple-tracks": {
         "authors": "Mosier-Boss, P. A. et al. (SPAWAR)",
         "institution": "SPAWAR Systems Center, San Diego",
-        "excerpt": "CR-39 plastic detector evidence of triton-recoil \"triple-tracks\" in Pd/D co-deposition experiments (2002–2011)."
+        "excerpt": "Nachweis von „Dreifachspuren“ durch Triton-Rückstoß in CR-39-Kunststoffdetektoren bei Pd/D-Co-Abscheidungsexperimenten (2002–2011)."
       },
       "iwamura-2002-cs-pr": {
         "authors": "Iwamura, Y. et al.",
         "title": "Elemental analysis of Pd complexes: effects of D₂ gas permeation",
         "journal": "Jpn. J. Appl. Phys. 41, 4642",
         "institution": "Mitsubishi Heavy Industries",
-        "excerpt": "Cs-133 → Pr-141 transmutation (ΔZ = +4, ΔA = +8) observed during D₂ permeation through Pd/CaO multilayer thin films."
+        "excerpt": "Transmutation Cs-133 → Pr-141 (ΔZ = +4, ΔA = +8), beobachtet bei der D₂-Permeation durch Pd/CaO-Mehrschicht-Dünnfilme."
       },
       "iwamura-2002-sr-mo": {
         "authors": "Iwamura, Y. et al.",
         "journal": "Jpn. J. Appl. Phys. 41, 4642",
         "institution": "Mitsubishi Heavy Industries",
-        "excerpt": "Sr → Mo transmutation (ΔZ = +4) reported in the same Pd/CaO multilayer system as the Cs→Pr result."
+        "excerpt": "Transmutation Sr → Mo (ΔZ = +4), berichtet im selben Pd/CaO-Mehrschichtsystem wie das Cs→Pr-Ergebnis."
       },
       "iwamura-2002-w-pt": {
         "authors": "Iwamura, Y. et al.",
         "institution": "Mitsubishi Heavy Industries",
-        "excerpt": "W → Pt transmutation reported in Mitsubishi Pd-multilayer experiments."
+        "excerpt": "Transmutation W → Pt, berichtet in Mitsubishi-Experimenten mit Pd-Mehrschichtsystemen."
       },
       "toyota-2013-replication": {
         "authors": "Hioki, T. et al. (Toyota Central R&D)",
         "institution": "Toyota Central R&D Labs",
-        "excerpt": "Independent replication of the Iwamura Cs → Pr transmutation result at Toyota Central R&D (also at Osaka U., 2003)."
+        "excerpt": "Unabhängige Replikation des Cs → Pr-Transmutationsergebnisses von Iwamura bei Toyota Central R&D (ebenso an der Universität Osaka, 2003)."
       },
       "vysotskii-1996-cs-ba": {
         "authors": "Vysotskii, V. I. & Kornilova, A. A.",
         "title": "Nuclear Transmutation of Stable and Radioactive Isotopes in Biological Systems",
-        "excerpt": "Cs-137 → Ba-138 conversion in microbial cultures, reducing radioactivity (1996 onwards)."
+        "excerpt": "Umwandlung Cs-137 → Ba-138 in mikrobiellen Kulturen unter Abnahme der Radioaktivität (ab 1996)."
       },
       "vysotskii-mn-fe": {
         "authors": "Vysotskii, V. I. & Kornilova, A. A.",
-        "excerpt": "Mn → Fe transmutation observed during microorganism metabolism in growth-medium experiments."
+        "excerpt": "Transmutation Mn → Fe, beobachtet während des Stoffwechsels von Mikroorganismen in Experimenten mit Nährmedien."
       },
       "miley-1996-multi-element": {
         "authors": "Miley, G. H. & Patterson, J. A.",
         "institution": "University of Illinois Urbana-Champaign",
-        "excerpt": "Approximately 50 elements detected on Ni cathodes after light-water electrolysis, including products absent from initial materials."
+        "excerpt": "Etwa 50 Elemente auf Ni-Kathoden nach Leichtwasser-Elektrolyse nachgewiesen, darunter Produkte, die in den Ausgangsmaterialien nicht vorhanden waren."
       },
       "savvatimova-pd-products": {
         "authors": "Savvatimova, I. B.",
-        "institution": "LUCH Scientific-Industrial Association",
-        "excerpt": "Pd → Rh, Ru, Ag, Cd transmutation products identified by SIMS in glow-discharge experiments (1994–2010)."
+        "institution": "Wissenschaftlich-industrielle Vereinigung LUCH",
+        "excerpt": "Transmutationsprodukte Pd → Rh, Ru, Ag, Cd, mittels SIMS in Glimmentladungsexperimenten identifiziert (1994–2010)."
       },
       "takahashi-tsc-theory": {
         "authors": "Takahashi, A.",
-        "institution": "Osaka University",
-        "excerpt": "Tetrahedral Symmetric Condensate (TSC) model predicts aneutronic 4D → ⁸Be* → 2 ⁴He + 47.6 MeV reaction pathway."
+        "institution": "Universität Osaka",
+        "excerpt": "Das Modell des tetraedrisch-symmetrischen Kondensats (TSC) sagt den aneutronischen Reaktionspfad 4D → ⁸Be* → 2 ⁴He + 47,6 MeV vorher."
       },
       "urutskoev-2002-strange-radiation": {
         "authors": "Urutskoev, L. I. et al.",
-        "institution": "RECOM (Russia)",
-        "excerpt": "Anomalous CR-39 track patterns observed after Ti-foil electrical-discharge experiments — interpreted as \"strange radiation\" (2000–2004)."
+        "institution": "RECOM (Russland)",
+        "excerpt": "Anomale Spurenmuster auf CR-39, beobachtet nach Experimenten mit elektrischen Entladungen in Ti-Folien – gedeutet als „seltsame Strahlung“ (2000–2004)."
       },
       "arpa-e-2023-lenr": {
         "authors": "ARPA-E",
-        "institution": "U.S. Department of Energy ARPA-E",
-        "excerpt": "ARPA-E announced ~$10M in exploratory LENR research funding in 2023, signalling renewed institutional interest."
+        "institution": "ARPA-E des US-Energieministeriums",
+        "excerpt": "ARPA-E kündigte 2023 Fördermittel von rund 10 Mio. US-Dollar für explorative LENR-Forschung an – ein Zeichen für erneuertes institutionelles Interesse."
       }
     }
   },

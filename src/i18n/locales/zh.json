@@ -1594,62 +1594,62 @@
     },
     "entries": {
       "iwamura-cs-pr": {
-        "source": "Iwamura et al., Mitsubishi Heavy Industries (2002)",
-        "setup": "Pd/CaO multilayer thin film with deuterium gas permeation",
-        "hypothesizedMechanism": "Sequential alpha-capture: $133Cs + 2 × 4He → 141Pr$",
+        "source": "Iwamura 等，Mitsubishi Heavy Industries（2002）",
+        "setup": "Pd/CaO 多层薄膜，氘气渗透",
+        "hypothesizedMechanism": "逐级 α 俘获：$133Cs + 2 × 4He → 141Pr$",
         "sourceTag": "JJAP 2002",
-        "replicatedBy": "Toyota Central R&D (2013), Osaka University (2003)"
+        "replicatedBy": "Toyota Central R&D（2013），大阪大学（2003）"
       },
       "iwamura-sr-mo": {
-        "source": "Iwamura et al., Mitsubishi Heavy Industries (2002)",
-        "setup": "Pd/CaO multilayer thin film with deuterium permeation",
-        "hypothesizedMechanism": "Sequential alpha-capture: $88Sr + 2 × 4He → 96Mo$",
+        "source": "Iwamura 等，Mitsubishi Heavy Industries（2002）",
+        "setup": "Pd/CaO 多层薄膜，氘渗透",
+        "hypothesizedMechanism": "逐级 α 俘获：$88Sr + 2 × 4He → 96Mo$",
         "sourceTag": "JJAP 2002",
         "replicatedBy": "Toyota Central R&D (2013)"
       },
       "iwamura-ba-sm": {
-        "source": "Iwamura et al., Mitsubishi Heavy Industries (2006)",
-        "setup": "Pd/CaO multilayer thin film with deuterium permeation",
-        "hypothesizedMechanism": "Multi-step alpha-capture: $138Ba + 3 × 4He → 150Sm$"
+        "source": "Iwamura 等，Mitsubishi Heavy Industries（2006）",
+        "setup": "Pd/CaO 多层薄膜，氘渗透",
+        "hypothesizedMechanism": "多步 α 俘获：$138Ba + 3 × 4He → 150Sm$"
       },
       "iwamura-w-pt": {
-        "source": "Iwamura et al., Mitsubishi Heavy Industries (2007)",
-        "setup": "Pd/CaO multilayer thin film with deuterium permeation",
-        "hypothesizedMechanism": "Sequential alpha-capture: $184W + 2 × 4He → 192Pt$"
+        "source": "Iwamura 等，Mitsubishi Heavy Industries（2007）",
+        "setup": "Pd/CaO 多层薄膜，氘渗透",
+        "hypothesizedMechanism": "逐级 α 俘获：$184W + 2 × 4He → 192Pt$"
       },
       "vysotskii-cs-ba": {
-        "source": "Vysotskii & Kornilova (Kiev State University, 2003)",
-        "setup": "Bacterial cultures (Deinococcus radiodurans, microbial syntrophic associations) exposed to Cs-137 contaminated growth media",
-        "hypothesizedMechanism": "Microbial-catalyzed beta-decay-like transmutation; biological coherent correlated states proposed",
-        "notes": "Reported reduction of Cs-137 activity correlated with Ba-138 appearance in growth medium."
+        "source": "Vysotskii & Kornilova（基辅国立大学，2003）",
+        "setup": "将细菌培养物（耐辐射奇球菌 Deinococcus radiodurans、微生物互营共生体）置于受 Cs-137 污染的培养基中",
+        "hypothesizedMechanism": "微生物催化的类 β 衰变嬗变；有人提出生物相干关联态机制",
+        "notes": "据报告，Cs-137 活度的降低与培养基中 Ba-138 的出现相关。"
       },
       "vysotskii-mn-fe": {
-        "source": "Vysotskii & Kornilova (Kiev State University, 1996-2008)",
-        "setup": "Iron-deficient microbial cultures supplemented with Mn-55 and D2O; Mössbauer spectroscopy of Fe-57 product",
-        "hypothesizedMechanism": "Net reaction proposed as $55Mn + d → 57Fe$ via biologically-mediated low-energy fusion"
+        "source": "Vysotskii & Kornilova（基辅国立大学，1996-2008）",
+        "setup": "在缺铁微生物培养物中添加 Mn-55 和 D2O；用穆斯堡尔谱检测产物 Fe-57",
+        "hypothesizedMechanism": "提出的净反应为 $55Mn + d → 57Fe$，经由生物介导的低能聚变"
       },
       "miley-multi-element": {
-        "source": "Miley & Patterson (UIUC / CETI, 1996)",
-        "setup": "Thin-film Ni cathodes electrolyzed in light-water solutions; ~50 product elements detected by SIMS/NAA",
-        "hypothesizedMechanism": "Broad transmutation product spectrum; no single mechanism proposed (fission of compound nucleus suggested)",
+        "source": "Miley & Patterson（UIUC / CETI，1996）",
+        "setup": "薄膜 Ni 阴极在轻水溶液中电解；通过 SIMS/NAA 检测到 ~50 种产物元素",
+        "hypothesizedMechanism": "嬗变产物谱分布广泛；未提出单一机制（有人认为是复合核裂变）",
         "notes": "综合条目：迈利报告了广泛的产物分布。此处选用引用最多的单一配对 Ni→Cu；共观测到 ~50 种元素。"
       },
       "savvatimova-pd-ag": {
-        "source": "Savvatimova et al. (Luch, Russia, 1990s-2000s)",
-        "setup": "Glow-discharge bombardment of Pd cathodes in deuterium plasma",
-        "hypothesizedMechanism": "Multiple pathways proposed including neutron-like processes and electron-screened weak interaction",
+        "source": "Savvatimova 等（Luch 科研生产联合体，俄罗斯，1990 年代—2000 年代）",
+        "setup": "在氘等离子体中以辉光放电轰击 Pd 阴极",
+        "hypothesizedMechanism": "提出了多种途径，包括类中子过程和电子屏蔽弱相互作用",
         "notes": "萨瓦季莫娃报告了 Pd → Rh、Ru、Ag、Cd；此处收录 Pd→Ag。"
       },
       "savvatimova-pd-rh": {
-        "source": "Savvatimova et al. (Luch, Russia, 1990s-2000s)",
-        "setup": "Glow-discharge bombardment of Pd cathodes in deuterium plasma",
-        "hypothesizedMechanism": "Net loss of ($p + 2n$) reported; mechanism unresolved"
+        "source": "Savvatimova 等（Luch 科研生产联合体，俄罗斯，1990 年代—2000 年代）",
+        "setup": "在氘等离子体中以辉光放电轰击 Pd 阴极",
+        "hypothesizedMechanism": "据报告净损失 ($p + 2n$)；机制尚未明确"
       },
       "spawar-tritium": {
-        "source": "Mosier-Boss et al., SPAWAR Systems Center (2007-2009)",
-        "setup": "Pd/D co-deposition on Au or Ag substrate; CR-39 detectors record charged-particle tracks; tritium accumulation measured",
-        "hypothesizedMechanism": "$D + D → T + p$ reported; not strictly elemental transmutation but an anomalous nuclear process",
-        "notes": "Included as a reference anomalous-nuclear-process claim. Net transmutation is D → T (neutron capture-like)."
+        "source": "Mosier-Boss 等，SPAWAR Systems Center（2007-2009）",
+        "setup": "在 Au 或 Ag 基底上进行 Pd/D 共沉积；CR-39 探测器记录带电粒子径迹；测量氚的积累",
+        "hypothesizedMechanism": "据报告发生 $D + D → T + p$；严格来说不属于元素嬗变，而是一种反常核过程",
+        "notes": "作为反常核过程主张的参考条目收录。净嬗变为 D → T（类似中子俘获）。"
       }
     }
   },
@@ -1663,105 +1663,105 @@
         "authors": "Fleischmann, M. & Pons, S.",
         "title": "Electrochemically induced nuclear fusion of deuterium",
         "journal": "J. Electroanal. Chem. 261, 301",
-        "excerpt": "Reported anomalous excess heat (up to ~26 MJ per mole Pd) in heavy-water electrolysis at Pd cathodes, kicking off the field."
+        "excerpt": "报告了在 Pd 阴极上进行重水电解时出现反常超热（最高达每摩尔 Pd ~26 MJ），由此开创了这一领域。"
       },
       "fleischmann-1992-heat-after-death": {
         "authors": "Fleischmann, M.",
         "institution": "IMRA Europe",
-        "excerpt": "\"Heat-after-death\" — anomalous heat persists after electrolysis current is cut off, observed in Pd/D₂O cells (1992–1994)."
+        "excerpt": "“死后热”（heat-after-death）— 切断电解电流后反常放热仍持续，见于 Pd/D₂O 电解池（1992–1994）。"
       },
       "mckubre-1990-loading-ratio": {
         "authors": "McKubre, M. C. H. et al.",
         "institution": "SRI International",
-        "excerpt": "Established that a deuterium loading ratio x = D/Pd > ~0.9 is a prerequisite for reproducible excess heat in Pd cathodes (1990–2002)."
+        "excerpt": "确立了氘加载比 x = D/Pd > ~0.9 是 Pd 阴极中可重复产生超热的先决条件（1990–2002）。"
       },
       "miles-1990-he4": {
         "authors": "Miles, M. et al.",
-        "institution": "Naval Air Warfare Center, China Lake",
-        "excerpt": "Detected ⁴He in Pd/D₂O cell effluent gas correlated with excess heat at Q/N(⁴He) ≈ 23.8 MeV — the d+d → ⁴He fusion Q-value."
+        "institution": "美国海军空战中心，中国湖（China Lake）",
+        "excerpt": "在 Pd/D₂O 电解池排出气体中检测到 ⁴He，其与超热相关，Q/N(⁴He) ≈ 23.8 MeV — 即 d+d → ⁴He 聚变的 Q 值。"
       },
       "hubler-violante-2014": {
         "authors": "Hubler, G. K. & Violante, V.",
         "title": "Anomalous effects in deuterium/metal systems",
         "journal": "Current Science 108, 494",
-        "excerpt": "Meta-analysis of ~20 independent groups reporting heat-correlated ⁴He production with consistent Q/N(⁴He) ≈ 24 MeV."
+        "excerpt": "对 ~20 个独立研究组的荟萃分析，这些研究组均报告了与热相关的 ⁴He 产生，且 Q/N(⁴He) ≈ 24 MeV 一致。"
       },
       "mizuno-2000-plasma": {
         "authors": "Mizuno, T.",
-        "institution": "Hokkaido University, Japan",
-        "excerpt": "Reported COP ~5–10 in Ni-mesh hydrogen-gas-discharge variants of plasma electrolysis cells."
+        "institution": "北海道大学，日本",
+        "excerpt": "报告了在等离子体电解池的 Ni 网氢气放电变体中 COP 达 ~5–10。"
       },
       "cleanplanet-tohoku-2024": {
         "authors": "Iwamura, Y. et al. (Tohoku U. / Clean Planet)",
-        "institution": "Tohoku University & Clean Planet Inc.",
-        "excerpt": "Reproducible net-positive-energy runs in H₂-fueled nano-Pd multilayer thin films (2024 demonstration runs)."
+        "institution": "东北大学与 Clean Planet Inc.",
+        "excerpt": "在以 H₂ 为燃料的纳米 Pd 多层薄膜中实现了可重复的净正能量运行（2024 年演示运行）。"
       },
       "barc-1989-tritium": {
-        "authors": "Bhabha Atomic Research Centre teams",
-        "institution": "BARC, India",
-        "excerpt": "12 BARC research teams independently detected tritium production in deuterated cells between 1989 and 1994."
+        "authors": "Bhabha Atomic Research Centre 各研究组",
+        "institution": "BARC，印度",
+        "excerpt": "1989 至 1994 年间，12 个 BARC 研究组在氘化电解池中独立检测到氚的产生。"
       },
       "spawar-2002-triple-tracks": {
         "authors": "Mosier-Boss, P. A. et al. (SPAWAR)",
-        "institution": "SPAWAR Systems Center, San Diego",
-        "excerpt": "CR-39 plastic detector evidence of triton-recoil \"triple-tracks\" in Pd/D co-deposition experiments (2002–2011)."
+        "institution": "SPAWAR Systems Center，圣迭戈",
+        "excerpt": "在 Pd/D 共沉积实验中，CR-39 塑料探测器记录到氚核反冲“三叉径迹”的证据（2002–2011）。"
       },
       "iwamura-2002-cs-pr": {
         "authors": "Iwamura, Y. et al.",
         "title": "Elemental analysis of Pd complexes: effects of D₂ gas permeation",
         "journal": "Jpn. J. Appl. Phys. 41, 4642",
         "institution": "Mitsubishi Heavy Industries",
-        "excerpt": "Cs-133 → Pr-141 transmutation (ΔZ = +4, ΔA = +8) observed during D₂ permeation through Pd/CaO multilayer thin films."
+        "excerpt": "在 D₂ 渗透通过 Pd/CaO 多层薄膜的过程中观测到 Cs-133 → Pr-141 嬗变（ΔZ = +4，ΔA = +8）。"
       },
       "iwamura-2002-sr-mo": {
         "authors": "Iwamura, Y. et al.",
         "journal": "Jpn. J. Appl. Phys. 41, 4642",
         "institution": "Mitsubishi Heavy Industries",
-        "excerpt": "Sr → Mo transmutation (ΔZ = +4) reported in the same Pd/CaO multilayer system as the Cs→Pr result."
+        "excerpt": "在与 Cs→Pr 结果相同的 Pd/CaO 多层体系中报告了 Sr → Mo 嬗变（ΔZ = +4）。"
       },
       "iwamura-2002-w-pt": {
         "authors": "Iwamura, Y. et al.",
         "institution": "Mitsubishi Heavy Industries",
-        "excerpt": "W → Pt transmutation reported in Mitsubishi Pd-multilayer experiments."
+        "excerpt": "在 Mitsubishi 的 Pd 多层膜实验中报告了 W → Pt 嬗变。"
       },
       "toyota-2013-replication": {
         "authors": "Hioki, T. et al. (Toyota Central R&D)",
         "institution": "Toyota Central R&D Labs",
-        "excerpt": "Independent replication of the Iwamura Cs → Pr transmutation result at Toyota Central R&D (also at Osaka U., 2003)."
+        "excerpt": "Toyota Central R&D 独立复现了 Iwamura 的 Cs → Pr 嬗变结果（大阪大学亦于 2003 年复现）。"
       },
       "vysotskii-1996-cs-ba": {
         "authors": "Vysotskii, V. I. & Kornilova, A. A.",
         "title": "Nuclear Transmutation of Stable and Radioactive Isotopes in Biological Systems",
-        "excerpt": "Cs-137 → Ba-138 conversion in microbial cultures, reducing radioactivity (1996 onwards)."
+        "excerpt": "微生物培养物中的 Cs-137 → Ba-138 转化，使放射性降低（1996 年起）。"
       },
       "vysotskii-mn-fe": {
         "authors": "Vysotskii, V. I. & Kornilova, A. A.",
-        "excerpt": "Mn → Fe transmutation observed during microorganism metabolism in growth-medium experiments."
+        "excerpt": "在培养基实验中，于微生物代谢过程中观测到 Mn → Fe 嬗变。"
       },
       "miley-1996-multi-element": {
         "authors": "Miley, G. H. & Patterson, J. A.",
-        "institution": "University of Illinois Urbana-Champaign",
-        "excerpt": "Approximately 50 elements detected on Ni cathodes after light-water electrolysis, including products absent from initial materials."
+        "institution": "伊利诺伊大学厄巴纳-香槟分校",
+        "excerpt": "轻水电解后在 Ni 阴极上检测到约 50 种元素，其中包括初始材料中不存在的产物。"
       },
       "savvatimova-pd-products": {
         "authors": "Savvatimova, I. B.",
-        "institution": "LUCH Scientific-Industrial Association",
-        "excerpt": "Pd → Rh, Ru, Ag, Cd transmutation products identified by SIMS in glow-discharge experiments (1994–2010)."
+        "institution": "LUCH 科研生产联合体",
+        "excerpt": "在辉光放电实验中通过 SIMS 鉴定出 Pd → Rh、Ru、Ag、Cd 嬗变产物（1994–2010）。"
       },
       "takahashi-tsc-theory": {
         "authors": "Takahashi, A.",
-        "institution": "Osaka University",
-        "excerpt": "Tetrahedral Symmetric Condensate (TSC) model predicts aneutronic 4D → ⁸Be* → 2 ⁴He + 47.6 MeV reaction pathway."
+        "institution": "大阪大学",
+        "excerpt": "四面体对称凝聚体（TSC）模型预言了无中子的 4D → ⁸Be* → 2 ⁴He + 47.6 MeV 反应路径。"
       },
       "urutskoev-2002-strange-radiation": {
         "authors": "Urutskoev, L. I. et al.",
-        "institution": "RECOM (Russia)",
-        "excerpt": "Anomalous CR-39 track patterns observed after Ti-foil electrical-discharge experiments — interpreted as \"strange radiation\" (2000–2004)."
+        "institution": "RECOM（俄罗斯）",
+        "excerpt": "Ti 箔电放电实验后观测到反常的 CR-39 径迹图样 — 被解释为“奇异辐射”（2000–2004）。"
       },
       "arpa-e-2023-lenr": {
         "authors": "ARPA-E",
-        "institution": "U.S. Department of Energy ARPA-E",
-        "excerpt": "ARPA-E announced ~$10M in exploratory LENR research funding in 2023, signalling renewed institutional interest."
+        "institution": "美国能源部 ARPA-E",
+        "excerpt": "ARPA-E 于 2023 年宣布提供约 1000 万美元的 LENR 探索性研究资助，标志着机构层面的兴趣重新升温。"
       }
     }
   },
