@@ -31,6 +31,9 @@ import { NAE_GAP_MIN, NAE_GAP_MAX } from '../constants/naeConstants'
 import PageHeader from '../components/PageHeader'
 import { PAGE_ICONS } from '../constants/pageIcons'
 
+// Müller's resonance equation is invariant notation, not translatable copy
+const EQUATION_LHS = 'L = Z × C'
+
 const THRESHOLD_OPTIONS = [0.1, 0.5, 1.0, 2.0, 5.0, 10.0]
 
 type SortColumn = 'element' | 'naeScore' | 'wavelength' | 'deuterium' | 'phonon' | 'reactions' | 'lenr'
@@ -418,7 +421,7 @@ export default function MullerResonance() {
       <div className="card p-6 mb-6">
         <div className="p-4 rounded-lg bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
           <p className="font-mono text-lg text-center text-gray-900 dark:text-white mb-2">
-            L = Z &times; C<sub>e</sub> &times; 2<sup>N</sup>
+            {EQUATION_LHS}<sub>e</sub> &times; 2<sup>N</sup>
           </p>
           <p className="text-sm text-gray-500 dark:text-gray-400 text-center">
             {t('mullerResonance.equationExplanation')}

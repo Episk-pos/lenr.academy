@@ -386,7 +386,8 @@
     "electricalConductivity": "Độ dẫn điện",
     "valueYears": "{{value}} năm",
     "longLived": "Sống lâu",
-    "longLivedTooltip": "Chu kỳ bán rã trên 1 tỷ năm: thực tế là bền trên thang thời gian con người, nhưng vẫn có tính phóng xạ."
+    "longLivedTooltip": "Chu kỳ bán rã trên 1 tỷ năm: thực tế là bền trên thang thời gian con người, nhưng vẫn có tính phóng xạ.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Phản ứng",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Bản phát hành này không có chi tiết nhật ký thay đổi.",
     "latestRelease": "Bản phát hành mới nhất",
     "releaseNotesUnavailable": "Không có ghi chú phát hành chi tiết cho bản dựng này.",
-    "releaseNotesLoadFailed": "Không tải được ghi chú phát hành."
+    "releaseNotesLoadFailed": "Không tải được ghi chú phát hành.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "Tùy chỉnh các cột hiển thị",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Đang tải cơ sở dữ liệu phản ứng hạt nhân Parkhomov...",
     "initializingMessage": "Đang khởi tạo bộ máy cơ sở dữ liệu...",
     "cachedNotice": "Cơ sở dữ liệu này sẽ được lưu đệm để tải tức thì trong những lần truy cập sau",
-    "pleaseWait": "Vui lòng đợi trong giây lát..."
+    "pleaseWait": "Vui lòng đợi trong giây lát...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Lỗi cơ sở dữ liệu",

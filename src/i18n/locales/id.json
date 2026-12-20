@@ -386,7 +386,8 @@
     "electricalConductivity": "Konduktivitas Listrik",
     "valueYears": "{{value}} tahun",
     "longLived": "Berumur panjang",
-    "longLivedTooltip": "Waktu paruh lebih dari 1 miliar tahun: secara efektif stabil dalam skala waktu manusia, tetapi tetap radioaktif."
+    "longLivedTooltip": "Waktu paruh lebih dari 1 miliar tahun: secara efektif stabil dalam skala waktu manusia, tetapi tetap radioaktif.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Reaksi",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Tidak ada detail catatan perubahan untuk rilis ini.",
     "latestRelease": "Rilis Terbaru",
     "releaseNotesUnavailable": "Catatan rilis terperinci tidak tersedia untuk build ini.",
-    "releaseNotesLoadFailed": "Gagal memuat catatan rilis."
+    "releaseNotesLoadFailed": "Gagal memuat catatan rilis.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "Sesuaikan kolom yang terlihat",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Mengunduh basis data reaksi nuklir Parkhomov...",
     "initializingMessage": "Menginisialisasi mesin basis data...",
     "cachedNotice": "Basis data ini akan disimpan di cache agar dimuat instan pada kunjungan berikutnya",
-    "pleaseWait": "Mohon tunggu sebentar..."
+    "pleaseWait": "Mohon tunggu sebentar...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Kesalahan Basis Data",

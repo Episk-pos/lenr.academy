@@ -42,11 +42,17 @@
   ],
   "locales": {
     "ar": {
-      "keep": [],
+      "keep": [
+        "elements.iaeaSourceTag"
+      ],
       "baseline": []
     },
     "bn": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "footer.project",
         "transmutations.entries.vysotskii-cs-ba.source",
@@ -54,7 +60,9 @@
       ]
     },
     "cs": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB"
+      ],
       "baseline": [
         "cascades.sankey.max",
         "cascades.tip",
@@ -96,7 +104,10 @@
       ]
     },
     "da": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag"
+      ],
       "baseline": [
         "cascades.downloadCsv",
         "cascades.network.pause",
@@ -170,6 +181,7 @@
     },
     "de": {
       "keep": [
+        "databaseLoading.progressMB",
         "transmutations.entries.iwamura-ba-sm.source",
         "transmutations.entries.iwamura-cs-pr.source",
         "transmutations.entries.iwamura-sr-mo.source",
@@ -245,11 +257,13 @@
     },
     "es": {
       "keep": [
+        "databaseLoading.progressMB",
         "transmutations.entries.iwamura-ba-sm.source",
         "transmutations.entries.iwamura-cs-pr.source",
         "transmutations.entries.iwamura-sr-mo.source",
         "transmutations.entries.iwamura-w-pt.source",
-        "transmutations.entries.spawar-tritium.source"
+        "transmutations.entries.spawar-tritium.source",
+        "updates.downloadProgressMB"
       ],
       "baseline": [
         "allTables.tipGroupByText",
@@ -275,11 +289,16 @@
       ]
     },
     "fa": {
-      "keep": [],
+      "keep": [
+        "elements.iaeaSourceTag"
+      ],
       "baseline": []
     },
     "fi": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag"
+      ],
       "baseline": [
         "common.ok",
         "elements.deuterium",
@@ -392,7 +411,11 @@
       ]
     },
     "hi": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "errorDisplay.os",
         "footer.project",
@@ -401,7 +424,10 @@
       ]
     },
     "hu": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "common.ok",
         "elements.fermion",
@@ -421,7 +447,11 @@
       ]
     },
     "id": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "cascades.mode",
         "cascades.pathwayBrowser.totalMeV",
@@ -467,7 +497,10 @@
       ]
     },
     "it": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "cascades.nuclide",
         "cascades.sankey.max",
@@ -504,14 +537,21 @@
       ]
     },
     "ja": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "common.ok",
         "errorDisplay.os"
       ]
     },
     "ko": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "errorDisplay.os",
         "transmutations.entries.iwamura-ba-sm.source",
@@ -524,7 +564,10 @@
       ]
     },
     "nb": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag"
+      ],
       "baseline": [
         "cascades.network.pause",
         "cascades.pathwayBrowser.type",
@@ -560,7 +603,11 @@
       ]
     },
     "nl": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "cascades.nuclide",
         "cascades.pathwayBrowser.type",
@@ -639,7 +686,9 @@
       ]
     },
     "pl": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB"
+      ],
       "baseline": [
         "common.ok",
         "decayChain.betaMinus",
@@ -669,7 +718,10 @@
       ]
     },
     "pt": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "allTables.tipGroupByText",
         "allTables.tipInText",
@@ -709,7 +761,10 @@
       "baseline": []
     },
     "sv": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag"
+      ],
       "baseline": [
         "cascades.network.loop",
         "cascades.pathwayBrowser.fusion",
@@ -768,7 +823,11 @@
       ]
     },
     "sw": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "decayChain.betaMinus",
         "decayChain.betaPlus",
@@ -784,7 +843,11 @@
       ]
     },
     "th": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "footer.project",
         "transmutations.entries.vysotskii-cs-ba.source",
@@ -792,7 +855,10 @@
       ]
     },
     "tr": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "decayChain.betaMinus",
         "decayChain.betaPlus",
@@ -827,13 +893,19 @@
       ]
     },
     "ur": {
-      "keep": [],
+      "keep": [
+        "elements.iaeaSourceTag"
+      ],
       "baseline": [
         "footer.project"
       ]
     },
     "vi": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "elements.iaeaSourceTag",
+        "updates.downloadProgressMB"
+      ],
       "baseline": [
         "cascades.nuclide",
         "common.ok",
@@ -866,7 +938,10 @@
       ]
     },
     "zh": {
-      "keep": [],
+      "keep": [
+        "databaseLoading.progressMB",
+        "updates.downloadProgressMB"
+      ],
       "baseline": []
     }
   }

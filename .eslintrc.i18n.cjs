@@ -23,9 +23,16 @@ module.exports = {
           exclude: [
             '[0-9!-/:-@[-`{-~]+',
             '[A-Z_-]+',
-            /^\p{Emoji}+$/u,
-            /^[\s(]*(MeV|keV|kJ\/mol|pm|amu|ppm|ms|MHz|K|W\/\(m·K\)|cm³\/mol|MS\/m|μₙ|%|×|x|Z|N|A|e|p)[\s)]*$/u,
+            /^[\p{Emoji}\uFE0F\s]+$/u,
+            /^[\s(\d.–-]*(MeV|keV|kJ\/mol|pm|nm|m\/s|amu|ppm|ms|MHz|K|W\/\(m·K\)|cm³\/mol|MS\/m|μₙ|%|×|x|Z|N|A|e|p)[\s)=/]*$/u,
             /^\s*[^\p{L}]*\s*$/u,
+            // Nuclear notation: Z=, (N=, ΔZ =, ΣMeV, e⁻, e →
+            /^[\s(,]*[ΔΣ]?[ZNA]\s?=\s*$/u,
+            /^\s*ΣMeV\s*$/u,
+            /^\s*[epnν][⁻⁺⁰]?\s*→?\s*$/u,
+            // Database table names (FusionAll, NuclidesPlus) and SQL previews
+            /^[A-Z][a-z]+(?:[A-Z][a-z0-9]*)+$/,
+            /^\s*SELECT\s/,
             // Tailwind class lists / CSS tokens (lowercase, contain - : [ or #)
             /^(?=.*[-:[#])[a-z0-9:\-[\]/.#% ]+$/,
           ],
@@ -38,6 +45,7 @@ module.exports = {
             'set', 'get', 'has', 'delete', 'append', 'navigate', 'console\\..*', 'setItem', 'getItem',
             'removeItem', 'querySelector(All)?', 'join', 'split', 'replace(All)?', 'toLocale.*',
             'trackEvent', 'track', 'setSearchParams', 'set[A-Z].*', 'classList\\..*', 'matchMedia',
+            'sortIndicator',
           ],
         },
         // Attributes that never carry user-visible text. Everything else (title,

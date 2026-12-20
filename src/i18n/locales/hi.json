@@ -386,7 +386,8 @@
     "electricalConductivity": "विद्युत चालकता",
     "valueYears": "{{value}} वर्ष",
     "longLived": "दीर्घजीवी",
-    "longLivedTooltip": "अर्ध-आयु 1 अरब वर्ष से अधिक: मानवीय समय-पैमाने पर व्यावहारिक रूप से स्थिर, फिर भी रेडियोधर्मी।"
+    "longLivedTooltip": "अर्ध-आयु 1 अरब वर्ष से अधिक: मानवीय समय-पैमाने पर व्यावहारिक रूप से स्थिर, फिर भी रेडियोधर्मी।",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "अभिक्रिया",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "इस रिलीज़ के लिए परिवर्तन-सूची का कोई विवरण नहीं दिया गया है।",
     "latestRelease": "नवीनतम रिलीज़",
     "releaseNotesUnavailable": "इस बिल्ड के लिए विस्तृत रिलीज़ नोट्स उपलब्ध नहीं हैं।",
-    "releaseNotesLoadFailed": "रिलीज़ नोट्स लोड नहीं हो सके।"
+    "releaseNotesLoadFailed": "रिलीज़ नोट्स लोड नहीं हो सके।",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "दिखने वाले स्तंभ अनुकूलित करें",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "पार्खोमोव नाभिकीय अभिक्रिया डेटाबेस डाउनलोड हो रहा है...",
     "initializingMessage": "डेटाबेस इंजन आरंभ हो रहा है...",
     "cachedNotice": "भविष्य की विज़िट में तुरंत लोड होने के लिए यह डेटाबेस कैश कर लिया जाएगा",
-    "pleaseWait": "कृपया कुछ क्षण प्रतीक्षा करें..."
+    "pleaseWait": "कृपया कुछ क्षण प्रतीक्षा करें...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "डेटाबेस त्रुटि",

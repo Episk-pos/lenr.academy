@@ -386,7 +386,8 @@
     "electricalConductivity": "Elektrische Leitfähigkeit",
     "valueYears": "{{value}} Jahre",
     "longLived": "Langlebig",
-    "longLivedTooltip": "Halbwertszeit über 1 Milliarde Jahre: auf menschlichen Zeitskalen praktisch stabil, aber dennoch radioaktiv."
+    "longLivedTooltip": "Halbwertszeit über 1 Milliarde Jahre: auf menschlichen Zeitskalen praktisch stabil, aber dennoch radioaktiv.",
+    "iaeaSourceTag": "(IAEO)"
   },
   "reactions": {
     "reaction": "Reaktion",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Für diese Version wurden keine Änderungsdetails angegeben.",
     "latestRelease": "Neueste Version",
     "releaseNotesUnavailable": "Für diesen Build sind keine detaillierten Versionshinweise verfügbar.",
-    "releaseNotesLoadFailed": "Versionshinweise konnten nicht geladen werden."
+    "releaseNotesLoadFailed": "Versionshinweise konnten nicht geladen werden.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Sichtbare Spalten anpassen",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Parkhomov-Kernreaktionsdatenbank wird heruntergeladen...",
     "initializingMessage": "Datenbank-Engine wird initialisiert...",
     "cachedNotice": "Diese Datenbank wird zwischengespeichert, damit sie bei künftigen Besuchen sofort geladen wird",
-    "pleaseWait": "Bitte einen Moment warten..."
+    "pleaseWait": "Bitte einen Moment warten...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Datenbankfehler",

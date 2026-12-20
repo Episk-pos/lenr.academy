@@ -386,7 +386,8 @@
     "electricalConductivity": "বৈদ্যুতিক পরিবাহিতা",
     "valueYears": "{{value}} বছর",
     "longLived": "দীর্ঘায়ু",
-    "longLivedTooltip": "অর্ধায়ু 1 বিলিয়ন বছরের বেশি: মানুষের সময়-মাপে কার্যত স্থিতিশীল, তবে তবুও তেজস্ক্রিয়।"
+    "longLivedTooltip": "অর্ধায়ু 1 বিলিয়ন বছরের বেশি: মানুষের সময়-মাপে কার্যত স্থিতিশীল, তবে তবুও তেজস্ক্রিয়।",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "বিক্রিয়া",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "এই রিলিজের জন্য কোনো পরিবর্তন-তালিকার বিবরণ দেওয়া হয়নি।",
     "latestRelease": "সর্বশেষ রিলিজ",
     "releaseNotesUnavailable": "এই বিল্ডের জন্য বিস্তারিত রিলিজ নোট উপলব্ধ নেই।",
-    "releaseNotesLoadFailed": "রিলিজ নোট লোড করা যায়নি।"
+    "releaseNotesLoadFailed": "রিলিজ নোট লোড করা যায়নি।",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "দৃশ্যমান কলাম কাস্টমাইজ করুন",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "পার্খোমভ নিউক্লীয় বিক্রিয়া ডেটাবেস ডাউনলোড হচ্ছে...",
     "initializingMessage": "ডেটাবেস ইঞ্জিন চালু হচ্ছে...",
     "cachedNotice": "পরবর্তী ভিজিটে তাৎক্ষণিক লোডের জন্য এই ডেটাবেস ক্যাশে সংরক্ষিত থাকবে",
-    "pleaseWait": "অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করুন..."
+    "pleaseWait": "অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করুন...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "ডেটাবেস ত্রুটি",

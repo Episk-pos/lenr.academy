@@ -386,7 +386,8 @@
     "electricalConductivity": "برقی موصلیت",
     "valueYears": "{{value}} سال",
     "longLived": "طویل العمر",
-    "longLivedTooltip": "ایک ارب سال سے زیادہ نصف حیات: انسانی وقت کے پیمانے پر عملاً مستحکم، لیکن پھر بھی تابکار۔"
+    "longLivedTooltip": "ایک ارب سال سے زیادہ نصف حیات: انسانی وقت کے پیمانے پر عملاً مستحکم، لیکن پھر بھی تابکار۔",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "تعامل",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "اس ریلیز کے لیے تبدیلیوں کی کوئی تفصیل فراہم نہیں کی گئی۔",
     "latestRelease": "تازہ ترین ریلیز",
     "releaseNotesUnavailable": "اس بلڈ کے لیے تفصیلی ریلیز نوٹس دستیاب نہیں ہیں۔",
-    "releaseNotesLoadFailed": "ریلیز نوٹس لوڈ کرنے میں ناکامی۔"
+    "releaseNotesLoadFailed": "ریلیز نوٹس لوڈ کرنے میں ناکامی۔",
+    "downloadProgressMB": "{{downloaded}} / {{total}} میگابائٹ ({{percent}}%)"
   },
   "columnToggle": {
     "title": "نظر آنے والے کالم حسبِ منشا بنائیں",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "پارخوموف نیوکلیائی تعاملات ڈیٹا بیس ڈاؤن لوڈ ہو رہا ہے...",
     "initializingMessage": "ڈیٹا بیس انجن شروع ہو رہا ہے...",
     "cachedNotice": "آئندہ دوروں پر فوری لوڈنگ کے لیے یہ ڈیٹا بیس کیش کر لیا جائے گا",
-    "pleaseWait": "براہ کرم ایک لمحہ انتظار کریں..."
+    "pleaseWait": "براہ کرم ایک لمحہ انتظار کریں...",
+    "progressMB": "{{downloaded}} / {{total}} میگابائٹ"
   },
   "errorDisplay": {
     "databaseErrorTitle": "ڈیٹابیس کی خرابی",

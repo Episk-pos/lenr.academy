@@ -386,7 +386,8 @@
     "electricalConductivity": "Upitishaji wa Umeme",
     "valueYears": "miaka {{value}}",
     "longLived": "Maisha marefu",
-    "longLivedTooltip": "Nusu-maisha zaidi ya miaka bilioni 1: kwa vitendo ni thabiti kwa vipimo vya muda vya binadamu, lakini bado ina mionzi."
+    "longLivedTooltip": "Nusu-maisha zaidi ya miaka bilioni 1: kwa vitendo ni thabiti kwa vipimo vya muda vya binadamu, lakini bado ina mionzi.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Mwitikio",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Hakuna maelezo ya mabadiliko yaliyotolewa kwa toleo hili.",
     "latestRelease": "Toleo la Hivi Karibuni",
     "releaseNotesUnavailable": "Maelezo ya kina ya toleo hayapatikani kwa muundo huu.",
-    "releaseNotesLoadFailed": "Imeshindwa kupakia maelezo ya toleo."
+    "releaseNotesLoadFailed": "Imeshindwa kupakia maelezo ya toleo.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "Badilisha safuwima zinazoonekana",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Inapakua hifadhidata ya miitikio ya kinyuklia ya Parkhomov...",
     "initializingMessage": "Inaanzisha injini ya hifadhidata...",
     "cachedNotice": "Hifadhidata hii itahifadhiwa ili ipakie papo hapo katika ziara zijazo",
-    "pleaseWait": "Tafadhali subiri kidogo..."
+    "pleaseWait": "Tafadhali subiri kidogo...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Hitilafu ya Hifadhidata",

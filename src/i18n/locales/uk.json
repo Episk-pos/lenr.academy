@@ -388,7 +388,8 @@
     "electricalConductivity": "Електропровідність",
     "valueYears": "{{value}} років",
     "longLived": "Довгоживучий",
-    "longLivedTooltip": "Період напіврозпаду понад 1 мільярд років: практично стабільний у людських масштабах часу, але все ж радіоактивний."
+    "longLivedTooltip": "Період напіврозпаду понад 1 мільярд років: практично стабільний у людських масштабах часу, але все ж радіоактивний.",
+    "iaeaSourceTag": "(МАГАТЕ)"
   },
   "reactions": {
     "reaction": "Реакція",
@@ -1076,7 +1077,8 @@
     "noChangelogDetails": "Для цього випуску опис змін не надано.",
     "latestRelease": "Останній випуск",
     "releaseNotesUnavailable": "Детальні примітки до випуску для цієї збірки недоступні.",
-    "releaseNotesLoadFailed": "Не вдалося завантажити примітки до випуску."
+    "releaseNotesLoadFailed": "Не вдалося завантажити примітки до випуску.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} МБ ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Налаштувати видимі стовпці",
@@ -1874,7 +1876,8 @@
     "downloadingMessage": "Завантаження бази даних ядерних реакцій Пархомова...",
     "initializingMessage": "Ініціалізація рушія бази даних...",
     "cachedNotice": "Базу даних буде збережено в кеші для миттєвого завантаження під час наступних відвідувань",
-    "pleaseWait": "Зачекайте хвилинку..."
+    "pleaseWait": "Зачекайте хвилинку...",
+    "progressMB": "{{downloaded}} МБ / {{total}} МБ"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Помилка бази даних",

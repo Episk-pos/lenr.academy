@@ -390,7 +390,8 @@
     "electricalConductivity": "الموصلية الكهربائية",
     "valueYears": "{{value}} سنة",
     "longLived": "طويلة العمر",
-    "longLivedTooltip": "عمر النصف يتجاوز مليار سنة: مستقرة فعليًا على المقاييس الزمنية البشرية، لكنها تظل مشعة."
+    "longLivedTooltip": "عمر النصف يتجاوز مليار سنة: مستقرة فعليًا على المقاييس الزمنية البشرية، لكنها تظل مشعة.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "التفاعل",
@@ -1082,7 +1083,8 @@
     "noChangelogDetails": "لا توجد تفاصيل سجل تغييرات لهذا الإصدار.",
     "latestRelease": "أحدث إصدار",
     "releaseNotesUnavailable": "ملاحظات الإصدار التفصيلية غير متاحة لهذا البناء.",
-    "releaseNotesLoadFailed": "تعذّر تحميل ملاحظات الإصدار."
+    "releaseNotesLoadFailed": "تعذّر تحميل ملاحظات الإصدار.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} ميغابايت ({{percent}}%)"
   },
   "columnToggle": {
     "title": "تخصيص الأعمدة الظاهرة",
@@ -1890,7 +1892,8 @@
     "downloadingMessage": "جارٍ تنزيل قاعدة بيانات باركهوموف للتفاعلات النووية...",
     "initializingMessage": "جارٍ تهيئة محرّك قاعدة البيانات...",
     "cachedNotice": "ستُخزَّن قاعدة البيانات هذه مؤقتًا لتحميل فوري في الزيارات القادمة",
-    "pleaseWait": "يُرجى الانتظار لحظة..."
+    "pleaseWait": "يُرجى الانتظار لحظة...",
+    "progressMB": "{{downloaded}} / {{total}} ميغابايت"
   },
   "errorDisplay": {
     "databaseErrorTitle": "خطأ في قاعدة البيانات",

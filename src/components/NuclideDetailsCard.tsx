@@ -316,7 +316,7 @@ export default function NuclideDetailsCard({ nuclide, onClose }: NuclideDetailsC
               )}
               {typeof nuclide.pcaNCrust === 'number' && iaeaAbundance !== null && (
                 <div className="flex justify-between gap-2">
-                  <dt className="text-gray-600 dark:text-gray-400 flex-shrink-0">{t('elements.isotopicPercent')} (IAEA):</dt>
+                  <dt className="text-gray-600 dark:text-gray-400 flex-shrink-0">{t('elements.isotopicPercent')} {t('elements.iaeaSourceTag')}:</dt>
                   <dd className="font-medium text-gray-900 dark:text-gray-100 text-end truncate" title={iaeaDelta !== null ? `Δ${iaeaDelta >= 0 ? '+' : ''}${iaeaDelta.toFixed(4)}` : undefined}>
                     {iaeaAbundance.toFixed(4)}%
                   </dd>
@@ -327,7 +327,7 @@ export default function NuclideDetailsCard({ nuclide, onClose }: NuclideDetailsC
                   <dt className="text-gray-600 dark:text-gray-400 flex-shrink-0">{t('elements.isotopicPercent')}:</dt>
                   <dd className="font-medium text-gray-900 dark:text-gray-100 text-end truncate">
                     {iaeaAbundance.toFixed(4)}%
-                    <span className="ms-1 text-xs text-gray-400 dark:text-gray-500">(IAEA)</span>
+                    <span className="ms-1 text-xs text-gray-400 dark:text-gray-500">{t('elements.iaeaSourceTag')}</span>
                   </dd>
                 </div>
               )}

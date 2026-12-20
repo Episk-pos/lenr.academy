@@ -386,7 +386,8 @@
     "electricalConductivity": "Elektrisk ledningsevne",
     "valueYears": "{{value}} år",
     "longLived": "Langlivet",
-    "longLivedTooltip": "Halveringstid over 1 milliard år: reelt stabil på menneskelige tidsskalaer, men stadig radioaktiv."
+    "longLivedTooltip": "Halveringstid over 1 milliard år: reelt stabil på menneskelige tidsskalaer, men stadig radioaktiv.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Reaktion",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Der er ingen ændringslogdetaljer for denne udgivelse.",
     "latestRelease": "Seneste udgivelse",
     "releaseNotesUnavailable": "Detaljerede udgivelsesnoter er ikke tilgængelige for denne build.",
-    "releaseNotesLoadFailed": "Kunne ikke indlæse udgivelsesnoter."
+    "releaseNotesLoadFailed": "Kunne ikke indlæse udgivelsesnoter.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Tilpas synlige kolonner",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Downloader Parkhomovs database over kernereaktioner...",
     "initializingMessage": "Initialiserer databasemotor...",
     "cachedNotice": "Databasen bliver cachet, så den indlæses øjeblikkeligt ved fremtidige besøg",
-    "pleaseWait": "Vent venligst et øjeblik..."
+    "pleaseWait": "Vent venligst et øjeblik...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Databasefejl",

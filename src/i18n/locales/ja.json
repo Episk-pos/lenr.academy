@@ -386,7 +386,8 @@
     "electricalConductivity": "電気伝導率",
     "valueYears": "{{value}}年",
     "longLived": "長寿命",
-    "longLivedTooltip": "半減期が10億年を超える核種：人間の時間尺度では実質的に安定ですが、放射性です。"
+    "longLivedTooltip": "半減期が10億年を超える核種：人間の時間尺度では実質的に安定ですが、放射性です。",
+    "iaeaSourceTag": "（IAEA）"
   },
   "reactions": {
     "reaction": "反応",
@@ -795,7 +796,7 @@
       "technicalDetails": "技術的詳細",
       "type": "タイプ",
       "fusion": "核融合",
-      "twoToTwo": "二対二",
+      "twoToTwo": "2対2",
       "frequency": "頻度",
       "weighted": "重み付け",
       "raw": "生",
@@ -828,7 +829,7 @@
       "hideFilters": "フィルタを非表示",
       "reactionTypes": "反応タイプ",
       "fusion": "核融合",
-      "twoToTwo": "二対二",
+      "twoToTwo": "2対2",
       "twoToTwoShort": "2→2",
       "showOnlyFeedback": "フィードバックループのみ表示",
       "minFrequency": "最小頻度: {{count}}×",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "このリリースには変更履歴の詳細がありません。",
     "latestRelease": "最新リリース",
     "releaseNotesUnavailable": "このビルドの詳細なリリースノートはありません。",
-    "releaseNotesLoadFailed": "リリースノートの読み込みに失敗しました。"
+    "releaseNotesLoadFailed": "リリースノートの読み込みに失敗しました。",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "表示列をカスタマイズ",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "パルホモフ核反応データベースをダウンロード中...",
     "initializingMessage": "データベースエンジンを初期化中...",
     "cachedNotice": "このデータベースはキャッシュされ、次回以降は即座に読み込まれます",
-    "pleaseWait": "しばらくお待ちください..."
+    "pleaseWait": "しばらくお待ちください...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "データベースエラー",

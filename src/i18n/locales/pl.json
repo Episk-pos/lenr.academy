@@ -388,7 +388,8 @@
     "electricalConductivity": "Przewodność elektryczna",
     "valueYears": "{{value}} lat",
     "longLived": "Długożyciowy",
-    "longLivedTooltip": "Okres półtrwania powyżej 1 miliarda lat: praktycznie stabilny w ludzkiej skali czasu, ale nadal promieniotwórczy."
+    "longLivedTooltip": "Okres półtrwania powyżej 1 miliarda lat: praktycznie stabilny w ludzkiej skali czasu, ale nadal promieniotwórczy.",
+    "iaeaSourceTag": "(MAEA)"
   },
   "reactions": {
     "reaction": "Reakcja",
@@ -1076,7 +1077,8 @@
     "noChangelogDetails": "Brak szczegółów zmian dla tego wydania.",
     "latestRelease": "Najnowsze wydanie",
     "releaseNotesUnavailable": "Szczegółowe informacje o wydaniu nie są dostępne dla tej kompilacji.",
-    "releaseNotesLoadFailed": "Nie udało się wczytać informacji o wydaniu."
+    "releaseNotesLoadFailed": "Nie udało się wczytać informacji o wydaniu.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}} %)"
   },
   "columnToggle": {
     "title": "Dostosuj widoczne kolumny",
@@ -1874,7 +1876,8 @@
     "downloadingMessage": "Pobieranie bazy danych reakcji jądrowych Parkhomova...",
     "initializingMessage": "Inicjalizacja silnika bazy danych...",
     "cachedNotice": "Ta baza danych zostanie zapisana w pamięci podręcznej, aby przy kolejnych wizytach ładowała się natychmiast",
-    "pleaseWait": "Proszę chwilę poczekać..."
+    "pleaseWait": "Proszę chwilę poczekać...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Błąd bazy danych",

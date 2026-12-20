@@ -386,7 +386,8 @@
     "electricalConductivity": "Elektromos vezetőképesség",
     "valueYears": "{{value}} év",
     "longLived": "Hosszú életű",
-    "longLivedTooltip": "1 milliárd évnél hosszabb felezési idő: emberi időléptékben gyakorlatilag stabil, de továbbra is radioaktív."
+    "longLivedTooltip": "1 milliárd évnél hosszabb felezési idő: emberi időléptékben gyakorlatilag stabil, de továbbra is radioaktív.",
+    "iaeaSourceTag": "(NAÜ)"
   },
   "reactions": {
     "reaction": "Reakció",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Ehhez a kiadáshoz nincsenek változásnapló-részletek.",
     "latestRelease": "Legújabb kiadás",
     "releaseNotesUnavailable": "Ehhez a buildhez nem érhetők el részletes kiadási megjegyzések.",
-    "releaseNotesLoadFailed": "Nem sikerült betölteni a kiadási megjegyzéseket."
+    "releaseNotesLoadFailed": "Nem sikerült betölteni a kiadási megjegyzéseket.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "Látható oszlopok testreszabása",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "A Parkhomov-féle magreakció-adatbázis letöltése...",
     "initializingMessage": "Adatbázismotor inicializálása...",
     "cachedNotice": "Az adatbázis gyorsítótárba kerül, így a későbbi látogatásokkor azonnal betöltődik",
-    "pleaseWait": "Kérjük, várjon egy pillanatot..."
+    "pleaseWait": "Kérjük, várjon egy pillanatot...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Adatbázishiba",

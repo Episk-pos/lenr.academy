@@ -386,7 +386,8 @@
     "electricalConductivity": "Elektrische geleidbaarheid",
     "valueYears": "{{value}} jaar",
     "longLived": "Langlevend",
-    "longLivedTooltip": "Halveringstijd van meer dan 1 miljard jaar: op menselijke tijdschalen effectief stabiel, maar nog steeds radioactief."
+    "longLivedTooltip": "Halveringstijd van meer dan 1 miljard jaar: op menselijke tijdschalen effectief stabiel, maar nog steeds radioactief.",
+    "iaeaSourceTag": "(IAEA)"
   },
   "reactions": {
     "reaction": "Reactie",
@@ -1070,7 +1071,8 @@
     "noChangelogDetails": "Er zijn geen wijzigingsdetails opgegeven voor deze release.",
     "latestRelease": "Nieuwste release",
     "releaseNotesUnavailable": "Gedetailleerde release-opmerkingen zijn niet beschikbaar voor deze build.",
-    "releaseNotesLoadFailed": "Release-opmerkingen konden niet worden geladen."
+    "releaseNotesLoadFailed": "Release-opmerkingen konden niet worden geladen.",
+    "downloadProgressMB": "{{downloaded}} / {{total}} MB ({{percent}}%)"
   },
   "columnToggle": {
     "title": "Zichtbare kolommen aanpassen",
@@ -1858,7 +1860,8 @@
     "downloadingMessage": "Parkhomov-kernreactiedatabase wordt gedownload...",
     "initializingMessage": "Database-engine wordt geïnitialiseerd...",
     "cachedNotice": "Deze database wordt in de cache opgeslagen zodat hij bij volgende bezoeken direct laadt",
-    "pleaseWait": "Een ogenblik geduld..."
+    "pleaseWait": "Een ogenblik geduld...",
+    "progressMB": "{{downloaded}} MB / {{total}} MB"
   },
   "errorDisplay": {
     "databaseErrorTitle": "Databasefout",
